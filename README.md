@@ -23,8 +23,7 @@ game, get it [from HoverBat](https://hoverbat.itch.io/ziiaol).
 
 **Added by this port**
 
-- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies.
-  Normal the game stays like the original.
+- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies. On Normal the game stays like the original.
 - **Adventures of your own** in the folder `mods`, and an **editor** inside the program for rooms, enemies, doors and the numbers of the
   game. It can also make variants of enemies, such as a Stalfos that shoots.
 - **Files next to the program** take the place of the built-in ones, in the way of classic Doom mods. Whatever is missing comes from the
