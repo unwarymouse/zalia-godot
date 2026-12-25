@@ -153,7 +153,7 @@ static func boot() -> void:
 	var w := ModInfo.wanted(OS.get_cmdline_args() + OS.get_cmdline_user_args())
 	var r := ModInfo.take(w)
 	if not OS.has_feature("editor"):
-		var here := OS.get_executable_path().get_base_dir()
+		var here := ModInfo.beside()
 		if r.is_empty() and not ModInfo.edit:
 			r.append(here)
 		DirAccess.make_dir_recursive_absolute(here.path_join(TileDB.CUSTOM_DUNGEON_DIR))   # g_Create.gml:712

@@ -817,8 +817,9 @@ static func apply_window() -> void:
 	if DisplayServer.get_name() == "headless":
 		return
 	# update_game_window_1a.gml:10-18, MouseCursor_HideVer 2
-	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN if fullscreen else Input.MOUSE_MODE_VISIBLE
-	if fullscreen:
+	var full := fullscreen or OS.has_feature("mobile")      # a "window" on a phone only shows its bars over the game
+	Input.mouse_mode = Input.MOUSE_MODE_HIDDEN if full else Input.MOUSE_MODE_VISIBLE
+	if full:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 		return
 	DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)

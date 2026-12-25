@@ -43,7 +43,7 @@ static var _custom_scanned := false
 static func _custom_dir() -> String:
 	if OS.has_feature("editor"):
 		return ProjectSettings.globalize_path("res://").path_join(CUSTOM_DIR_NAME)
-	return OS.get_executable_path().get_base_dir().path_join(CUSTOM_DIR_NAME)
+	return ModInfo.beside().path_join(CUSTOM_DIR_NAME)
 
 
 static func _scan_custom(dir := _custom_dir()) -> void:

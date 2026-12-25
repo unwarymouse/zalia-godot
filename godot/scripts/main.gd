@@ -1116,6 +1116,8 @@ func _ready() -> void:
 	hitbox_overlay.legacy = "--hitboxes" in OS.get_cmdline_user_args()
 	add_child(hitbox_overlay)
 	DevFlags.dev_launch = DevFlags.launch_has_keys(OS.get_cmdline_user_args())
+	if OS.has_feature("mobile") or "--perf" in OS.get_cmdline_user_args():
+		add_child(preload("res://scripts/perf_log.gd").new())
 	_sync_debug_keys()
 
 	var want := HOME_SCENE

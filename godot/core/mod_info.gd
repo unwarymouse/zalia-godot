@@ -41,6 +41,14 @@ static func wanted(args: PackedStringArray) -> Dictionary:
 	return out
 
 
+## The folder the player's own files are looked for in: that of the program. On a phone the program has none that can be
+## written to, so there it is a folder of its own beside the saves.
+static func beside() -> String:
+	if OS.has_feature("mobile"):
+		return OS.get_user_data_dir().path_join("game")
+	return OS.get_executable_path().get_base_dir()
+
+
 ## The folder with the mods in it: next to the program; in a run of the project next to it, or --home=FOLDER
 static func home() -> String:
 	if place != "":
@@ -50,7 +58,7 @@ static func home() -> String:
 			return a.trim_prefix("--home=").replace("\\", "/").trim_suffix("/").path_join(FOLDER)
 	if OS.has_feature("editor"):
 		return ProjectSettings.globalize_path("res://").trim_suffix("/").get_base_dir().path_join(FOLDER)
-	return OS.get_executable_path().get_base_dir().path_join(FOLDER)
+	return beside().path_join(FOLDER)
 
 
 static func all() -> PackedStringArray:
