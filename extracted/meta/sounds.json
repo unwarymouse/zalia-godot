@@ -1,0 +1,4982 @@
+[
+  {
+    "Name": "snd_0",
+    "File": "snd_0.wav",
+    "OrigFile": "snd_0.wav",
+    "Group": "audiogroup_default",
+    "GroupID": 0,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_gain",
+    "File": "snd_gain.wav",
+    "OrigFile": "snd_gain.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_gain",
+    "File": "mus_gain.wav",
+    "OrigFile": "mus_gain.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Default_Title_Intro_no_volume",
+    "File": "snd_Default_Title_Intro_no_volume.wav",
+    "OrigFile": "snd_Default_Title_Intro_no_volume.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Default_Title_no_volume",
+    "File": "snd_Default_Title_no_volume.wav",
+    "OrigFile": "snd_Default_Title_no_volume.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Title_Intro_1a",
+    "File": "mus_Title_Intro_1a.ogg",
+    "OrigFile": "mus_Title_Intro_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Title_Body_1a",
+    "File": "mus_Title_Body_1a.ogg",
+    "OrigFile": "mus_Title_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Overworld_Intro_1a",
+    "File": "mus_Overworld_Intro_1a.ogg",
+    "OrigFile": "mus_Overworld_Intro_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Overworld_Body_1a",
+    "File": "mus_Overworld_Body_1a.ogg",
+    "OrigFile": "mus_Overworld_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Town_Intro_1a",
+    "File": "mus_Town_Intro_1a.ogg",
+    "OrigFile": "mus_Town_Intro_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Town_Body_1a",
+    "File": "mus_Town_Body_1a.ogg",
+    "OrigFile": "mus_Town_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_House_1a",
+    "File": "mus_House_1a.ogg",
+    "OrigFile": "mus_House_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_House_1a_Triangle_1a",
+    "File": "mus_House_1a_Triangle_1a.ogg",
+    "OrigFile": "mus_House_1a_Triangle_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_House_1a_Square1_1a",
+    "File": "mus_House_1a_Square1_1a.ogg",
+    "OrigFile": "mus_House_1a_Square1_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_House_1a_Triangle_Square1_1a",
+    "File": "mus_House_1a_Triangle_Square1_1a.ogg",
+    "OrigFile": "mus_House_1a_Triangle_Square1_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_House_1a_Triangle_Square2_1a",
+    "File": "mus_House_1a_Triangle_Square2_1a.ogg",
+    "OrigFile": "mus_House_1a_Triangle_Square2_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Palace_Intro_1a",
+    "File": "mus_Palace_Intro_1a.ogg",
+    "OrigFile": "mus_Palace_Intro_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Palace_Body_1a",
+    "File": "mus_Palace_Body_1a.ogg",
+    "OrigFile": "mus_Palace_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Palace_Body_Part1_Square1_only_1a",
+    "File": "mus_Palace_Body_Part1_Square1_only_1a.ogg",
+    "OrigFile": "mus_Palace_Body_Part1_Square1_only_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Palace_Body_Part2_Square1_only_1a",
+    "File": "mus_Palace_Body_Part2_Square1_only_1a.ogg",
+    "OrigFile": "mus_Palace_Body_Part2_Square1_only_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Great_Palace_Intro_1a",
+    "File": "mus_Great_Palace_Intro_1a.ogg",
+    "OrigFile": "mus_Great_Palace_Intro_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Great_Palace_Body_1a",
+    "File": "mus_Great_Palace_Body_1a.ogg",
+    "OrigFile": "mus_Great_Palace_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Battle_Main_1a",
+    "File": "mus_Battle_Main_1a.ogg",
+    "OrigFile": "mus_Battle_Main_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Battle_Main_Limited_1a",
+    "File": "mus_Battle_Main_Limited_1a.ogg",
+    "OrigFile": "mus_Battle_Main_Limited_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Boss_Battle_1a",
+    "File": "mus_Boss_Battle_1a.ogg",
+    "OrigFile": "mus_Boss_Battle_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Shadow_Link_1a",
+    "File": "mus_Shadow_Link_1a.ogg",
+    "OrigFile": "mus_Shadow_Link_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_PlaceCrystal01",
+    "File": "mus_PlaceCrystal01.ogg",
+    "OrigFile": "mus_PlaceCrystal01.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Victory_Fanfare_1a",
+    "File": "mus_Victory_Fanfare_1a.ogg",
+    "OrigFile": "mus_Victory_Fanfare_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Get_Spell_1a",
+    "File": "mus_Get_Spell_1a.ogg",
+    "OrigFile": "mus_Get_Spell_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SaveGame_Default",
+    "File": "mus_SaveGame_Default.ogg",
+    "OrigFile": "mus_SaveGame_Default.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Level_Up_1a",
+    "File": "mus_Level_Up_1a.ogg",
+    "OrigFile": "mus_Level_Up_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_GetItem01",
+    "File": "mus_GetItem01.ogg",
+    "OrigFile": "mus_GetItem01.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_GetItem02",
+    "File": "mus_GetItem02.ogg",
+    "OrigFile": "mus_GetItem02.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Fanfare01",
+    "File": "mus_Fanfare01.ogg",
+    "OrigFile": "mus_Fanfare01.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_MagicalKeyHouse",
+    "File": "mus_MagicalKeyHouse.ogg",
+    "OrigFile": "mus_MagicalKeyHouse.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wake_Zelda_1a",
+    "File": "mus_Wake_Zelda_1a.ogg",
+    "OrigFile": "mus_Wake_Zelda_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_End_Credits_1a",
+    "File": "mus_End_Credits_1a.ogg",
+    "OrigFile": "mus_End_Credits_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Fall_Scene_1a",
+    "File": "mus_Fall_Scene_1a.ogg",
+    "OrigFile": "mus_Fall_Scene_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_Laugh_Ganon_1a",
+    "File": "snd_Laugh_Ganon_1a.wav",
+    "OrigFile": "snd_Laugh_Ganon_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Grunt_PC_1a",
+    "File": "snd_Grunt_PC_1a.wav",
+    "OrigFile": "snd_Grunt_PC_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Elevator_Move_1a",
+    "File": "snd_Elevator_Move_1a.wav",
+    "OrigFile": "snd_Elevator_Move_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Strike_Solid_1a",
+    "File": "snd_Strike_Solid_1a.wav",
+    "OrigFile": "snd_Strike_Solid_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Strike_Enemy_1a",
+    "File": "snd_Strike_Enemy_1a.wav",
+    "OrigFile": "snd_Strike_Enemy_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Death_Enemy_1a",
+    "File": "snd_Death_Enemy_1a.wav",
+    "OrigFile": "snd_Death_Enemy_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Sword_Stab_1a",
+    "File": "snd_Sword_Stab_1a.wav",
+    "OrigFile": "snd_Sword_Stab_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Boomerang_1a",
+    "File": "snd_Boomerang_1a.wav",
+    "OrigFile": "snd_Boomerang_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Fire_1a",
+    "File": "snd_Fire_1a.wav",
+    "OrigFile": "snd_Fire_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Fire_1b",
+    "File": "snd_Fire_1b.wav",
+    "OrigFile": "snd_Fire_1b.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Fire_1c",
+    "File": "snd_Fire_1c.wav",
+    "OrigFile": "snd_Fire_1c.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Fire_1d",
+    "File": "snd_Fire_1d.wav",
+    "OrigFile": "snd_Fire_1d.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Walk_Water_1a",
+    "File": "snd_Walk_Water_1a.wav",
+    "OrigFile": "snd_Walk_Water_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Walk_Water_1b",
+    "File": "snd_Walk_Water_1b.wav",
+    "OrigFile": "snd_Walk_Water_1b.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Break_Block_1a",
+    "File": "snd_Break_Block_1a.wav",
+    "OrigFile": "snd_Break_Block_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Crumble_Bridge_1a",
+    "File": "snd_Crumble_Bridge_1a.wav",
+    "OrigFile": "snd_Crumble_Bridge_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_GUI_Open_1a",
+    "File": "snd_GUI_Open_1a.wav",
+    "OrigFile": "snd_GUI_Open_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Cast_Spell_1a",
+    "File": "snd_Cast_Spell_1a.wav",
+    "OrigFile": "snd_Cast_Spell_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Ding_Shield_1a",
+    "File": "snd_Ding_Shield_1a.wav",
+    "OrigFile": "snd_Ding_Shield_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Item_Drop_1a",
+    "File": "snd_Item_Drop_1a.wav",
+    "OrigFile": "snd_Item_Drop_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Death_PC_1a",
+    "File": "snd_Death_PC_1a.wav",
+    "OrigFile": "snd_Death_PC_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Sword_Beam_1a",
+    "File": "snd_Sword_Beam_1a.wav",
+    "OrigFile": "snd_Sword_Beam_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Type_Char_1a",
+    "File": "snd_Type_Char_1a.wav",
+    "OrigFile": "snd_Type_Char_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Cursor_Move_1a",
+    "File": "snd_Cursor_Move_1a.wav",
+    "OrigFile": "snd_Cursor_Move_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Cursor_Move_2a",
+    "File": "snd_Cursor_Move_2a.wav",
+    "OrigFile": "snd_Cursor_Move_2a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Cursor_Move_3a",
+    "File": "snd_Cursor_Move_3a.wav",
+    "OrigFile": "snd_Cursor_Move_3a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Choose_Char_1a",
+    "File": "snd_Choose_Char_1a.wav",
+    "OrigFile": "snd_Choose_Char_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Eliminate_file_1a",
+    "File": "snd_Eliminate_file_1a.wav",
+    "OrigFile": "snd_Eliminate_file_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Raise_Barrier_1a",
+    "File": "snd_Raise_Barrier_1a.wav",
+    "OrigFile": "snd_Raise_Barrier_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_MagicalKeyHouse",
+    "File": "snd_MagicalKeyHouse.wav",
+    "OrigFile": "snd_MagicalKeyHouse.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Boss_Explode_1a",
+    "File": "snd_Boss_Explode_1a.wav",
+    "OrigFile": "snd_Boss_Explode_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Lock_Open_1a",
+    "File": "snd_Lock_Open_1a.wav",
+    "OrigFile": "snd_Lock_Open_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Beep_Low_HP_1a_1",
+    "File": "snd_Beep_Low_HP_1a_1.wav",
+    "OrigFile": "snd_Beep_Low_HP_1a_1.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_FallScene01",
+    "File": "snd_FallScene01.wav",
+    "OrigFile": "snd_FallScene01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Encounter_Enter_1a",
+    "File": "snd_Encounter_Enter_1a.wav",
+    "OrigFile": "snd_Encounter_Enter_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Encounter_Leave_1a",
+    "File": "snd_Encounter_Leave_1a.wav",
+    "OrigFile": "snd_Encounter_Leave_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Anounce_Fairy_1a",
+    "File": "snd_Anounce_Fairy_1a.wav",
+    "OrigFile": "snd_Anounce_Fairy_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Flute_Item_1a",
+    "File": "snd_Flute_Item_1a.wav",
+    "OrigFile": "snd_Flute_Item_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_ZeldaII_BassNote01",
+    "File": "snd_ZeldaII_BassNote01.wav",
+    "OrigFile": "snd_ZeldaII_BassNote01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Battle",
+    "File": "mus_ZeldaII_FDS_Battle.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Battle.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Boss",
+    "File": "mus_ZeldaII_FDS_Boss.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Boss.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Dungeon",
+    "File": "mus_ZeldaII_FDS_Dungeon.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Dungeon.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Dungeon_Intro",
+    "File": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Dungeon_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Fanfare01",
+    "File": "mus_ZeldaII_FDS_Fanfare01.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Fanfare01.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_GetItem",
+    "File": "mus_ZeldaII_FDS_GetItem.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_GetItem.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_GetItem2",
+    "File": "mus_ZeldaII_FDS_GetItem2.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_GetItem2.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_GetSpell",
+    "File": "mus_ZeldaII_FDS_GetSpell.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_GetSpell.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_House",
+    "File": "mus_ZeldaII_FDS_House.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_House.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_LevelUp",
+    "File": "mus_ZeldaII_FDS_LevelUp.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_LevelUp.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Overworld",
+    "File": "mus_ZeldaII_FDS_Overworld.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Overworld.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Overworld_Intro",
+    "File": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Overworld_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_SaveGame",
+    "File": "mus_ZeldaII_FDS_SaveGame.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_SaveGame.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Title",
+    "File": "mus_ZeldaII_FDS_Title.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Title.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Title_Intro",
+    "File": "mus_ZeldaII_FDS_Title_Intro.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Title_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Town",
+    "File": "mus_ZeldaII_FDS_Town.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Town.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_ZeldaII_FDS_Town_Intro",
+    "File": "mus_ZeldaII_FDS_Town_Intro.ogg",
+    "OrigFile": "mus_ZeldaII_FDS_Town_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Title_Intro",
+    "File": "mus_NikoTengoku_Title_Intro.ogg",
+    "OrigFile": "mus_NikoTengoku_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Title_Body",
+    "File": "mus_NikoTengoku_Title_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Overworld_Intro",
+    "File": "mus_NikoTengoku_Overworld_Intro.ogg",
+    "OrigFile": "mus_NikoTengoku_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Overworld_Body",
+    "File": "mus_NikoTengoku_Overworld_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Town_Intro",
+    "File": "mus_NikoTengoku_Town_Intro.ogg",
+    "OrigFile": "mus_NikoTengoku_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Town_Body",
+    "File": "mus_NikoTengoku_Town_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_House",
+    "File": "mus_NikoTengoku_House.ogg",
+    "OrigFile": "mus_NikoTengoku_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Dungeon1_Intro",
+    "File": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+    "OrigFile": "mus_NikoTengoku_Dungeon1_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Dungeon1_Body",
+    "File": "mus_NikoTengoku_Dungeon1_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Dungeon1_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Dungeon1_2_Body",
+    "File": "mus_NikoTengoku_Dungeon1_2_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Dungeon1_2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Dungeon2_Intro",
+    "File": "mus_NikoTengoku_Dungeon2_Intro.ogg",
+    "OrigFile": "mus_NikoTengoku_Dungeon2_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Dungeon2_Body",
+    "File": "mus_NikoTengoku_Dungeon2_Body.ogg",
+    "OrigFile": "mus_NikoTengoku_Dungeon2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Battle1",
+    "File": "mus_NikoTengoku_Battle1.ogg",
+    "OrigFile": "mus_NikoTengoku_Battle1.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Battle1_2",
+    "File": "mus_NikoTengoku_Battle1_2.ogg",
+    "OrigFile": "mus_NikoTengoku_Battle1_2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Boss1",
+    "File": "mus_NikoTengoku_Boss1.ogg",
+    "OrigFile": "mus_NikoTengoku_Boss1.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Boss2",
+    "File": "mus_NikoTengoku_Boss2.ogg",
+    "OrigFile": "mus_NikoTengoku_Boss2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_PlaceCrystal",
+    "File": "mus_NikoTengoku_PlaceCrystal.ogg",
+    "OrigFile": "mus_NikoTengoku_PlaceCrystal.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_GameClear",
+    "File": "mus_NikoTengoku_GameClear.ogg",
+    "OrigFile": "mus_NikoTengoku_GameClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_GetSpell",
+    "File": "mus_NikoTengoku_GetSpell.ogg",
+    "OrigFile": "mus_NikoTengoku_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_GetItem02",
+    "File": "mus_NikoTengoku_GetItem02.ogg",
+    "OrigFile": "mus_NikoTengoku_GetItem02.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_SaveGame",
+    "File": "mus_NikoTengoku_SaveGame.ogg",
+    "OrigFile": "mus_NikoTengoku_SaveGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_LevelUp",
+    "File": "mus_NikoTengoku_LevelUp.ogg",
+    "OrigFile": "mus_NikoTengoku_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_GetItem01",
+    "File": "mus_NikoTengoku_GetItem01.ogg",
+    "OrigFile": "mus_NikoTengoku_GetItem01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_Fanfare01",
+    "File": "mus_NikoTengoku_Fanfare01.ogg",
+    "OrigFile": "mus_NikoTengoku_Fanfare01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_MagicalKeyHouse",
+    "File": "mus_NikoTengoku_MagicalKeyHouse.ogg",
+    "OrigFile": "mus_NikoTengoku_MagicalKeyHouse.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_MagicalKeyHouse",
+    "File": "snd_NikoTengoku_MagicalKeyHouse.ogg",
+    "OrigFile": "snd_NikoTengoku_MagicalKeyHouse.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_Jingle01",
+    "File": "snd_NikoTengoku_Jingle01.ogg",
+    "OrigFile": "snd_NikoTengoku_Jingle01.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_WakeZelda",
+    "File": "mus_NikoTengoku_WakeZelda.ogg",
+    "OrigFile": "mus_NikoTengoku_WakeZelda.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_EndCredits",
+    "File": "mus_NikoTengoku_EndCredits.ogg",
+    "OrigFile": "mus_NikoTengoku_EndCredits.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_NikoTengoku_FallScene",
+    "File": "mus_NikoTengoku_FallScene.ogg",
+    "OrigFile": "mus_NikoTengoku_FallScene.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_FallScene",
+    "File": "snd_NikoTengoku_FallScene.ogg",
+    "OrigFile": "snd_NikoTengoku_FallScene.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_EncounterEnter",
+    "File": "snd_NikoTengoku_EncounterEnter.ogg",
+    "OrigFile": "snd_NikoTengoku_EncounterEnter.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_EncounterLeave",
+    "File": "snd_NikoTengoku_EncounterLeave.ogg",
+    "OrigFile": "snd_NikoTengoku_EncounterLeave.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_Flute",
+    "File": "snd_NikoTengoku_Flute.ogg",
+    "OrigFile": "snd_NikoTengoku_Flute.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_GanonLaugh",
+    "File": "snd_NikoTengoku_GanonLaugh.ogg",
+    "OrigFile": "snd_NikoTengoku_GanonLaugh.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_PCDeath",
+    "File": "snd_NikoTengoku_PCDeath.ogg",
+    "OrigFile": "snd_NikoTengoku_PCDeath.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_PCGrunt",
+    "File": "snd_NikoTengoku_PCGrunt.ogg",
+    "OrigFile": "snd_NikoTengoku_PCGrunt.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_StrikeSolid",
+    "File": "snd_NikoTengoku_StrikeSolid.ogg",
+    "OrigFile": "snd_NikoTengoku_StrikeSolid.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_PCSwordStab",
+    "File": "snd_NikoTengoku_PCSwordStab.ogg",
+    "OrigFile": "snd_NikoTengoku_PCSwordStab.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_OpenMenu",
+    "File": "snd_NikoTengoku_OpenMenu.ogg",
+    "OrigFile": "snd_NikoTengoku_OpenMenu.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_CastSpell",
+    "File": "snd_NikoTengoku_CastSpell.ogg",
+    "OrigFile": "snd_NikoTengoku_CastSpell.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_ItemDrop",
+    "File": "snd_NikoTengoku_ItemDrop.ogg",
+    "OrigFile": "snd_NikoTengoku_ItemDrop.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_SwordBeam",
+    "File": "snd_NikoTengoku_SwordBeam.ogg",
+    "OrigFile": "snd_NikoTengoku_SwordBeam.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_CursorFileSelect",
+    "File": "snd_NikoTengoku_CursorFileSelect.ogg",
+    "OrigFile": "snd_NikoTengoku_CursorFileSelect.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_CursorNameEntry",
+    "File": "snd_NikoTengoku_CursorNameEntry.ogg",
+    "OrigFile": "snd_NikoTengoku_CursorNameEntry.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_InputLetter",
+    "File": "snd_NikoTengoku_InputLetter.ogg",
+    "OrigFile": "snd_NikoTengoku_InputLetter.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_EliminateFile",
+    "File": "snd_NikoTengoku_EliminateFile.ogg",
+    "OrigFile": "snd_NikoTengoku_EliminateFile.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_RaiseBarrier",
+    "File": "snd_NikoTengoku_RaiseBarrier.ogg",
+    "OrigFile": "snd_NikoTengoku_RaiseBarrier.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_BossExplode",
+    "File": "snd_NikoTengoku_BossExplode.ogg",
+    "OrigFile": "snd_NikoTengoku_BossExplode.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_LowHPBeep",
+    "File": "snd_NikoTengoku_LowHPBeep.ogg",
+    "OrigFile": "snd_NikoTengoku_LowHPBeep.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_NikoTengoku_FairyGreeting",
+    "File": "snd_NikoTengoku_FairyGreeting.ogg",
+    "OrigFile": "snd_NikoTengoku_FairyGreeting.mp3",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "snd_Z1_Boss_Roar_1a",
+    "File": "snd_Z1_Boss_Roar_1a.wav",
+    "OrigFile": "snd_Z1_Boss_Roar_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Stab01",
+    "File": "snd_Z1_Stab01.wav",
+    "OrigFile": "snd_Z1_Stab01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_StrikeSolid",
+    "File": "snd_Z1_StrikeSolid.wav",
+    "OrigFile": "snd_Z1_StrikeSolid.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_StrikeSolid_1",
+    "File": "snd_Z1_StrikeSolid_1.wav",
+    "OrigFile": "snd_Z1_StrikeSolid_1.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_SwordBeam",
+    "File": "snd_Z1_SwordBeam.wav",
+    "OrigFile": "snd_Z1_SwordBeam.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_LowHP",
+    "File": "snd_Z1_LowHP.wav",
+    "OrigFile": "snd_Z1_LowHP.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_LowHP_1",
+    "File": "snd_Z1_LowHP_1.wav",
+    "OrigFile": "snd_Z1_LowHP_1.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_PCDamage",
+    "File": "snd_Z1_PCDamage.wav",
+    "OrigFile": "snd_Z1_PCDamage.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_PCDeath",
+    "File": "snd_Z1_PCDeath.wav",
+    "OrigFile": "snd_Z1_PCDeath.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_EnemyDeath",
+    "File": "snd_Z1_EnemyDeath.wav",
+    "OrigFile": "snd_Z1_EnemyDeath.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Boomerang",
+    "File": "snd_Z1_Boomerang.wav",
+    "OrigFile": "snd_Z1_Boomerang.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Boomerang_1",
+    "File": "snd_Z1_Boomerang_1.wav",
+    "OrigFile": "snd_Z1_Boomerang_1.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_PlaceBomb",
+    "File": "snd_Z1_PlaceBomb.wav",
+    "OrigFile": "snd_Z1_PlaceBomb.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_FairyGreeting",
+    "File": "snd_Z1_FairyGreeting.wav",
+    "OrigFile": "snd_Z1_FairyGreeting.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Secret",
+    "File": "snd_Z1_Secret.wav",
+    "OrigFile": "snd_Z1_Secret.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Flute",
+    "File": "snd_Z1_Flute.wav",
+    "OrigFile": "snd_Z1_Flute.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_DoorOpen",
+    "File": "snd_Z1_DoorOpen.wav",
+    "OrigFile": "snd_Z1_DoorOpen.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_RevealItem",
+    "File": "snd_Z1_RevealItem.wav",
+    "OrigFile": "snd_Z1_RevealItem.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Step_1a",
+    "File": "snd_Z1_Step_1a.wav",
+    "OrigFile": "snd_Z1_Step_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Steps_1a",
+    "File": "snd_Z1_Steps_1a.wav",
+    "OrigFile": "snd_Z1_Steps_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Ding01",
+    "File": "snd_Z1_Ding01.wav",
+    "OrigFile": "snd_Z1_Ding01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Cursor01",
+    "File": "snd_Z1_Cursor01.wav",
+    "OrigFile": "snd_Z1_Cursor01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_TypeCharacter01",
+    "File": "snd_Z1_TypeCharacter01.wav",
+    "OrigFile": "snd_Z1_TypeCharacter01.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Title",
+    "File": "mus_Z1_Title.ogg",
+    "OrigFile": "mus_Z1_Title.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Overworld_Intro",
+    "File": "mus_Z1_Overworld_Intro.ogg",
+    "OrigFile": "mus_Z1_Overworld_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Overworld_Body",
+    "File": "mus_Z1_Overworld_Body.ogg",
+    "OrigFile": "mus_Z1_Overworld_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Dungeon_Body_1a",
+    "File": "mus_Z1_Dungeon_Body_1a.ogg",
+    "OrigFile": "mus_Z1_Dungeon_Body_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Dungeon_Square1_Square2_1a",
+    "File": "mus_Z1_Dungeon_Square1_Square2_1a.wav",
+    "OrigFile": "mus_Z1_Dungeon_Square1_Square2_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Dungeon_Triangle_1a",
+    "File": "mus_Z1_Dungeon_Triangle_1a.wav",
+    "OrigFile": "mus_Z1_Dungeon_Triangle_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Z1_Dungeon_Part1_Triangle_1a",
+    "File": "snd_Z1_Dungeon_Part1_Triangle_1a.wav",
+    "OrigFile": "snd_Z1_Dungeon_Part1_Triangle_1a.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Dungeon_Part1_Triangle_1a",
+    "File": "mus_Z1_Dungeon_Part1_Triangle_1a.wav",
+    "OrigFile": "mus_Z1_Dungeon_Part1_Triangle_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Dungeon2",
+    "File": "mus_Z1_Dungeon2.ogg",
+    "OrigFile": "mus_Z1_Dungeon2.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_DungeonClear",
+    "File": "mus_Z1_DungeonClear.wav",
+    "OrigFile": "mus_Z1_DungeonClear.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_ShowTriforce",
+    "File": "mus_Z1_ShowTriforce.wav",
+    "OrigFile": "mus_Z1_ShowTriforce.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_GanonDead",
+    "File": "mus_Z1_GanonDead.wav",
+    "OrigFile": "mus_Z1_GanonDead.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_GameClear",
+    "File": "mus_Z1_GameClear.wav",
+    "OrigFile": "mus_Z1_GameClear.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Credits_Intro",
+    "File": "mus_Z1_Credits_Intro.ogg",
+    "OrigFile": "mus_Z1_Credits_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Credits_Body",
+    "File": "mus_Z1_Credits_Body.ogg",
+    "OrigFile": "mus_Z1_Credits_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_GameOver_1a",
+    "File": "mus_Z1_GameOver_1a.ogg",
+    "OrigFile": "mus_Z1_GameOver_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Z1_Flute",
+    "File": "mus_Z1_Flute.wav",
+    "OrigFile": "mus_Z1_Flute.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Z1_Get_Item_1a",
+    "File": "mus_Z1_Get_Item_1a.wav",
+    "OrigFile": "mus_Z1_Get_Item_1a.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_SuperMarioBros3_MarioTransform",
+    "File": "snd_SuperMarioBros3_MarioTransform.wav",
+    "OrigFile": "snd_SuperMarioBros3_MarioTransform.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_SuperMarioBros3_CanonFiring",
+    "File": "snd_SuperMarioBros3_CanonFiring.wav",
+    "OrigFile": "snd_SuperMarioBros3_CanonFiring.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_SuperMarioBros3_CanonFiring_2ndPart",
+    "File": "snd_SuperMarioBros3_CanonFiring_2ndPart.wav",
+    "OrigFile": "snd_SuperMarioBros3_CanonFiring_2ndPart.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Castlevania2_PCLand",
+    "File": "snd_Castlevania2_PCLand.wav",
+    "OrigFile": "snd_Castlevania2_PCLand.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "snd_Castlevania2_PCDeath",
+    "File": "snd_Castlevania2_PCDeath.wav",
+    "OrigFile": "snd_Castlevania2_PCDeath.wav",
+    "Group": "audiogroup_snd",
+    "GroupID": 2,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_GameStart",
+    "File": "mus_Castlevania2_GameStart.ogg",
+    "OrigFile": "mus_Castlevania2_GameStart.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Town_Intro",
+    "File": "mus_Castlevania2_Town_Intro.ogg",
+    "OrigFile": "mus_Castlevania2_Town_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Town_Body",
+    "File": "mus_Castlevania2_Town_Body.ogg",
+    "OrigFile": "mus_Castlevania2_Town_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_BloodyTears_Intro",
+    "File": "mus_Castlevania2_BloodyTears_Intro.ogg",
+    "OrigFile": "mus_Castlevania2_BloodyTears_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_BloodyTears_Body",
+    "File": "mus_Castlevania2_BloodyTears_Body.ogg",
+    "OrigFile": "mus_Castlevania2_BloodyTears_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Night_Intro",
+    "File": "mus_Castlevania2_Night_Intro.ogg",
+    "OrigFile": "mus_Castlevania2_Night_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Night_Body",
+    "File": "mus_Castlevania2_Night_Body.ogg",
+    "OrigFile": "mus_Castlevania2_Night_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Dungeon_Intro",
+    "File": "mus_Castlevania2_Dungeon_Intro.ogg",
+    "OrigFile": "mus_Castlevania2_Dungeon_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Castlevania2_Dungeon_Body",
+    "File": "mus_Castlevania2_Dungeon_Body.ogg",
+    "OrigFile": "mus_Castlevania2_Dungeon_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Broomietunes_FileSelect01",
+    "File": "mus_Broomietunes_FileSelect01.ogg",
+    "OrigFile": "mus_Broomietunes_FileSelect01.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Broomietunes_FileSelect02",
+    "File": "mus_Broomietunes_FileSelect02.ogg",
+    "OrigFile": "mus_Broomietunes_FileSelect02.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Minigame1_Intro",
+    "File": "mus_Minigame1_Intro.ogg",
+    "OrigFile": "mus_Minigame1_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Minigame1",
+    "File": "mus_Minigame1.ogg",
+    "OrigFile": "mus_Minigame1.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Broomietunes_darklink_Intro",
+    "File": "mus_Broomietunes_darklink_Intro.ogg",
+    "OrigFile": "mus_Broomietunes_darklink_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Broomietunes_darklink_Body",
+    "File": "mus_Broomietunes_darklink_Body.ogg",
+    "OrigFile": "mus_Broomietunes_darklink_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Broomietunes_DragmireTower",
+    "File": "mus_Broomietunes_DragmireTower.ogg",
+    "OrigFile": "mus_Broomietunes_DragmireTower.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Ganon_Battle1_Intro",
+    "File": "mus_Ganon_Battle1_Intro.ogg",
+    "OrigFile": "mus_Ganon_Battle1_Intro.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Ganon_Battle1_Body",
+    "File": "mus_Ganon_Battle1_Body.ogg",
+    "OrigFile": "mus_Ganon_Battle1_Body.wav",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Basement01",
+    "File": "mus_IsabelleChiming_Basement01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Basement01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Battle",
+    "File": "mus_IsabelleChiming_Battle.ogg",
+    "OrigFile": "mus_IsabelleChiming_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_BattleJPN_Body",
+    "File": "mus_IsabelleChiming_BattleJPN_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_BattleJPN_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_BattleJPN_Intro",
+    "File": "mus_IsabelleChiming_BattleJPN_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_BattleJPN_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_BattleJPN01",
+    "File": "mus_IsabelleChiming_BattleJPN01.ogg",
+    "OrigFile": "mus_IsabelleChiming_BattleJPN01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Boss",
+    "File": "mus_IsabelleChiming_Boss.ogg",
+    "OrigFile": "mus_IsabelleChiming_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Boss_Intro",
+    "File": "mus_IsabelleChiming_Boss_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Boss_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_BossBattle01",
+    "File": "mus_IsabelleChiming_BossBattle01.ogg",
+    "OrigFile": "mus_IsabelleChiming_BossBattle01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ContinueSave01",
+    "File": "mus_IsabelleChiming_ContinueSave01.ogg",
+    "OrigFile": "mus_IsabelleChiming_ContinueSave01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Credits",
+    "File": "mus_IsabelleChiming_Credits.ogg",
+    "OrigFile": "mus_IsabelleChiming_Credits.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_DragmireTower_Body",
+    "File": "mus_IsabelleChiming_DragmireTower_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_DragmireTower_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_DragmireTower_Intro",
+    "File": "mus_IsabelleChiming_DragmireTower_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_DragmireTower_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_DragmireTower01",
+    "File": "mus_IsabelleChiming_DragmireTower01.ogg",
+    "OrigFile": "mus_IsabelleChiming_DragmireTower01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon1",
+    "File": "mus_IsabelleChiming_Dungeon1.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon1.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon1_Intro",
+    "File": "mus_IsabelleChiming_Dungeon1_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon1_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon2",
+    "File": "mus_IsabelleChiming_Dungeon2.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon2_Intro",
+    "File": "mus_IsabelleChiming_Dungeon2_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon2_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon3",
+    "File": "mus_IsabelleChiming_Dungeon3.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon3.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon3_Intro",
+    "File": "mus_IsabelleChiming_Dungeon3_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon3_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon4",
+    "File": "mus_IsabelleChiming_Dungeon4.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon4.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon4_Intro",
+    "File": "mus_IsabelleChiming_Dungeon4_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon4_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon5",
+    "File": "mus_IsabelleChiming_Dungeon5.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon5.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon5_Intro",
+    "File": "mus_IsabelleChiming_Dungeon5_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon5_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon6",
+    "File": "mus_IsabelleChiming_Dungeon6.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon6.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon6_Intro",
+    "File": "mus_IsabelleChiming_Dungeon6_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon6_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon7",
+    "File": "mus_IsabelleChiming_Dungeon7.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon7.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Dungeon7_Intro",
+    "File": "mus_IsabelleChiming_Dungeon7_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Dungeon7_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_DungeonClear",
+    "File": "mus_IsabelleChiming_DungeonClear.ogg",
+    "OrigFile": "mus_IsabelleChiming_DungeonClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_EvilHeart_Body",
+    "File": "mus_IsabelleChiming_EvilHeart_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_EvilHeart_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_EvilHeart_Intro",
+    "File": "mus_IsabelleChiming_EvilHeart_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_EvilHeart_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_EvilHeart01",
+    "File": "mus_IsabelleChiming_EvilHeart01.ogg",
+    "OrigFile": "mus_IsabelleChiming_EvilHeart01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Fanfare01",
+    "File": "mus_IsabelleChiming_Fanfare01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Fanfare01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FastTravel_Body",
+    "File": "mus_IsabelleChiming_FastTravel_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_FastTravel_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FastTravel_Intro",
+    "File": "mus_IsabelleChiming_FastTravel_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_FastTravel_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FileSelect",
+    "File": "mus_IsabelleChiming_FileSelect.ogg",
+    "OrigFile": "mus_IsabelleChiming_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FileSelect_Intro",
+    "File": "mus_IsabelleChiming_FileSelect_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_FileSelect_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FileSelect01",
+    "File": "mus_IsabelleChiming_FileSelect01.ogg",
+    "OrigFile": "mus_IsabelleChiming_FileSelect01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_FileSelect01_1",
+    "File": "mus_IsabelleChiming_FileSelect01_1.ogg",
+    "OrigFile": "mus_IsabelleChiming_FileSelect01_1.ogg",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GameClear",
+    "File": "mus_IsabelleChiming_GameClear.ogg",
+    "OrigFile": "mus_IsabelleChiming_GameClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GameOver",
+    "File": "mus_IsabelleChiming_GameOver.ogg",
+    "OrigFile": "mus_IsabelleChiming_GameOver.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GameOver_Intro",
+    "File": "mus_IsabelleChiming_GameOver_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_GameOver_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Ganon3",
+    "File": "mus_IsabelleChiming_Ganon3.ogg",
+    "OrigFile": "mus_IsabelleChiming_Ganon3.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Ganon3_Intro",
+    "File": "mus_IsabelleChiming_Ganon3_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Ganon3_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GanonFinalForm01",
+    "File": "mus_IsabelleChiming_GanonFinalForm01.ogg",
+    "OrigFile": "mus_IsabelleChiming_GanonFinalForm01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GetItem01",
+    "File": "mus_IsabelleChiming_GetItem01.ogg",
+    "OrigFile": "mus_IsabelleChiming_GetItem01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GetItem02",
+    "File": "mus_IsabelleChiming_GetItem02.ogg",
+    "OrigFile": "mus_IsabelleChiming_GetItem02.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GetSpell",
+    "File": "mus_IsabelleChiming_GetSpell.ogg",
+    "OrigFile": "mus_IsabelleChiming_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_GreatPalace01",
+    "File": "mus_IsabelleChiming_GreatPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_GreatPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_HiddenPalace01",
+    "File": "mus_IsabelleChiming_HiddenPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_HiddenPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_House01",
+    "File": "mus_IsabelleChiming_House01.ogg",
+    "OrigFile": "mus_IsabelleChiming_House01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_InDoors",
+    "File": "mus_IsabelleChiming_InDoors.ogg",
+    "OrigFile": "mus_IsabelleChiming_InDoors.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_InDoors_Intro",
+    "File": "mus_IsabelleChiming_InDoors_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_InDoors_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_IslandPalace01",
+    "File": "mus_IsabelleChiming_IslandPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_IslandPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_LevelUp",
+    "File": "mus_IsabelleChiming_LevelUp.ogg",
+    "OrigFile": "mus_IsabelleChiming_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_MazeIslandPalace01",
+    "File": "mus_IsabelleChiming_MazeIslandPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_MazeIslandPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_MidoroPalace01",
+    "File": "mus_IsabelleChiming_MidoroPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_MidoroPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Minigame_Body",
+    "File": "mus_IsabelleChiming_Minigame_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_Minigame_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Minigame_Intro",
+    "File": "mus_IsabelleChiming_Minigame_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Minigame_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Minigame01",
+    "File": "mus_IsabelleChiming_Minigame01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Minigame01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OldKasuto",
+    "File": "mus_IsabelleChiming_OldKasuto.ogg",
+    "OrigFile": "mus_IsabelleChiming_OldKasuto.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OldKasuto_Intro",
+    "File": "mus_IsabelleChiming_OldKasuto_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_OldKasuto_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OldKasuto01",
+    "File": "mus_IsabelleChiming_OldKasuto01.ogg",
+    "OrigFile": "mus_IsabelleChiming_OldKasuto01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld",
+    "File": "mus_IsabelleChiming_Overworld.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_DeathMtn",
+    "File": "mus_IsabelleChiming_Overworld_DeathMtn.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_DeathMtn.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_DeathMtn_Intro",
+    "File": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_Dragmire_Body",
+    "File": "mus_IsabelleChiming_Overworld_Dragmire_Body.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_Dragmire_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_Intro",
+    "File": "mus_IsabelleChiming_Overworld_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_MazeIsl",
+    "File": "mus_IsabelleChiming_Overworld_MazeIsl.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_MazeIsl.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Overworld_MazeIsl_Intro",
+    "File": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OverworldDeathMountain01",
+    "File": "mus_IsabelleChiming_OverworldDeathMountain01.ogg",
+    "OrigFile": "mus_IsabelleChiming_OverworldDeathMountain01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OverworldMazeIsland01",
+    "File": "mus_IsabelleChiming_OverworldMazeIsland01.ogg",
+    "OrigFile": "mus_IsabelleChiming_OverworldMazeIsland01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_OverworldStandard01",
+    "File": "mus_IsabelleChiming_OverworldStandard01.ogg",
+    "OrigFile": "mus_IsabelleChiming_OverworldStandard01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_PalaceOnTheSea01",
+    "File": "mus_IsabelleChiming_PalaceOnTheSea01.ogg",
+    "OrigFile": "mus_IsabelleChiming_PalaceOnTheSea01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ParapaPalace01",
+    "File": "mus_IsabelleChiming_ParapaPalace01.ogg",
+    "OrigFile": "mus_IsabelleChiming_ParapaPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_SaveGame",
+    "File": "mus_IsabelleChiming_SaveGame.ogg",
+    "OrigFile": "mus_IsabelleChiming_SaveGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ShadowBoss",
+    "File": "mus_IsabelleChiming_ShadowBoss.ogg",
+    "OrigFile": "mus_IsabelleChiming_ShadowBoss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ShadowBoss_Intro",
+    "File": "mus_IsabelleChiming_ShadowBoss_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_ShadowBoss_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ShadowBoss01",
+    "File": "mus_IsabelleChiming_ShadowBoss01.ogg",
+    "OrigFile": "mus_IsabelleChiming_ShadowBoss01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ThunderBird",
+    "File": "mus_IsabelleChiming_ThunderBird.ogg",
+    "OrigFile": "mus_IsabelleChiming_ThunderBird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_ThunderBird_Intro",
+    "File": "mus_IsabelleChiming_ThunderBird_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_ThunderBird_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Thunderbird01",
+    "File": "mus_IsabelleChiming_Thunderbird01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Thunderbird01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Title",
+    "File": "mus_IsabelleChiming_Title.ogg",
+    "OrigFile": "mus_IsabelleChiming_Title.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Title_Intro_1",
+    "File": "mus_IsabelleChiming_Title_Intro_1.ogg",
+    "OrigFile": "mus_IsabelleChiming_Title_Intro_1.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Title01",
+    "File": "mus_IsabelleChiming_Title01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Title01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Town",
+    "File": "mus_IsabelleChiming_Town.ogg",
+    "OrigFile": "mus_IsabelleChiming_Town.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Town_Intro",
+    "File": "mus_IsabelleChiming_Town_Intro.ogg",
+    "OrigFile": "mus_IsabelleChiming_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_Town01",
+    "File": "mus_IsabelleChiming_Town01.ogg",
+    "OrigFile": "mus_IsabelleChiming_Town01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_IsabelleChiming_WakeZelda",
+    "File": "mus_IsabelleChiming_WakeZelda.ogg",
+    "OrigFile": "mus_IsabelleChiming_WakeZelda.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Battle",
+    "File": "mus_SteelCrescent_Battle.ogg",
+    "OrigFile": "mus_SteelCrescent_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Boss",
+    "File": "mus_SteelCrescent_Boss.ogg",
+    "OrigFile": "mus_SteelCrescent_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_ContinueSave",
+    "File": "mus_SteelCrescent_ContinueSave.ogg",
+    "OrigFile": "mus_SteelCrescent_ContinueSave.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Credits_Body",
+    "File": "mus_SteelCrescent_Credits_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_Credits_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Credits_Intro",
+    "File": "mus_SteelCrescent_Credits_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_Credits_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_DarkLink",
+    "File": "mus_SteelCrescent_DarkLink.ogg",
+    "OrigFile": "mus_SteelCrescent_DarkLink.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_DeathMountain",
+    "File": "mus_SteelCrescent_DeathMountain.ogg",
+    "OrigFile": "mus_SteelCrescent_DeathMountain.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Dragmire",
+    "File": "mus_SteelCrescent_Dragmire.ogg",
+    "OrigFile": "mus_SteelCrescent_Dragmire.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_DragmireTower",
+    "File": "mus_SteelCrescent_DragmireTower.ogg",
+    "OrigFile": "mus_SteelCrescent_DragmireTower.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Dungeon_Body",
+    "File": "mus_SteelCrescent_Dungeon_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_Dungeon_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Dungeon_Intro",
+    "File": "mus_SteelCrescent_Dungeon_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_Dungeon_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Fanfare01",
+    "File": "mus_SteelCrescent_Fanfare01.ogg",
+    "OrigFile": "mus_SteelCrescent_Fanfare01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_FastTravelTunnels",
+    "File": "mus_SteelCrescent_FastTravelTunnels.ogg",
+    "OrigFile": "mus_SteelCrescent_FastTravelTunnels.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_FileSelect",
+    "File": "mus_SteelCrescent_FileSelect.ogg",
+    "OrigFile": "mus_SteelCrescent_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_FileSelect2",
+    "File": "mus_SteelCrescent_FileSelect2.ogg",
+    "OrigFile": "mus_SteelCrescent_FileSelect2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GameClear_PirateVer",
+    "File": "mus_SteelCrescent_GameClear_PirateVer.ogg",
+    "OrigFile": "mus_SteelCrescent_GameClear_PirateVer.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Ganon_FinalPhase",
+    "File": "mus_SteelCrescent_Ganon_FinalPhase.ogg",
+    "OrigFile": "mus_SteelCrescent_Ganon_FinalPhase.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Ganon01",
+    "File": "mus_SteelCrescent_Ganon01.ogg",
+    "OrigFile": "mus_SteelCrescent_Ganon01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GetItem",
+    "File": "mus_SteelCrescent_GetItem.ogg",
+    "OrigFile": "mus_SteelCrescent_GetItem.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GetItem01",
+    "File": "mus_SteelCrescent_GetItem01.ogg",
+    "OrigFile": "mus_SteelCrescent_GetItem01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GetSpell",
+    "File": "mus_SteelCrescent_GetSpell.ogg",
+    "OrigFile": "mus_SteelCrescent_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GreatPalace_Body",
+    "File": "mus_SteelCrescent_GreatPalace_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_GreatPalace_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GreatPalace_Intro",
+    "File": "mus_SteelCrescent_GreatPalace_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_GreatPalace_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GreatPalace2_Body",
+    "File": "mus_SteelCrescent_GreatPalace2_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_GreatPalace2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_GreatPalace2_Intro",
+    "File": "mus_SteelCrescent_GreatPalace2_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_GreatPalace2_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_House",
+    "File": "mus_SteelCrescent_House.ogg",
+    "OrigFile": "mus_SteelCrescent_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_LevelUp",
+    "File": "mus_SteelCrescent_LevelUp.ogg",
+    "OrigFile": "mus_SteelCrescent_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Makarrha",
+    "File": "mus_SteelCrescent_Makarrha.ogg",
+    "OrigFile": "mus_SteelCrescent_Makarrha.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_MazeIsland",
+    "File": "mus_SteelCrescent_MazeIsland.ogg",
+    "OrigFile": "mus_SteelCrescent_MazeIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_MiniGame_Body",
+    "File": "mus_SteelCrescent_MiniGame_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_MiniGame_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_OldKasuto",
+    "File": "mus_SteelCrescent_OldKasuto.ogg",
+    "OrigFile": "mus_SteelCrescent_OldKasuto.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_OldKasuto2",
+    "File": "mus_SteelCrescent_OldKasuto2.ogg",
+    "OrigFile": "mus_SteelCrescent_OldKasuto2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Overworld_Body",
+    "File": "mus_SteelCrescent_Overworld_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Overworld_Intro",
+    "File": "mus_SteelCrescent_Overworld_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_PalaceClear",
+    "File": "mus_SteelCrescent_PalaceClear.ogg",
+    "OrigFile": "mus_SteelCrescent_PalaceClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_SaveGame",
+    "File": "mus_SteelCrescent_SaveGame.ogg",
+    "OrigFile": "mus_SteelCrescent_SaveGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Thunderbird",
+    "File": "mus_SteelCrescent_Thunderbird.ogg",
+    "OrigFile": "mus_SteelCrescent_Thunderbird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Title_Body",
+    "File": "mus_SteelCrescent_Title_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Title_Intro",
+    "File": "mus_SteelCrescent_Title_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Town_Body",
+    "File": "mus_SteelCrescent_Town_Body.ogg",
+    "OrigFile": "mus_SteelCrescent_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_Town_Intro",
+    "File": "mus_SteelCrescent_Town_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent_ValleyOfDeath",
+    "File": "mus_SteelCrescent_ValleyOfDeath.ogg",
+    "OrigFile": "mus_SteelCrescent_ValleyOfDeath.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Battle",
+    "File": "mus_SteelCrescent2_Battle.ogg",
+    "OrigFile": "mus_SteelCrescent2_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Boss",
+    "File": "mus_SteelCrescent2_Boss.ogg",
+    "OrigFile": "mus_SteelCrescent2_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_ContinueSave",
+    "File": "mus_SteelCrescent2_ContinueSave.ogg",
+    "OrigFile": "mus_SteelCrescent2_ContinueSave.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Credits_Body",
+    "File": "mus_SteelCrescent2_Credits_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Credits_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_DeathMountain",
+    "File": "mus_SteelCrescent2_DeathMountain.ogg",
+    "OrigFile": "mus_SteelCrescent2_DeathMountain.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Dragmire",
+    "File": "mus_SteelCrescent2_Dragmire.ogg",
+    "OrigFile": "mus_SteelCrescent2_Dragmire.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_DragmireTower",
+    "File": "mus_SteelCrescent2_DragmireTower.ogg",
+    "OrigFile": "mus_SteelCrescent2_DragmireTower.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Dungeon_Body",
+    "File": "mus_SteelCrescent2_Dungeon_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Dungeon_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Dungeon_Intro",
+    "File": "mus_SteelCrescent2_Dungeon_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Dungeon_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Dungeon2",
+    "File": "mus_SteelCrescent2_Dungeon2.ogg",
+    "OrigFile": "mus_SteelCrescent2_Dungeon2.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_DungeonClear",
+    "File": "mus_SteelCrescent2_DungeonClear.ogg",
+    "OrigFile": "mus_SteelCrescent2_DungeonClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Fanfare",
+    "File": "mus_SteelCrescent2_Fanfare.ogg",
+    "OrigFile": "mus_SteelCrescent2_Fanfare.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_FileSelect",
+    "File": "mus_SteelCrescent2_FileSelect.ogg",
+    "OrigFile": "mus_SteelCrescent2_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Flute",
+    "File": "mus_SteelCrescent2_Flute.ogg",
+    "OrigFile": "mus_SteelCrescent2_Flute.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GameClear",
+    "File": "mus_SteelCrescent2_GameClear.ogg",
+    "OrigFile": "mus_SteelCrescent2_GameClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Ganon01_Body",
+    "File": "mus_SteelCrescent2_Ganon01_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Ganon01_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Ganon01_Intro",
+    "File": "mus_SteelCrescent2_Ganon01_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Ganon01_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Ganon02",
+    "File": "mus_SteelCrescent2_Ganon02.ogg",
+    "OrigFile": "mus_SteelCrescent2_Ganon02.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GetItem01",
+    "File": "mus_SteelCrescent2_GetItem01.ogg",
+    "OrigFile": "mus_SteelCrescent2_GetItem01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GetItem02",
+    "File": "mus_SteelCrescent2_GetItem02.ogg",
+    "OrigFile": "mus_SteelCrescent2_GetItem02.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GetSpell",
+    "File": "mus_SteelCrescent2_GetSpell.ogg",
+    "OrigFile": "mus_SteelCrescent2_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GreatPalace_Body",
+    "File": "mus_SteelCrescent2_GreatPalace_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_GreatPalace_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_GreatPalace_Intro",
+    "File": "mus_SteelCrescent2_GreatPalace_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_GreatPalace_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_House",
+    "File": "mus_SteelCrescent2_House.ogg",
+    "OrigFile": "mus_SteelCrescent2_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_House_1",
+    "File": "mus_SteelCrescent2_House_1.ogg",
+    "OrigFile": "mus_SteelCrescent2_House_1.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_LevelUp",
+    "File": "mus_SteelCrescent2_LevelUp.ogg",
+    "OrigFile": "mus_SteelCrescent2_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_MazeIsland",
+    "File": "mus_SteelCrescent2_MazeIsland.ogg",
+    "OrigFile": "mus_SteelCrescent2_MazeIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Minigame_Body",
+    "File": "mus_SteelCrescent2_Minigame_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Minigame_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Minigame_Intro",
+    "File": "mus_SteelCrescent2_Minigame_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Minigame_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_OldKasuto",
+    "File": "mus_SteelCrescent2_OldKasuto.ogg",
+    "OrigFile": "mus_SteelCrescent2_OldKasuto.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Overworld_Body",
+    "File": "mus_SteelCrescent2_Overworld_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Overworld_Intro",
+    "File": "mus_SteelCrescent2_Overworld_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_SaveGame",
+    "File": "mus_SteelCrescent2_SaveGame.ogg",
+    "OrigFile": "mus_SteelCrescent2_SaveGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_ShadowBoss",
+    "File": "mus_SteelCrescent2_ShadowBoss.ogg",
+    "OrigFile": "mus_SteelCrescent2_ShadowBoss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_SwordIsland",
+    "File": "mus_SteelCrescent2_SwordIsland.ogg",
+    "OrigFile": "mus_SteelCrescent2_SwordIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Thunderbird",
+    "File": "mus_SteelCrescent2_Thunderbird.ogg",
+    "OrigFile": "mus_SteelCrescent2_Thunderbird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Title_Body",
+    "File": "mus_SteelCrescent2_Title_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Title_Intro",
+    "File": "mus_SteelCrescent2_Title_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Town_Body",
+    "File": "mus_SteelCrescent2_Town_Body.ogg",
+    "OrigFile": "mus_SteelCrescent2_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_Town_Intro",
+    "File": "mus_SteelCrescent2_Town_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent2_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_TravelTunnels",
+    "File": "mus_SteelCrescent2_TravelTunnels.ogg",
+    "OrigFile": "mus_SteelCrescent2_TravelTunnels.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent2_WakeZelda",
+    "File": "mus_SteelCrescent2_WakeZelda.wav",
+    "OrigFile": "mus_SteelCrescent2_WakeZelda.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Battle",
+    "File": "mus_SteelCrescent3_Battle.ogg",
+    "OrigFile": "mus_SteelCrescent3_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Boss",
+    "File": "mus_SteelCrescent3_Boss.ogg",
+    "OrigFile": "mus_SteelCrescent3_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Credits_Body",
+    "File": "mus_SteelCrescent3_Credits_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Credits_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_DeathMountain",
+    "File": "mus_SteelCrescent3_DeathMountain.ogg",
+    "OrigFile": "mus_SteelCrescent3_DeathMountain.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Dragmire",
+    "File": "mus_SteelCrescent3_Dragmire.ogg",
+    "OrigFile": "mus_SteelCrescent3_Dragmire.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_DragmireTower",
+    "File": "mus_SteelCrescent3_DragmireTower.ogg",
+    "OrigFile": "mus_SteelCrescent3_DragmireTower.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Dungeon_Body",
+    "File": "mus_SteelCrescent3_Dungeon_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Dungeon_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Dungeon_Intro",
+    "File": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_Dungeon_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_FileSelect",
+    "File": "mus_SteelCrescent3_FileSelect.ogg",
+    "OrigFile": "mus_SteelCrescent3_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Ganon1And2_Body",
+    "File": "mus_SteelCrescent3_Ganon1And2_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Ganon1And2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Ganon1And2_Intro",
+    "File": "mus_SteelCrescent3_Ganon1And2_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_Ganon1And2_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_GanonPhase03",
+    "File": "mus_SteelCrescent3_GanonPhase03.ogg",
+    "OrigFile": "mus_SteelCrescent3_GanonPhase03.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_GreatPalace_Body",
+    "File": "mus_SteelCrescent3_GreatPalace_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_GreatPalace_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_GreatPalace_Intro",
+    "File": "mus_SteelCrescent3_GreatPalace_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_GreatPalace_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_House",
+    "File": "mus_SteelCrescent3_House.ogg",
+    "OrigFile": "mus_SteelCrescent3_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_MazeIsland",
+    "File": "mus_SteelCrescent3_MazeIsland.ogg",
+    "OrigFile": "mus_SteelCrescent3_MazeIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_OldKasuto",
+    "File": "mus_SteelCrescent3_OldKasuto.ogg",
+    "OrigFile": "mus_SteelCrescent3_OldKasuto.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Overworld_Body",
+    "File": "mus_SteelCrescent3_Overworld_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Overworld_Intro",
+    "File": "mus_SteelCrescent3_Overworld_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_ShadowBoss",
+    "File": "mus_SteelCrescent3_ShadowBoss.ogg",
+    "OrigFile": "mus_SteelCrescent3_ShadowBoss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Thunderbird",
+    "File": "mus_SteelCrescent3_Thunderbird.ogg",
+    "OrigFile": "mus_SteelCrescent3_Thunderbird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Title_Body",
+    "File": "mus_SteelCrescent3_Title_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Title_Intro",
+    "File": "mus_SteelCrescent3_Title_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Town_Body",
+    "File": "mus_SteelCrescent3_Town_Body.ogg",
+    "OrigFile": "mus_SteelCrescent3_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_Town_Intro",
+    "File": "mus_SteelCrescent3_Town_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent3_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent3_WakeZelda",
+    "File": "mus_SteelCrescent3_WakeZelda.ogg",
+    "OrigFile": "mus_SteelCrescent3_WakeZelda.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Battle",
+    "File": "mus_SteelCrescent4_Battle.ogg",
+    "OrigFile": "mus_SteelCrescent4_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Boss",
+    "File": "mus_SteelCrescent4_Boss.ogg",
+    "OrigFile": "mus_SteelCrescent4_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Credits",
+    "File": "mus_SteelCrescent4_Credits.ogg",
+    "OrigFile": "mus_SteelCrescent4_Credits.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_DeathMountain",
+    "File": "mus_SteelCrescent4_DeathMountain.ogg",
+    "OrigFile": "mus_SteelCrescent4_DeathMountain.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Dragmire",
+    "File": "mus_SteelCrescent4_Dragmire.ogg",
+    "OrigFile": "mus_SteelCrescent4_Dragmire.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_DragmireTower",
+    "File": "mus_SteelCrescent4_DragmireTower.ogg",
+    "OrigFile": "mus_SteelCrescent4_DragmireTower.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Dungeon_Body",
+    "File": "mus_SteelCrescent4_Dungeon_Body.ogg",
+    "OrigFile": "mus_SteelCrescent4_Dungeon_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Dungeon_Intro",
+    "File": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent4_Dungeon_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_DungeonClear",
+    "File": "mus_SteelCrescent4_DungeonClear.ogg",
+    "OrigFile": "mus_SteelCrescent4_DungeonClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_FileSelect",
+    "File": "mus_SteelCrescent4_FileSelect.ogg",
+    "OrigFile": "mus_SteelCrescent4_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_GameClear",
+    "File": "mus_SteelCrescent4_GameClear.ogg",
+    "OrigFile": "mus_SteelCrescent4_GameClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Ganon01",
+    "File": "mus_SteelCrescent4_Ganon01.ogg",
+    "OrigFile": "mus_SteelCrescent4_Ganon01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Ganon03",
+    "File": "mus_SteelCrescent4_Ganon03.ogg",
+    "OrigFile": "mus_SteelCrescent4_Ganon03.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_GetSpell",
+    "File": "mus_SteelCrescent4_GetSpell.ogg",
+    "OrigFile": "mus_SteelCrescent4_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_GreatPalace_Body",
+    "File": "mus_SteelCrescent4_GreatPalace_Body.ogg",
+    "OrigFile": "mus_SteelCrescent4_GreatPalace_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_GreatPalace_Intro",
+    "File": "mus_SteelCrescent4_GreatPalace_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent4_GreatPalace_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_House",
+    "File": "mus_SteelCrescent4_House.ogg",
+    "OrigFile": "mus_SteelCrescent4_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_LevelUp",
+    "File": "mus_SteelCrescent4_LevelUp.ogg",
+    "OrigFile": "mus_SteelCrescent4_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_MazeIsland",
+    "File": "mus_SteelCrescent4_MazeIsland.ogg",
+    "OrigFile": "mus_SteelCrescent4_MazeIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_MiniGame",
+    "File": "mus_SteelCrescent4_MiniGame.ogg",
+    "OrigFile": "mus_SteelCrescent4_MiniGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Overworld_Body",
+    "File": "mus_SteelCrescent4_Overworld_Body.ogg",
+    "OrigFile": "mus_SteelCrescent4_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Overworld_Intro",
+    "File": "mus_SteelCrescent4_Overworld_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent4_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_ShadowBoss",
+    "File": "mus_SteelCrescent4_ShadowBoss.ogg",
+    "OrigFile": "mus_SteelCrescent4_ShadowBoss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Thunderbird",
+    "File": "mus_SteelCrescent4_Thunderbird.ogg",
+    "OrigFile": "mus_SteelCrescent4_Thunderbird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Title_Body",
+    "File": "mus_SteelCrescent4_Title_Body.ogg",
+    "OrigFile": "mus_SteelCrescent4_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Title_Intro",
+    "File": "mus_SteelCrescent4_Title_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent4_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Town_Body",
+    "File": "mus_SteelCrescent4_Town_Body.ogg",
+    "OrigFile": "mus_SteelCrescent4_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_Town_Intro",
+    "File": "mus_SteelCrescent4_Town_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent4_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_TravelTunnels",
+    "File": "mus_SteelCrescent4_TravelTunnels.ogg",
+    "OrigFile": "mus_SteelCrescent4_TravelTunnels.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent4_WakeZelda",
+    "File": "mus_SteelCrescent4_WakeZelda.ogg",
+    "OrigFile": "mus_SteelCrescent4_WakeZelda.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Battle",
+    "File": "mus_SteelCrescent5_Battle.ogg",
+    "OrigFile": "mus_SteelCrescent5_Battle.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Boss",
+    "File": "mus_SteelCrescent5_Boss.ogg",
+    "OrigFile": "mus_SteelCrescent5_Boss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Credits",
+    "File": "mus_SteelCrescent5_Credits.ogg",
+    "OrigFile": "mus_SteelCrescent5_Credits.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_DeathMountain",
+    "File": "mus_SteelCrescent5_DeathMountain.ogg",
+    "OrigFile": "mus_SteelCrescent5_DeathMountain.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Dragmire",
+    "File": "mus_SteelCrescent5_Dragmire.ogg",
+    "OrigFile": "mus_SteelCrescent5_Dragmire.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_DragmireTower",
+    "File": "mus_SteelCrescent5_DragmireTower.ogg",
+    "OrigFile": "mus_SteelCrescent5_DragmireTower.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Dungeon_Body",
+    "File": "mus_SteelCrescent5_Dungeon_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_Dungeon_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Dungeon_Intro",
+    "File": "mus_SteelCrescent5_Dungeon_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_Dungeon_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_DungeonClear",
+    "File": "mus_SteelCrescent5_DungeonClear.ogg",
+    "OrigFile": "mus_SteelCrescent5_DungeonClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_DungeonTheme02",
+    "File": "mus_SteelCrescent5_DungeonTheme02.ogg",
+    "OrigFile": "mus_SteelCrescent5_DungeonTheme02.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_FileSelect",
+    "File": "mus_SteelCrescent5_FileSelect.ogg",
+    "OrigFile": "mus_SteelCrescent5_FileSelect.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_GameClear",
+    "File": "mus_SteelCrescent5_GameClear.ogg",
+    "OrigFile": "mus_SteelCrescent5_GameClear.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Ganon01",
+    "File": "mus_SteelCrescent5_Ganon01.ogg",
+    "OrigFile": "mus_SteelCrescent5_Ganon01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Ganon03",
+    "File": "mus_SteelCrescent5_Ganon03.ogg",
+    "OrigFile": "mus_SteelCrescent5_Ganon03.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_GetSpell",
+    "File": "mus_SteelCrescent5_GetSpell.ogg",
+    "OrigFile": "mus_SteelCrescent5_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_GreatPalace_Body",
+    "File": "mus_SteelCrescent5_GreatPalace_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_GreatPalace_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_GreatPalace_Intro",
+    "File": "mus_SteelCrescent5_GreatPalace_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_GreatPalace_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_House",
+    "File": "mus_SteelCrescent5_House.ogg",
+    "OrigFile": "mus_SteelCrescent5_House.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_LevelUp",
+    "File": "mus_SteelCrescent5_LevelUp.ogg",
+    "OrigFile": "mus_SteelCrescent5_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_MazeIsland_Body",
+    "File": "mus_SteelCrescent5_MazeIsland_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_MazeIsland_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_MazeIsland_Intro",
+    "File": "mus_SteelCrescent5_MazeIsland_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_MazeIsland_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_MiniGame",
+    "File": "mus_SteelCrescent5_MiniGame.ogg",
+    "OrigFile": "mus_SteelCrescent5_MiniGame.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Overworld_Body",
+    "File": "mus_SteelCrescent5_Overworld_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_Overworld_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Overworld_Intro",
+    "File": "mus_SteelCrescent5_Overworld_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_Overworld_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_ShadowBoss",
+    "File": "mus_SteelCrescent5_ShadowBoss.ogg",
+    "OrigFile": "mus_SteelCrescent5_ShadowBoss.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_SwordIsland",
+    "File": "mus_SteelCrescent5_SwordIsland.ogg",
+    "OrigFile": "mus_SteelCrescent5_SwordIsland.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Thunderbird",
+    "File": "mus_SteelCrescent5_Thunderbird.ogg",
+    "OrigFile": "mus_SteelCrescent5_Thunderbird.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Title_Body",
+    "File": "mus_SteelCrescent5_Title_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_Title_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Title_Intro",
+    "File": "mus_SteelCrescent5_Title_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_Title_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Town_Body",
+    "File": "mus_SteelCrescent5_Town_Body.ogg",
+    "OrigFile": "mus_SteelCrescent5_Town_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_Town_Intro",
+    "File": "mus_SteelCrescent5_Town_Intro.ogg",
+    "OrigFile": "mus_SteelCrescent5_Town_Intro.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_SteelCrescent5_TravelTunnels",
+    "File": "mus_SteelCrescent5_TravelTunnels.ogg",
+    "OrigFile": "mus_SteelCrescent5_TravelTunnels.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Battle1_Body",
+    "File": "mus_Wyng1_Battle1_Body.ogg",
+    "OrigFile": "mus_Wyng1_Battle1_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Battle2_Body",
+    "File": "mus_Wyng1_Battle2_Body.ogg",
+    "OrigFile": "mus_Wyng1_Battle2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_BossBattle01",
+    "File": "mus_Wyng1_BossBattle01.wav",
+    "OrigFile": "mus_Wyng1_BossBattle01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Bulblin01",
+    "File": "mus_Wyng1_Bulblin01.wav",
+    "OrigFile": "mus_Wyng1_Bulblin01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_CompleteContainer",
+    "File": "mus_Wyng1_CompleteContainer.ogg",
+    "OrigFile": "mus_Wyng1_CompleteContainer.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_ContinueSave_Body",
+    "File": "mus_Wyng1_ContinueSave_Body.ogg",
+    "OrigFile": "mus_Wyng1_ContinueSave_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Credits",
+    "File": "mus_Wyng1_Credits.ogg",
+    "OrigFile": "mus_Wyng1_Credits.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_DeathMountain01",
+    "File": "mus_Wyng1_DeathMountain01.wav",
+    "OrigFile": "mus_Wyng1_DeathMountain01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_DragmireTower01",
+    "File": "mus_Wyng1_DragmireTower01.wav",
+    "OrigFile": "mus_Wyng1_DragmireTower01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Dungeon01",
+    "File": "mus_Wyng1_Dungeon01.wav",
+    "OrigFile": "mus_Wyng1_Dungeon01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_DungeonClear_Body",
+    "File": "mus_Wyng1_DungeonClear_Body.ogg",
+    "OrigFile": "mus_Wyng1_DungeonClear_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_FastTravelTunnels_Body",
+    "File": "mus_Wyng1_FastTravelTunnels_Body.ogg",
+    "OrigFile": "mus_Wyng1_FastTravelTunnels_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_FileSelect_Body",
+    "File": "mus_Wyng1_FileSelect_Body.ogg",
+    "OrigFile": "mus_Wyng1_FileSelect_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_GameClear_Body",
+    "File": "mus_Wyng1_GameClear_Body.ogg",
+    "OrigFile": "mus_Wyng1_GameClear_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Ganon01",
+    "File": "mus_Wyng1_Ganon01.wav",
+    "OrigFile": "mus_Wyng1_Ganon01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_GetSpell",
+    "File": "mus_Wyng1_GetSpell.ogg",
+    "OrigFile": "mus_Wyng1_GetSpell.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_GreatPalace01",
+    "File": "mus_Wyng1_GreatPalace01.wav",
+    "OrigFile": "mus_Wyng1_GreatPalace01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_House_Body",
+    "File": "mus_Wyng1_House_Body.ogg",
+    "OrigFile": "mus_Wyng1_House_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_LevelUp",
+    "File": "mus_Wyng1_LevelUp.ogg",
+    "OrigFile": "mus_Wyng1_LevelUp.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_MazeIsland_Body",
+    "File": "mus_Wyng1_MazeIsland_Body.ogg",
+    "OrigFile": "mus_Wyng1_MazeIsland_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Minigame_Body",
+    "File": "mus_Wyng1_Minigame_Body.ogg",
+    "OrigFile": "mus_Wyng1_Minigame_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_OldKasuto_Body",
+    "File": "mus_Wyng1_OldKasuto_Body.ogg",
+    "OrigFile": "mus_Wyng1_OldKasuto_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Overworld01",
+    "File": "mus_Wyng1_Overworld01.wav",
+    "OrigFile": "mus_Wyng1_Overworld01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_PrincessZeldaQuest1_Body",
+    "File": "mus_Wyng1_PrincessZeldaQuest1_Body.ogg",
+    "OrigFile": "mus_Wyng1_PrincessZeldaQuest1_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_PrincessZeldaQuest2_Body",
+    "File": "mus_Wyng1_PrincessZeldaQuest2_Body.ogg",
+    "OrigFile": "mus_Wyng1_PrincessZeldaQuest2_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_ShadowBoss_Body",
+    "File": "mus_Wyng1_ShadowBoss_Body.ogg",
+    "OrigFile": "mus_Wyng1_ShadowBoss_Body.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsCompressed, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Thunderbird01",
+    "File": "mus_Wyng1_Thunderbird01.wav",
+    "OrigFile": "mus_Wyng1_Thunderbird01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Title01",
+    "File": "mus_Wyng1_Title01.wav",
+    "OrigFile": "mus_Wyng1_Title01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  },
+  {
+    "Name": "mus_Wyng1_Town01",
+    "File": "mus_Wyng1_Town01.wav",
+    "OrigFile": "mus_Wyng1_Town01.mp3",
+    "Group": "audiogroup_mus",
+    "GroupID": 1,
+    "Volume": 1,
+    "Pitch": 0,
+    "Flags": "IsEmbedded, Regular"
+  }
+]

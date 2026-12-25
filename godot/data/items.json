@@ -1,0 +1,247 @@
+{
+ "ItmA0": {
+  "bit": 1,
+  "hold": 1,
+  "sprite": "spr_Item_Candle",
+  "sprite_id": 435,
+  "type": "_CANDLE"
+ },
+ "ItmA1": {
+  "bit": 2,
+  "hold": 1,
+  "sprite": "spr_Item_Glove",
+  "sprite_id": 436,
+  "type": "_GLOVE"
+ },
+ "ItmA2": {
+  "bit": 4,
+  "hold": 1,
+  "sprite": "spr_Item_Raft",
+  "sprite_id": 437,
+  "type": "_RAFT"
+ },
+ "ItmA3": {
+  "bit": 8,
+  "hold": 1,
+  "sprite": "spr_Item_Boots",
+  "sprite_id": 438,
+  "type": "_BOOTS"
+ },
+ "ItmA4": {
+  "bit": 16,
+  "hold": 1,
+  "sprite": "spr_Item_Flute",
+  "sprite_id": 440,
+  "type": "_FLUTE"
+ },
+ "ItmA5": {
+  "bit": 32,
+  "hold": 1,
+  "sprite": "spr_Item_Cross_1a_1",
+  "sprite_id": 442,
+  "type": "_CROSS"
+ },
+ "ItmA6": {
+  "bit": 64,
+  "hold": 1,
+  "sprite": "spr_Item_Hammer",
+  "sprite_id": 443,
+  "type": "_HAMMER"
+ },
+ "ItmA7": {
+  "bit": 32768,
+  "hold": 1,
+  "sprite": "spr_Item_Sword_1a_3",
+  "sprite_id": 455,
+  "type": "_SWORD"
+ },
+ "ItmA8": {
+  "bit": 256,
+  "hold": 1,
+  "sprite": "spr_FairyA",
+  "sprite_id": 665,
+  "type": "_RFAIRY"
+ },
+ "ItmA9": {
+  "bit": 128,
+  "hold": 1,
+  "sprite": "spr_Item_Bracelet_1b",
+  "sprite_id": 449,
+  "type": "_BRACELET"
+ },
+ "ItmAA": {
+  "bit": 1024,
+  "hold": 1,
+  "sprite": "spr_Item_Book_1b",
+  "sprite_id": 454,
+  "type": "_BOOK"
+ },
+ "ItmAB": {
+  "bit": 2048,
+  "hold": 1,
+  "sprite": "spr_Item_Meat_1a",
+  "sprite_id": 457,
+  "type": "_MEAT"
+ },
+ "ItmAC": {
+  "bit": 16384,
+  "hold": 1,
+  "sprite": "spr_Item_Necklace",
+  "sprite_id": 452,
+  "type": "_PENDANT"
+ },
+ "ItmAD": {
+  "bit": 512,
+  "hold": 1,
+  "sprite": "spr_Item_Mask_1a",
+  "sprite_id": 459,
+  "type": "_MASK"
+ },
+ "ItmAE": {
+  "bit": 4096,
+  "hold": 1,
+  "sprite": "spr_Item_Shield_2a_2",
+  "sprite_id": 456,
+  "type": "_SHIELD"
+ },
+ "ItmAF": {
+  "bit": 8192,
+  "hold": 1,
+  "sprite": "spr_Item_Ring",
+  "sprite_id": 450,
+  "type": "_RING"
+ },
+ "ItmB0": {
+  "bit": 0,
+  "hold": 1,
+  "sprite": "spr_ItemContainer_Piece_HP_1b",
+  "sprite_id": 488,
+  "type": "_HEART"
+ },
+ "ItmB1": {
+  "bit": 0,
+  "hold": 1,
+  "sprite": "spr_Bottle_6a",
+  "sprite_id": 501,
+  "type": "_MAGIC"
+ },
+ "ItmC0": {
+  "bit": 262144,
+  "hold": 1,
+  "sprite": "spr_Item_Trophy",
+  "sprite_id": 473,
+  "type": "_TROPHY"
+ },
+ "ItmC1": {
+  "bit": 65536,
+  "hold": 1,
+  "sprite": "spr_Item_Map",
+  "sprite_id": 446,
+  "type": "_NOTE"
+ },
+ "ItmC2": {
+  "bit": 131072,
+  "hold": 1,
+  "sprite": "spr_Item_Mirror",
+  "sprite_id": 462,
+  "type": "_MIRROR"
+ },
+ "ItmC3": {
+  "bit": 524288,
+  "hold": 1,
+  "sprite": "spr_Item_Flower_1a",
+  "sprite_id": 476,
+  "type": "_FLOWER"
+ },
+ "ItmC4": {
+  "bit": 1048576,
+  "hold": 1,
+  "sprite": "spr_Item_Child",
+  "sprite_id": 472,
+  "type": "_CHILD"
+ },
+ "ItmC5": {
+  "bit": 2097152,
+  "hold": 1,
+  "sprite": "spr_Item_Bottle_8a",
+  "sprite_id": 509,
+  "type": "_BOTTLE"
+ },
+ "ItmD0": {
+  "bit": 0,
+  "hold": 0,
+  "sprite": "spr_Item_Key_2a",
+  "sprite_id": 469,
+  "type": "_KEY"
+ },
+ "ItmE0": {
+  "bit": 0,
+  "hold": 0,
+  "sprite": "spr_Item_Bottle",
+  "sprite_id": 467,
+  "type": "_JAR"
+ },
+ "ItmF0": {
+  "bit": 0,
+  "hold": 0,
+  "sprite": "spr_Item_PBag",
+  "sprite_id": 463,
+  "type": "_PBAG"
+ },
+ "ItmG0": {
+  "bit": 0,
+  "hold": 1,
+  "sprite": "spr_Item_LifeDoll_1b",
+  "sprite_id": 466,
+  "type": "_1UP"
+ },
+ "ItmH0": {
+  "bit": 0,
+  "hold": 1,
+  "sprite": "spr_Triforce_1a",
+  "sprite_id": 479,
+  "type": "_TRIFORCE"
+ },
+ "ItmK6": {
+  "bit": 4194304,
+  "hold": 1,
+  "sprite": "spr_Item_Skull_key_1a_1",
+  "sprite_id": 445,
+  "type": "_ALLKEY"
+ },
+ "ItmK7": {
+  "bit": 134217728,
+  "hold": 1,
+  "sprite": "spr_Item_Feather_1a",
+  "sprite_id": 458,
+  "type": "_FEATHER"
+ },
+ "ItmK8": {
+  "bit": 8388608,
+  "hold": 1,
+  "sprite": "spr_Item_Map_2a",
+  "sprite_id": 447,
+  "type": "_MAP1"
+ },
+ "ItmK9": {
+  "bit": 16777216,
+  "hold": 1,
+  "sprite": "spr_Item_Map_2b",
+  "sprite_id": 448,
+  "type": "_MAP2"
+ },
+ "ItmKB": {
+  "bit": 67108864,
+  "hold": 1,
+  "sprite": "spr_Item_Melody1_1a",
+  "sprite_id": 460,
+  "type": "_MELODY"
+ },
+ "ItmS0": {
+  "bit": 4294967296,
+  "hold": 1,
+  "sprite": "spr_SpellItem01",
+  "sprite_id": 524,
+  "type": "_SPELL"
+ }
+}

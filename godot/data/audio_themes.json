@@ -1,0 +1,358 @@
+{
+ "_Basement01": {
+  "file": "mus_House_1a_Triangle_1a.ogg",
+  "vol": 1.0
+ },
+ "_Battle1": {
+  "file": "mus_Battle_Main_1a.ogg",
+  "vol": 1.0
+ },
+ "_Battle2": {
+  "file": "mus_Battle_Main_1a.ogg",
+  "vol": 1.0
+ },
+ "_BlockBreak": {
+  "file": "snd_Break_Block_1a.wav",
+  "vol": 1.0
+ },
+ "_Boomerang": {
+  "file": "snd_Boomerang_1a.wav",
+  "vol": 1.0
+ },
+ "_Boss01": {
+  "file": "mus_Boss_Battle_1a.ogg",
+  "vol": 1.0
+ },
+ "_Boss_Explode": {
+  "file": "snd_Boss_Explode_1a.wav",
+  "vol": 1.0
+ },
+ "_BridgeCrumble": {
+  "file": "snd_Crumble_Bridge_1a.wav",
+  "vol": 1.0
+ },
+ "_Bulblin": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Cast_Spell": {
+  "file": "snd_Cast_Spell_1a.wav",
+  "vol": 1.0
+ },
+ "_ChooseChar": {
+  "file": "snd_Choose_Char_1a.wav",
+  "vol": 1.0
+ },
+ "_ContinueSave": {
+  "file": "mus_Z1_GameOver_1a.ogg",
+  "vol": 1.0
+ },
+ "_Credits": {
+  "file": "mus_End_Credits_1a.ogg",
+  "vol": 1.0
+ },
+ "_CursorFileSelect": {
+  "file": "snd_Cursor_Move_2a.wav",
+  "vol": 1.0
+ },
+ "_CursorRegisterName": {
+  "file": "snd_Cursor_Move_3a.wav",
+  "vol": 1.0
+ },
+ "_CursorSpellMenu": {
+  "file": "snd_Cursor_Move_1a.wav",
+  "vol": 1.0
+ },
+ "_Darunia": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon1": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon2": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon3": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon4": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon5": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon6": {
+  "file": "mus_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon7": {
+  "file": "mus_Great_Palace_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Dungeon8": {
+  "file": "mus_Broomietunes_DragmireTower.ogg",
+  "vol": 1.0
+ },
+ "_ElevatorMove": {
+  "file": "snd_Elevator_Move_1a.wav",
+  "vol": 1.0
+ },
+ "_EliminateFile": {
+  "file": "snd_Eliminate_file_1a.wav",
+  "vol": 1.0
+ },
+ "_Encounter_Enter": {
+  "file": "snd_Encounter_Enter_1a.wav",
+  "vol": 1.0
+ },
+ "_Encounter_Leave": {
+  "file": "snd_Encounter_Leave_1a.wav",
+  "vol": 1.0
+ },
+ "_EnemyDeath": {
+  "file": "snd_Death_Enemy_1a.wav",
+  "vol": 1.0
+ },
+ "_FairyFly": {
+  "file": "snd_Item_Drop_1a.wav",
+  "vol": 1.0
+ },
+ "_Fairy_Greeting": {
+  "file": "snd_Anounce_Fairy_1a.wav",
+  "vol": 1.0
+ },
+ "_FallScene_Sound": {
+  "file": "snd_FallScene01.wav",
+  "vol": 1.0
+ },
+ "_Fanfare": {
+  "file": "mus_Fanfare01.ogg",
+  "vol": 1.0
+ },
+ "_FileSelect": {
+  "file": "mus_Broomietunes_FileSelect01.ogg",
+  "vol": 1.0
+ },
+ "_Flute": {
+  "file": "snd_Flute_Item_1a.wav",
+  "vol": 1.0
+ },
+ "_GameClear": {
+  "file": "mus_Victory_Fanfare_1a.ogg",
+  "vol": 1.0
+ },
+ "_GannonLaugh": {
+  "file": "snd_Laugh_Ganon_1a.wav",
+  "vol": 1.0
+ },
+ "_Ganon1": {
+  "file": "mus_Boss_Battle_1a.ogg",
+  "vol": 1.0
+ },
+ "_Ganon2": {
+  "file": "mus_Shadow_Link_1a.ogg",
+  "vol": 1.0
+ },
+ "_Ganon3": {
+  "file": "mus_Ganon_Battle1_Body.ogg",
+  "vol": 1.0
+ },
+ "_GetItem01": {
+  "file": "mus_GetItem01.ogg",
+  "vol": 1.0
+ },
+ "_GetItem02": {
+  "file": "mus_GetItem02.ogg",
+  "vol": 1.0
+ },
+ "_GetSpell": {
+  "file": "mus_Get_Spell_1a.ogg",
+  "vol": 1.0
+ },
+ "_HitShield": {
+  "file": "snd_Ding_Shield_1a.wav",
+  "vol": 1.0
+ },
+ "_House01": {
+  "file": "mus_House_1a.ogg",
+  "vol": 1.0
+ },
+ "_ItemDrop": {
+  "file": "snd_Item_Drop_1a.wav",
+  "vol": 1.0
+ },
+ "_LevelUp": {
+  "file": "mus_Level_Up_1a.ogg",
+  "vol": 1.0
+ },
+ "_LowHPBeep": {
+  "file": "snd_Beep_Low_HP_1a_1.wav",
+  "vol": 1.0
+ },
+ "_MagicalKeyHouse": {
+  "file": "snd_MagicalKeyHouse.wav",
+  "vol": 1.0
+ },
+ "_Mido": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Minigame01": {
+  "file": "mus_Minigame1.ogg",
+  "vol": 1.0
+ },
+ "_Nabooru": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_New_Kasuto": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Old_Kasuto": {
+  "file": "mus_House_1a.ogg",
+  "vol": 1.0
+ },
+ "_OpenGUI": {
+  "file": "snd_GUI_Open_1a.wav",
+  "vol": 1.0
+ },
+ "_Open_LockedDoor": {
+  "file": "snd_Lock_Open_1a.wav",
+  "vol": 1.0
+ },
+ "_Overworld_DeathMountain": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_Overworld_Dragmire": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_Overworld_Makarrha": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_Overworld_MazeIsland": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_Overworld_Standard": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_Overworld_ValleyOfDeath": {
+  "file": "mus_Overworld_Body_1a.ogg",
+  "vol": 0.9
+ },
+ "_PC_Damage": {
+  "file": "snd_Grunt_PC_1a.wav",
+  "vol": 1.0
+ },
+ "_PC_Death": {
+  "file": "snd_Death_PC_1a.wav",
+  "vol": 1.0
+ },
+ "_PlaceCrystal": {
+  "file": "mus_PlaceCrystal01.ogg",
+  "vol": 1.0
+ },
+ "_RaiseBarrier": {
+  "file": "snd_Raise_Barrier_1a.wav",
+  "vol": 1.0
+ },
+ "_Rauru": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Ruto": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_Saria": {
+  "file": "mus_Town_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_SaveGame": {
+  "file": "mus_SaveGame_Default.ogg",
+  "vol": 1.0
+ },
+ "_Secret": {
+  "file": "snd_Z1_Secret.wav",
+  "vol": 1.0
+ },
+ "_ShadowBoss01": {
+  "file": "mus_Broomietunes_darklink_Body.ogg",
+  "vol": 1.0
+ },
+ "_ShadowBoss02": {
+  "file": "mus_Broomietunes_darklink_Body.ogg",
+  "vol": 1.0
+ },
+ "_SpikeTrap": {
+  "file": "snd_Type_Char_1a.wav",
+  "vol": 1.0
+ },
+ "_Stab": {
+  "file": "snd_Sword_Stab_1a.wav",
+  "vol": 1.0
+ },
+ "_StabItem": {
+  "file": "snd_Sword_Beam_1a.wav",
+  "vol": 0.6
+ },
+ "_StrikeEnemy": {
+  "file": "snd_Strike_Enemy_1a.wav",
+  "vol": 1.0
+ },
+ "_StrikeSolid": {
+  "file": "snd_Strike_Solid_1a.wav",
+  "vol": 0.6
+ },
+ "_Sword_Beam": {
+  "file": "snd_Sword_Beam_1a.wav",
+  "vol": 0.6
+ },
+ "_Title": {
+  "file": "mus_Title_Body_1a.ogg",
+  "vol": 1.0
+ },
+ "_TypeChar": {
+  "file": "snd_Type_Char_1a.wav",
+  "vol": 1.0
+ },
+ "_WakeZelda": {
+  "file": "mus_Wake_Zelda_1a.ogg",
+  "vol": 1.0
+ },
+ "_WakeZelda2": {
+  "file": "mus_Wake_Zelda_1a.ogg",
+  "vol": 1.0
+ },
+ "_WalkWater01": {
+  "file": "snd_Walk_Water_1a.wav",
+  "vol": 1.0
+ },
+ "_WalkWater02": {
+  "file": "snd_Walk_Water_1b.wav",
+  "vol": 1.0
+ },
+ "_Warp_Flute": {
+  "file": "snd_MagicalKeyHouse.wav",
+  "vol": 1.0
+ },
+ "_XPTick": {
+  "file": "snd_Cursor_Move_1a.wav",
+  "vol": 1.0
+ },
+ "_ZeldaTalk": {
+  "file": "snd_Item_Drop_1a.wav",
+  "vol": 1.0
+ }
+}

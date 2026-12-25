@@ -1,0 +1,1 @@
+NextLifeScreen_Create();

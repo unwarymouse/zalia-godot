@@ -1,0 +1,490 @@
+{
+ "MegmA": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 4,
+  "xp": 5,
+  "speed": 12,
+  "spr_a": "spr_Megmat1",
+  "spr_b": "spr_Megmat2",
+  "h": 16,
+  "ai": "megmat"
+ },
+ "Ache01": {
+  "arch": "float",
+  "pal": "BLU",
+  "hp": 3,
+  "xp": 3,
+  "speed": 8,
+  "spr_a": "spr_Ache1",
+  "spr_b": "spr_Ache2",
+  "h": 16,
+  "ver_stats": {
+   "2": {
+    "hp": 8,
+    "xp": 10,
+    "pal": "RED"
+   }
+  },
+  "ai": "ache",
+  "projectile": "fireball1",
+  "projectile_ver": 2,
+  "attack_dist": 32
+ },
+ "GeldA": {
+  "arch": "walk",
+  "pal": "PUR",
+  "hp": 8,
+  "xp": 5,
+  "speed": 4,
+  "spr_a": "spr_Geldarm1_WRB",
+  "spr_b": "spr_Geldarm2_WRB",
+  "h": 16,
+  "ai": "geldarm"
+ },
+ "Bagin01": {
+  "arch": "float",
+  "pal": "ORG",
+  "hp": 3,
+  "xp": 5,
+  "speed": 6,
+  "spr_a": "spr_Bagin_1a",
+  "spr_b": "spr_Bagin_1b",
+  "h": 16,
+  "ver_stats": {
+   "2": {
+    "xp": 7,
+    "pal": "RED"
+   }
+  },
+  "ai": "bagin",
+  "projectile": "risingbubble",
+  "projectile_ver": 1
+ },
+ "Aneru01": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 12,
+  "xp": 20,
+  "speed": 8,
+  "spr_a": "spr_Aneru1",
+  "spr_b": "spr_Aneru2",
+  "h": 16,
+  "ver_stats": {
+   "3": {
+    "xp": 30,
+    "pal": "RED"
+   }
+  },
+  "ai": "octorok",
+  "projectile": "rock2",
+  "projectile_ver": 1
+ },
+ "LowdA": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 4,
+  "xp": 3,
+  "speed": 8,
+  "spr_a": "spr_Lowder1",
+  "spr_b": "spr_Lowder2",
+  "h": 16,
+  "ai": "lowder"
+ },
+ "StalA": {
+  "arch": "hop",
+  "pal": "RED",
+  "hp": 8,
+  "xp": 30,
+  "speed": 16,
+  "spr_a": "spr_Stalfos_body1",
+  "spr_b": "spr_Stalfos_body2",
+  "h": 32,
+  "ver_stats": {
+   "2": {
+    "hp": 12,
+    "xp": 50,
+    "pal": "BLU"
+   }
+  },
+  "ai": "stalfos"
+ },
+ "DeelA": {
+  "arch": "float",
+  "pal": "RED",
+  "hp": 3,
+  "xp": 2,
+  "speed": 6,
+  "spr_a": "spr_Deeler1",
+  "spr_b": "spr_Deeler1",
+  "h": 16,
+  "ver_stats": {
+   "2": {
+    "hp": 4,
+    "xp": 3,
+    "pal": "BLU"
+   }
+  },
+  "ai": "deeler"
+ },
+ "Blaze01": {
+  "arch": "float",
+  "pal": "RED",
+  "hp": 8,
+  "xp": 5,
+  "speed": 10,
+  "spr_a": "spr_Flame1",
+  "spr_b": "spr_Flame2",
+  "h": 16,
+  "ver_stats": {
+   "3": {
+    "hp": 1,
+    "xp": 0
+   },
+   "4": {
+    "hp": 1,
+    "xp": 0
+   },
+   "5": {
+    "hp": 1,
+    "xp": 0
+   },
+   "6": {
+    "hp": 1,
+    "xp": 0,
+    "pal": "BLU"
+   }
+  }
+ },
+ "GoriA": {
+  "arch": "walk",
+  "pal": "ORG",
+  "hp": 12,
+  "xp": 20,
+  "speed": 12,
+  "spr_a": "spr_Goriya_A1",
+  "spr_b": "spr_Goriya_A2",
+  "h": 32,
+  "ver_stats": {
+   "2": {
+    "hp": 14,
+    "pal": "RED"
+   },
+   "3": {
+    "hp": 18,
+    "xp": 30,
+    "pal": "BLU"
+   }
+  },
+  "ai": "goriya",
+  "projectile": "boomerang",
+  "projectile_ver": 1,
+  "attack_dist": 96
+ },
+ "TektA": {
+  "arch": "hop",
+  "pal": "BLU",
+  "hp": 24,
+  "xp": 50,
+  "speed": 16,
+  "spr_a": "spr_Tektite1",
+  "spr_b": "spr_Tektite2",
+  "h": 16,
+  "ai": "tektite",
+  "projectile": "bullet2",
+  "projectile_ver": 1
+ },
+ "WosuA": {
+  "arch": "walk",
+  "pal": "ORG",
+  "hp": 2,
+  "xp": 0,
+  "speed": 16,
+  "spr_a": "spr_Wosu1",
+  "spr_b": "spr_Wosu2",
+  "h": 32,
+  "ai": "wosu",
+  "projectile": "flame1",
+  "projectile_ver": 1
+ },
+ "Ra__A": {
+  "arch": "float",
+  "pal": "BLU",
+  "hp": 32,
+  "xp": 20,
+  "speed": 8,
+  "spr_a": "spr_Ra1",
+  "spr_b": "spr_Ra2",
+  "h": 16,
+  "ver_stats": {
+   "2": {
+    "hp": 56
+   },
+   "3": {
+    "hp": 96,
+    "xp": 30,
+    "pal": "ORG"
+   }
+  },
+  "ai": "ra"
+ },
+ "DairA": {
+  "arch": "walk",
+  "pal": "ORG",
+  "hp": 18,
+  "xp": 70,
+  "speed": 12,
+  "spr_a": "spr_Daira1",
+  "spr_b": "spr_Daira2",
+  "h": 32,
+  "ver_stats": {
+   "2": {
+    "hp": 24,
+    "xp": 100,
+    "pal": "RED"
+   }
+  },
+  "ai": "daira",
+  "projectile": "axe",
+  "projectile_ver": 1
+ },
+ "LeevA": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 16,
+  "xp": 10,
+  "speed": 8,
+  "spr_a": "spr_Leever1",
+  "spr_b": "spr_Leever2",
+  "h": 16,
+  "ai": "leever"
+ },
+ "Moa_B": {
+  "arch": "float",
+  "pal": "ORG",
+  "hp": 16,
+  "xp": 50,
+  "speed": 8,
+  "spr_a": "spr_Moa1",
+  "spr_b": "spr_Moa2",
+  "h": 16,
+  "projectile": "flame1",
+  "projectile_ver": 1
+ },
+ "Atta01": {
+  "arch": "walk",
+  "pal": "RED",
+  "hp": 32,
+  "xp": 25,
+  "speed": 10,
+  "spr_a": "spr_Atta_1a",
+  "spr_b": "spr_Atta_1a",
+  "h": 16,
+  "ai": "atta",
+  "projectile": "flame2v1",
+  "projectile_ver": 1
+ },
+ "Wheep": {
+  "arch": "float",
+  "pal": "BLU",
+  "hp": 2,
+  "xp": 7,
+  "speed": 6,
+  "spr_a": "spr_Wheep_1a",
+  "spr_b": "spr_Wheep_1a",
+  "h": 16,
+  "ai": "wheep"
+ },
+ "GumaA": {
+  "arch": "walk",
+  "pal": "RED",
+  "hp": 16,
+  "xp": 50,
+  "speed": 8,
+  "spr_a": "spr_Guma1",
+  "spr_b": "spr_Guma2",
+  "h": 32,
+  "ai": "guma",
+  "projectile": "bolo",
+  "projectile_ver": 1
+ },
+ "Boon01": {
+  "arch": "float",
+  "pal": "BLU",
+  "hp": 8,
+  "xp": 50,
+  "speed": 10,
+  "spr_a": "spr_Boon1",
+  "spr_b": "spr_Boon2",
+  "h": 16,
+  "ai": "boon",
+  "projectile": "rock3",
+  "projectile_ver": 1
+ },
+ "MagnA": {
+  "arch": "float",
+  "pal": "RED",
+  "hp": 1,
+  "xp": 10,
+  "speed": 6,
+  "spr_a": "spr_Magnot_1a",
+  "spr_b": "spr_Magnot_1b",
+  "h": 16,
+  "ai": "magnot"
+ },
+ "WizaA": {
+  "arch": "float",
+  "pal": "RED",
+  "hp": 1,
+  "xp": 100,
+  "speed": 8,
+  "spr_a": "spr_Wizard1",
+  "spr_b": "spr_Wizard2",
+  "h": 32,
+  "ai": "caster",
+  "projectile": "soundwave",
+  "projectile_ver": 1
+ },
+ "ZoraA": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 48,
+  "xp": 50,
+  "speed": 6,
+  "spr_a": "spr_Zora_stand",
+  "spr_b": "spr_Zora_stand",
+  "h": 32,
+  "ai": "zora",
+  "projectile": "bullet2",
+  "projectile_ver": 1
+ },
+ "MagoA": {
+  "arch": "float",
+  "pal": "ORG",
+  "hp": 32,
+  "xp": 200,
+  "speed": 8,
+  "spr_a": "spr_Mago1",
+  "spr_b": "spr_Mago2",
+  "h": 32,
+  "ai": "caster",
+  "projectile": "flame1",
+  "projectile_ver": 1
+ },
+ "Boggnipp01": {
+  "arch": "hop",
+  "pal": "RED",
+  "hp": 3,
+  "xp": 5,
+  "speed": 16,
+  "spr_a": "spr_Boggnipp_1a",
+  "spr_b": "spr_Boggnipp_1b",
+  "h": 16
+ },
+ "FokkA": {
+  "arch": "hop",
+  "pal": "RED",
+  "hp": 48,
+  "xp": 150,
+  "speed": 24,
+  "spr_a": "spr_Fokka_Idle1",
+  "spr_b": "spr_Fokka_Idle2",
+  "h": 32,
+  "ver_stats": {
+   "2": {
+    "hp": 96,
+    "xp": 250,
+    "pal": "BLU"
+   }
+  },
+  "ai": "fokka",
+  "projectile": "swordbeam_e",
+  "projectile_ver": 1
+ },
+ "Stallakk": {
+  "arch": "walk",
+  "pal": "RED",
+  "hp": 10,
+  "xp": 25,
+  "speed": 12,
+  "spr_a": "spr_Stalfos_body1",
+  "spr_b": "spr_Stalfos_body2",
+  "h": 32,
+  "ai": "stallakk"
+ },
+ "DoomA": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 32,
+  "xp": 100,
+  "speed": 12,
+  "spr_a": "spr_Doomknocker_body1",
+  "spr_b": "spr_Doomknocker_body1",
+  "h": 32,
+  "ai": "doomknocker",
+  "projectile": "mace2",
+  "projectile_ver": 1
+ },
+ "Snaraa": {
+  "arch": "float",
+  "pal": "RED",
+  "hp": 24,
+  "xp": 5,
+  "speed": 8,
+  "spr_a": "spr_Snaraa_1a_1_WRB",
+  "spr_b": "spr_Snaraa_1a_2_WRB",
+  "h": 16
+ },
+ "FokuA": {
+  "arch": "walk",
+  "pal": "RED",
+  "hp": 144,
+  "xp": 200,
+  "speed": 12,
+  "spr_a": "spr_Fokkeru_top1",
+  "spr_b": "spr_Fokkeru_top2",
+  "h": 32,
+  "ai": "fokka",
+  "projectile": "flame2v1",
+  "projectile_ver": 1
+ },
+ "BoBoA": {
+  "arch": "hop",
+  "pal": "BLU",
+  "hp": 56,
+  "xp": 0,
+  "speed": 8,
+  "spr_a": "spr_BossBot1",
+  "spr_b": "spr_BossBot2",
+  "h": 32
+ },
+ "Aruroda01": {
+  "arch": "walk",
+  "pal": "BLU",
+  "hp": 32,
+  "xp": 150,
+  "speed": 4,
+  "spr_a": "spr_Aruroda_body1",
+  "spr_b": "spr_Aruroda_body2",
+  "h": 32,
+  "ai": "aruroda",
+  "projectile": "fireball1",
+  "projectile_ver": 2
+ },
+ "GlzmA": {
+  "arch": "walk",
+  "pal": "RED",
+  "hp": 8,
+  "xp": 25,
+  "speed": 0,
+  "spr_a": "spr_Geldarm1_WRB",
+  "spr_b": "spr_Geldarm2_WRB",
+  "h": 16,
+  "ver_stats": {
+   "2": {
+    "xp": 40
+   }
+  },
+  "ai": "gellzem"
+ }
+}

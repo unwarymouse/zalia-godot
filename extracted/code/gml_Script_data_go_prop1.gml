@@ -1,0 +1,11 @@
+var _arg = 0;
+var _OBJECT = argument[_arg++];
+var _FULL_NAME = argument[_arg++];
+var _SPRITE = argument[_arg++];
+var _OBJ_NAME = object_get_name(_OBJECT);
+ds_map_set(g.dm_go_prop, _OBJ_NAME + "_Object" + "_Idx", _OBJECT);
+ds_map_set(g.dm_go_prop, _OBJ_NAME + "_FullName", _FULL_NAME);
+ds_map_set(g.dm_go_prop, _OBJ_NAME + "_Placement_spr", _SPRITE);
+ds_map_set(g.dm_go_prop, _OBJ_NAME + "_Width", sprite_get_width(_SPRITE));
+ds_map_set(g.dm_go_prop, _OBJ_NAME + "_Height", sprite_get_height(_SPRITE));
+return _OBJ_NAME;

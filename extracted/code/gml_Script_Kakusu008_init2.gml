@@ -1,0 +1,14 @@
+hspd_jump = HSPD_JUMP_2;
+vspd_jump = VSPD_JUMP_HGH2;
+jump_chance = JUMP_CHANCE2;
+abilities |= 2;
+abilities |= 8;
+abilities |= 4;
+abilities |= 32;
+body_type = 1;
+eyes_type = 2;
+projectile_OBJ = 239;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+Kakusu_init2();

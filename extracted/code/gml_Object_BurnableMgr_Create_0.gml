@@ -1,0 +1,1 @@
+BurnableMgr_Create();

@@ -1,0 +1,9 @@
+{
+  "_comment": "Hand-written RANDO overlay sample (R1, task #200). Usage: --rando-file=res://tests/rando_overlay_sample.json [--scene=... --play]. Flat-dict dialect (RandoData._parse_overlay also accepts the GM sidecar shape {\"_Quest01_Rando_Data\": \"<json string>\"}). Rows: a quest-1 tile-file override (WestA_000 renders WestA_002's geometry, g_Room_Start:344-345), a method-2 symmetric enemy type swap (GeldA01<->GlzmA01, g_Room_Start_1a:60-70 / Rando_randomize_enemies:190-191 writes both directions), and one _Level_Cost cell (file_load:170-183 apply).",
+  "_Rando_Seed": 12345,
+  "WestA_000_FileName_Quest01": "WestA_002",
+  "_Randomize_Enemy_Method": 2,
+  "_Randomize_Enemy_TypeGeldA01_OBJVER_Randomized": "GlzmA01",
+  "_Randomize_Enemy_TypeGlzmA01_OBJVER_Randomized": "GeldA01",
+  "_Level_Cost0000": 123
+}

@@ -1,0 +1,10 @@
+ds_list_set(dl_sprites, 1, 360);
+ds_list_set(dl_sprites, 0, 359);
+GO_set_sprite(id, ds_list_find_value(dl_sprites, 0));
+vspd_adj = 2;
+spr_L = ds_list_find_value(dl_sprites, facing_dir == 1);
+spr_R = ds_list_find_value(dl_sprites, facing_dir != 1);
+palIdx_L = palidx_def;
+palIdx_R = palidx_def;
+xScale_L = facing_dir;
+xScale_R = facing_dir;

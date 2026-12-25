@@ -1,0 +1,14 @@
+GANON_SPR = 720;
+x = viewXC() - (sprite_get_width(GANON_SPR) >> 1);
+y = viewYB() - sprite_get_height(GANON_SPR);
+timer = 242;
+TEXT_LINE1 = "GAME  OVER";
+TEXT_LINE2 = "RETURN OF GANON";
+LINE1_X = viewXC() - ((string_length(TEXT_LINE1) << 3) >> 1);
+LINE2_X = viewXC() - ((string_length(TEXT_LINE2) << 3) >> 1);
+LINE1_Y = y + 80;
+LINE2_Y = LINE1_Y + 24;
+TEXT_PI = global.PI_MOB_RED;
+aud_play_sound(get_audio_theme_track("_GannonLaugh"));
+f.xp = round(f.xp * g.mod_Gameover_XP_PENALTY);
+f.xp = clamp(f.xp, 0, 9999);

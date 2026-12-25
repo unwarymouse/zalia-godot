@@ -1,0 +1,9 @@
+disintegrate_counter = 0;
+vspd_adj = 0;
+vspd_MAX = 112;
+collided_shield = 0;
+reflected = 0;
+source_inst = -4;
+source_object = 0;
+despawn_offscreen_hor = 1;
+despawn_offscreen_ver = 1;

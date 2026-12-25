@@ -1,0 +1,13 @@
+DRAW_YOFF = 0;
+GO_init_palidx(global.PI_MOB_BLU);
+GO_depth_init(-248);
+ds_list_add(dl_sprites, 103);
+ds_list_add(dl_sprites, 104);
+projectile_OBJ = 245;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+GROUND_Y = g.rm_h - 24;
+GROUND_Y = get_ground_y(x, GROUND_Y, -1, GROUND_Y);
+HSPD = 32;
+VSPD = 32;

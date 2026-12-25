@@ -1,0 +1,18 @@
+Boss_init_2();
+var _DIST = viewW_() + ww_ + 16;
+Boss_init_2b(_DIST);
+projectile_OBJ = 237;
+projectile_VER = 2;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+GO_init_palidx(global.PI_MOB_RED);
+behavior = 0;
+Face_sprite = 0;
+Wings_yoff = 0;
+vspd = 8;
+counter = 0;
+HP = ds_list_find_value(g.dl_HP, HP_IDX);
+hp_CUE1 = min(96, HP);
+react_thunder = 0;
+BodyHB_color = 65535;
+Boss_set_MusicBattle_props("_ThunderBird");

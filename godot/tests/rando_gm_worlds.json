@@ -1,0 +1,1331 @@
+{
+ "worlds": [
+  {
+   "name": "all_777",
+   "quest": 1,
+   "seed": 777,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 6,
+    "_Randomize_Palette": 1,
+    "_Randomize_Enemy_ENIGMA": 1,
+    "_Randomize_Dungeon_Tileset_": 1,
+    "_File_Start_Container_MP": 3,
+    "_Randomize_Town_Locations": 1,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_Randomize_PBAG_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 1,
+    "_Randomize_Enemy_Damage": 1,
+    "_Randomize_Enemy_HP": 1,
+    "_Randomize_Enemy_Spawner": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 4,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 12,
+    "_Randomize_Spell_Cost": 1,
+    "_Randomize_Spell_Locations": 1,
+    "_Randomize_Dungeon_Locations": 1,
+    "_Randomize_XP": 1,
+    "_Randomize_Dungeon_Boss": 1,
+    "_Randomize_Overworld_Biome": 1,
+    "_Randomize_Scene": 1
+   },
+   "groups": {
+    "enemies": [
+     3866,
+     "0070d94bd5c080dd7695b55b4dae3e29"
+    ],
+    "hints": [
+     101,
+     "ee3854000428cbf73d20bda87fd551e8"
+    ],
+    "items": [
+     603,
+     "9eb73e3f5d8c25b8e99cca938d14b7b1"
+    ],
+    "ladders": [
+     332,
+     "5550597fbf4eb64344bc110354d4bed3"
+    ],
+    "palettes": [
+     548,
+     "e64db1f724be531df35ede7fa6bc507b"
+    ],
+    "rooms": [
+     1107,
+     "80c23bcc85fce34c6d66c5875043ddd4"
+    ],
+    "scenes": [
+     415,
+     "21447165200ec040c65f8ed431175e96"
+    ],
+    "walls": [
+     7,
+     "7709573ee65bc6826cd332b1c4199f50"
+    ]
+   }
+  },
+  {
+   "name": "all_q2_777",
+   "quest": 2,
+   "seed": 4294966518,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 6,
+    "_Randomize_Palette": 1,
+    "_Randomize_Enemy_ENIGMA": 1,
+    "_Randomize_Dungeon_Tileset_": 1,
+    "_File_Start_Container_MP": 3,
+    "_Randomize_Town_Locations": 1,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_Randomize_PBAG_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 1,
+    "_Randomize_Enemy_Damage": 1,
+    "_Randomize_Enemy_HP": 1,
+    "_Randomize_Enemy_Spawner": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 4,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 12,
+    "_Randomize_Spell_Cost": 1,
+    "_Randomize_Spell_Locations": 1,
+    "_Randomize_Dungeon_Locations": 1,
+    "_Randomize_XP": 1,
+    "_Randomize_Dungeon_Boss": 1,
+    "_Randomize_Overworld_Biome": 1,
+    "_Randomize_Scene": 1
+   },
+   "groups": {
+    "enemies": [
+     3866,
+     "deb4e14bd4074463d5cd937b27a599b8"
+    ],
+    "hints": [
+     106,
+     "c6c57c8ec1eae9112dc0223d769f4874"
+    ],
+    "items": [
+     628,
+     "4b6885d433ec4cbd2ac6effe84367681"
+    ],
+    "ladders": [
+     332,
+     "fb24cbe1c8ccd16b8c39cbc3459943d8"
+    ],
+    "palettes": [
+     548,
+     "de68ceeb6529d4899399a39eba37a97f"
+    ],
+    "rooms": [
+     1086,
+     "6868bfb775c36a83c03b4ceb7fa5a2d3"
+    ],
+    "scenes": [
+     415,
+     "1d2f25fc2f2aa4c20f1cf9efc2a0ec2b"
+    ],
+    "walls": [
+     24,
+     "e80a5bfd3948c7c04f5df15041e0f470"
+    ]
+   }
+  },
+  {
+   "name": "c0_q1",
+   "quest": 1,
+   "seed": 12648430,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 6,
+    "_Randomize_Palette": 1,
+    "_Randomize_Enemy_ENIGMA": 1,
+    "_Randomize_Dungeon_Tileset_": 1,
+    "_File_Start_Container_MP": 3,
+    "_Randomize_Town_Locations": 1,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_Randomize_PBAG_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 1,
+    "_Randomize_Enemy_Damage": 1,
+    "_Randomize_Enemy_HP": 1,
+    "_Randomize_Enemy_Spawner": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 4,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 12,
+    "_Randomize_Spell_Cost": 1,
+    "_Randomize_Spell_Locations": 1,
+    "_Randomize_Dungeon_Locations": 1,
+    "_Randomize_XP": 1,
+    "_Randomize_Dungeon_Boss": 1,
+    "_Randomize_Overworld_Biome": 1
+   },
+   "groups": {
+    "enemies": [
+     3866,
+     "7af1dd5957b3f9c81dedd9c9f056375b"
+    ],
+    "hints": [
+     101,
+     "18ddb88dd40c5139b4247b1ba5a3c334"
+    ],
+    "items": [
+     597,
+     "03328e1c31d245ef88519dad5643d5aa"
+    ],
+    "ladders": [
+     332,
+     "7f47a63fc6c34e996683f23e93455e6d"
+    ],
+    "palettes": [
+     548,
+     "e9892fd97519e875c4b758b037e3bb22"
+    ],
+    "rooms": [
+     886,
+     "1a0566f2ee4b35d66fc32a1c4ffdde53"
+    ],
+    "scenes": [
+     415,
+     "a6d6ca339c86ed9c5fbb83c2d45bce5b"
+    ],
+    "walls": [
+     25,
+     "7b72f02333d4d11aac9657bd9f556085"
+    ]
+   }
+  },
+  {
+   "name": "c0_q2",
+   "quest": 2,
+   "seed": 4282318865,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 6,
+    "_Randomize_Palette": 1,
+    "_Randomize_Enemy_ENIGMA": 1,
+    "_Randomize_Dungeon_Tileset_": 1,
+    "_File_Start_Container_MP": 3,
+    "_Randomize_Town_Locations": 1,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_Randomize_PBAG_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 1,
+    "_Randomize_Enemy_Damage": 1,
+    "_Randomize_Enemy_HP": 1,
+    "_Randomize_Enemy_Spawner": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 4,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 12,
+    "_Randomize_Spell_Cost": 1,
+    "_Randomize_Spell_Locations": 1,
+    "_Randomize_Dungeon_Locations": 1,
+    "_Randomize_XP": 1,
+    "_Randomize_Dungeon_Boss": 1,
+    "_Randomize_Overworld_Biome": 1
+   },
+   "groups": {
+    "enemies": [
+     3866,
+     "aeee5b6766cfc20eaebe4ac67e4dc144"
+    ],
+    "hints": [
+     106,
+     "8ccac548916f994aec74b2fd5d54f6bc"
+    ],
+    "items": [
+     628,
+     "5b10525ad9fc401f5f5d73083fbd789f"
+    ],
+    "ladders": [
+     332,
+     "e44ea99f6d5537783d03e3546bdee3e2"
+    ],
+    "palettes": [
+     548,
+     "7e96e88ca1728526262ee31bcefa68de"
+    ],
+    "rooms": [
+     1127,
+     "2bc3b93c9c2dbae4e6eaed9691d99404"
+    ],
+    "scenes": [
+     415,
+     "213319092066025c0a6fa25cb98d8e46"
+    ],
+    "walls": [
+     25,
+     "9265374b9607929780af2502d2db6073"
+    ]
+   }
+  },
+  {
+   "name": "f1_108",
+   "quest": 1,
+   "seed": 875788915,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_Zelda_Hint": 3,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 3,
+    "_Randomize_Palette": 1,
+    "_Randomize_Dungeon_Tileset_": 1,
+    "_File_Start_Container_MP": 3,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_Randomize_PBAG_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_LimitObscure": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 1,
+    "_Randomize_Enemy_Damage": 1,
+    "_Randomize_Enemy_Spawner": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 2,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 12,
+    "_DarkRoom_Difficulty": 2,
+    "_Randomize_XP": 1,
+    "_Randomize_Dungeon_Boss": 1,
+    "_Randomize_Scene": 1
+   },
+   "groups": {
+    "enemies": [
+     3414,
+     "0e93b0e6f886623c1828e499e99d1893"
+    ],
+    "hints": [
+     107,
+     "f25dc73f86a44512dac05a4518350468"
+    ],
+    "items": [
+     576,
+     "0f5596f14330ecf8e478f21f4a613ca5"
+    ],
+    "ladders": [
+     211,
+     "1177513fa09f58e0270fe136616f08de"
+    ],
+    "palettes": [
+     548,
+     "84a099d10cc6d9370857ab876e557dc0"
+    ],
+    "rooms": [
+     231,
+     "7b23d72c1c43749b9b3b7a505c7e9224"
+    ],
+    "scenes": [
+     415,
+     "bce0997f2400bda99591f648159d55da"
+    ],
+    "walls": [
+     69,
+     "3fe5b91dbd884310a5cf67c2cda78fa8"
+    ]
+   }
+  },
+  {
+   "name": "f1_012",
+   "quest": 2,
+   "seed": 4037256808,
+   "settings": {
+    "_Item_Location_Hint": 1,
+    "_File_Start_Container_HP": 3,
+    "_Crystal_Required_Count": 6,
+    "_Randomize_Enemy_ENIGMA": 1,
+    "_File_Start_Container_MP": 3,
+    "_Randomize_Town_Locations": 1,
+    "_File_Start_Level_Life": 1,
+    "_File_Start_Quest": 1,
+    "_Randomize_Item_Locations": 1,
+    "_ForceQuitPenalty": 1,
+    "_Randomize_Level_Cost": 1,
+    "_Randomize_Enemy_Method": 2,
+    "_Randomize_Enemy_HP": 1,
+    "_Randomize_Key_Locations": 1,
+    "_Randomize_Enemy_Difficulty": 1,
+    "_File_Start_Level_Magic": 1,
+    "_File_Start_Level_Attack": 1,
+    "_Kakusu_Required_Count": 3,
+    "_Randomize_Spell_Locations": 1,
+    "_Randomize_Overworld_Biome": 1,
+    "_Randomize_Scene": 1
+   },
+   "groups": {
+    "enemies": [
+     24,
+     "0ed90e75c98c008405c358dd4b6baece"
+    ],
+    "hints": [
+     106,
+     "658473fa13b66c62382567db425390e7"
+    ],
+    "items": [
+     380,
+     "d3be873cfe8045940faedfacec4f38ff"
+    ],
+    "ladders": [
+     70,
+     "2b26983307194390e4e497199cba4abd"
+    ],
+    "palettes": [
+     548,
+     "9562eace6f64aed0b5c05326ee5889e2"
+    ],
+    "rooms": [
+     300,
+     "fec4f8886c3ae5daf396829a77358f3e"
+    ],
+    "scenes": [
+     415,
+     "645a90b0b6ea4922b5ce276abf6179c5"
+    ],
+    "walls": [
+     53,
+     "45c33cbfd1c274bf0224496e1a57a48a"
+    ]
+   }
+  }
+ ],
+ "starts": [
+  "1|0|3|020B0A0509060904080B09020B0A0B05090408060B0609080B0204050A090A060405090B0B090802060908040B050A09020B0509060B040B090A0208060A020B05040B090809020B060A08090B050904|3,6,2,8,1,4,5,7,|200801:CONSEQUAT ENIM ULLAMCO|100840:NON EXERCITATI SED|080140:CONSECTETU LOREM MAGNA",
+  "1|0|4|08060B040B0A020509090B0208090B060A04050904090A090802050B0B06090A0804090B0502060B0B0809020A090B0406050A090B02090405060B080B0909050B0804060A02050602090A090B040B08|3,6,2,8,1,4,5,7,|01200802:CONSEQUAT ELIT ULLAMCO CILLUM|40021004:NON OFFICIA SED SUNT|08404001:NISI EIUSMOD LABORIS CUPIDATAT",
+  "1|1|3|0B04050806090A020B090909080B0B05060A0402090B050A020B0908040602080A090B04050B060908040B090209060A0B05090B020908040A050B060209060A0B0B0809050408090402090B0B0A0506|7,1,5,4,8,2,3,6,|200104:QUI FUGIAT SED|100840:OCCAECAT SED DOLORE|081040:EXCEPTEUR NULLA IRURE",
+  "1|1|4|05090B0604090B020A080908040B09050A06020B04060A0B050209080B090B020A0408060509090B0504090B060A090B0802090A0B060B05040908020B0405020A09060B08090B090409080A0205060B|7,1,5,4,8,2,3,6,|01200402:QUI FUGIAT SIT EXERCITATI|40041001:OCCAECAT INCIDIDUNT MOLLIT REPREHENDE|40084001:FUGIAT MOLLIT IRURE ALIQUIP",
+  "1|77|3|060A08090B090B04050204090B050206080B090A060805090B020B0A09040908050609020B040B0A040A0608020B050B0909040B0B08020A050906090504090B020609080A0B050A09060B02090B0408|7,5,3,4,1,6,2,8,|200410:CONSEQUAT MAGNA ESSE|400410:NON NULLA SED|024008:REPREHENDE MAGNA OCCAECAT",
+  "1|77|4|090506040B09080A020B0205060B04090A0B090804090A050609080B0B020605020408090A0B090B04090A090B050B0208060A080604090B090B05020A060B0B0509080402090B0409020A05080B0609|7,5,3,4,1,6,2,8,|20010410:IPSUM MAGNA ESSE SUNT|01041040:NISI SINT SED LABORIS|20020440:CUPIDATAT MAGNA ALIQUIP FUGIAT",
+  "1|777|3|0B09050A020B08090604040A02060B0B090908050B09080A09060B04050209060B0402050B0A08090A0205080B0B040609090905040206090B080B0A0A080902060B0905040B02090B0509080A04060B|7,4,8,1,6,3,5,2,|080220:CILLUM CUPIDATAT AMET|400801:ANIM LABORUM DESERUNT|400108:ENIM NISI ESSE",
+  "1|777|4|020809060B040B090A0508090B02090A0B060504050A0B0B0902090406080609040908020B0B050A06090904080B0B0A02050B060904050A0908020B06040A0502090B0B080904060B090A020B080905|7,4,8,1,6,3,5,2,|20010802:AUTE CUPIDATAT AMET MAGNA|10400802:ENIM CONSEQUAT ESSE FUGIAT|04012040:AUTE ULLAMCO REPREHENDE ALIQUIP",
+  "1|12648430|3|040B0206080B0A09090502080B090405090B0A060909060A0502040B0B080B020A06080B0504090908040B020A090905060B0B0409060A080209050B090204080509060A0B0B0504080B0A09020B0609|5,7,6,4,3,1,2,8,|200104:DUIS ALIQUA MINIM|400810:NULLA DOLORE CONSEQUAT|401008:ALIQUA ALIQUIP PARIATUR",
+  "1|12648430|4|0B0408050906020B0A09050B0406090A020B08090A090B0B0208050604090806020A09040B090B050B020A0B0804050909060609080A050902040B0B09080B02090B0A0504060B0209080B050904060A|5,7,6,4,3,1,2,8,|20040102:LABORIS ALIQUA ELIT NON|40080102:NULLA DOLORE CONSEQUAT SINT|40082002:ALIQUA SIT CONSEQUAT LABORUM",
+  "1|1764976071|3|090609040A080B0B05020805060B0A040B0909020B09050B090406080A0209060B0A0208050B0409020B0908050B090A040605040209080B0B09060A050B020904080A0B06090409060B0809020A050B|4,8,6,3,5,7,2,1,|201004:DOLORE ENIM CONSECTETU|100440:MOLLIT CILLUM CONSEQUAT|040140:EXCEPTEUR CONSECTETU NISI",
+  "1|1764976071|4|0804090B050B0A0902060609040B08090B0A0502090B0605080B09020A040A080B09020504060B09080B0909050602040A0B0A0402090B090B050608060B0B0908050409020A050A080209090B06040B|4,8,6,3,5,7,2,1,|04012010:DOLORE ENIM CONSECTETU NON|08020140:LABORIS EXCEPTEUR ELIT CULPA|04404002:DESERUNT SIT NISI NULLA",
+  "1|-735284893|3|02050B090B080A090604060A08050B020409090B0B0B020509040609080A0504080B060209090B0A04090A090B0B020506080809060B0B0A020904050A060B04050902090B0809050A0604080B09020B|7,3,2,6,8,1,4,5,|200401:DUIS PARIATUR ANIM|400802:TEMPOR SIT ADIPISCING|044002:SIT AUTE NULLA",
+  "1|-735284893|4|0A0409080B0B0906020504080506090B02090A0B0A04090B08050902060B0B0B040906050208090A0208090B0B040A05090605080B09040B0602090A040608020B09090A0B05090809020B050B040A06|7,3,2,6,8,1,4,5,|02010420:DUIS PARIATUR EIUSMOD VOLUPTATE|40080102:COMMODO EST ADIPISCING ENIM|10084040:IRURE INCIDIDUNT SIT DOLOR",
+  "1|-778|3|0B09080A060502040B09080206090904050B0A0B0904020A0809050B0B060B0B08060A02040909050A090504020B0908060B0A0B060205090408090B0B0A0B09020905060408040B0B02050A06090809|4,5,2,8,3,6,7,1,|201008:LABORIS IPSUM LABORE|044001:DESERUNT LABORUM EXCEPTEUR|401008:AUTE VENIAM COMMODO",
+  "1|-778|4|0B09080206050A0B0904060B090204050A0B0809090B0B0908060A040205090B020B0A06040905080B04080B0902050A09060B0B060A080509090204050B090B08040A09060208060A090B0B09040502|4,5,2,8,3,6,7,1,|10022008:OCCAECAT OFFICIA LABORE LOREM|08021040:DESERUNT LABORUM NISI IRURE|04400240:ALIQUIP INCIDIDUNT QUI ADIPISCING",
+  "1|-1|3|0B08090B040A020906050906050409080B020B0A080B02090B0A05090604080B060A04020B0509090B080A06090B020905040B040B0A0205090609080B06080909050A040B02090A0405060B020B0908|4,2,8,6,1,5,3,7,|040220:INCIDIDUNT MOLLIT EXCEPTEUR|041040:MINIM PROIDENT ADIPISCING|084001:QUI SIT SINT",
+  "1|-1|4|090204050B0B090A08060806020B09090A04050B020806040B0B05090A09080B09050B09040A02060B080902090A0605040B0909040B0A0B060208050B0502080B04090A0609040508020B09090A060B|4,2,8,6,1,5,3,7,|01200402:DESERUNT MOLLIT EXCEPTEUR COMMODO|04014010:VELIT VENIAM NISI DESERUNT|40401008:ALIQUIP SIT EXCEPTEUR QUIS",
+  "2|0|3|04080807050405030D0805040808080705030D040804050D08040307080508040307050808050D0404050D030807080504080705040803080508040D04080408070308050D05040804080D0508070503|3,6,2,8,1,4,5,7,|200801:CONSEQUAT ENIM ULLAMCO|100840:NON EXERCITATI SED|080140:CONSECTETU LOREM MAGNA",
+  "2|0|4|0D04080308080407050508040D05080408030705030508050D040708080405080D03050807040408080D05040805080304070805080405030704080D08050507080D030408040704040508050803080D|3,6,2,8,1,4,5,7,|01200802:CONSEQUAT ELIT ULLAMCO CILLUM|40021004:NON OFFICIA SED SUNT|08404001:NISI EIUSMOD LABORIS CUPIDATAT",
+  "2|1|3|0803070D04050804080505050D08080704080304050807080408050D0304040D08050803070804050D030805040504080807050804050D03080708040405040808080D0507030D050304050808080704|7,1,5,4,8,2,3,6,|200104:QUI FUGIAT SED|100840:OCCAECAT SED DOLORE|081040:EXCEPTEUR NULLA IRURE",
+  "2|1|4|0705080403050804080D050D0308050708040408030408080704050D0805080408030D040705050807030508040805080D0405080804080703050D0408030704080504080D05080503050D0804070408|7,1,5,4,8,2,3,6,|01200402:QUI FUGIAT SIT EXERCITATI|40041001:OCCAECAT INCIDIDUNT MOLLIT REPREHENDE|40084001:FUGIAT MOLLIT IRURE ALIQUIP",
+  "2|77|3|04080D050805080307040305080704040D080508040D0705080408080503050D07040504080308080308040D0408070805050308080D040807050405070305080404050D08080708050408040508030D|7,5,3,4,1,6,2,8,|200410:CONSEQUAT MAGNA ESSE|400410:NON NULLA SED|024008:REPREHENDE MAGNA OCCAECAT",
+  "2|77|4|0507040308050D0804080407040803050808050D0305080704050D080804040704030D050808050803050805080708040D04080D04030508050807040804080807050D0304050803050408070D080405|7,5,3,4,1,6,2,8,|20010410:IPSUM MAGNA ESSE SUNT|01041040:NISI SINT SED LABORIS|20020440:CUPIDATAT MAGNA ALIQUIP FUGIAT",
+  "2|777|3|0805070804080D05040303080404080805050D0708050D0805040803070405040803040708080D050804070D080803040505050703040405080D0808080D050404080507030804050807050D08030408|7,4,8,1,6,3,5,2,|080220:CILLUM CUPIDATAT AMET|400801:ANIM LABORUM DESERUNT|400108:ENIM NISI ESSE",
+  "2|777|4|040D05040803080508070D0508040508080407030708080805040503040D040503050D0408080708040505030D0808080407080405030708050D040804030807040508080D05030408050804080D0507|7,4,8,1,6,3,5,2,|20010802:AUTE CUPIDATAT AMET MAGNA|10400802:ENIM CONSEQUAT ESSE FUGIAT|04012040:AUTE ULLAMCO REPREHENDE ALIQUIP",
+  "2|12648430|3|030804040D0808050507040D08050307050808040505040807040308080D080408040D08070305050D03080408050507040808030504080D040507080504030D07050408080807030D08080504080405|5,7,6,4,3,1,2,8,|200104:DUIS ALIQUA MINIM|400810:NULLA DOLORE CONSEQUAT|401008:ALIQUA ALIQUIP PARIATUR",
+  "2|12648430|4|08030D0705040408080507080304050804080D0508050808040D070403050D040408050308050807080408080D030705050404050D08070504030808050D08040508080703040804050D080705030408|5,7,6,4,3,1,2,8,|20040102:LABORIS ALIQUA ELIT NON|40080102:NULLA DOLORE CONSEQUAT SINT|40082002:ALIQUA SIT CONSEQUAT LABORUM",
+  "2|1764976071|3|05040503080D080807040D070408080308050504080507080503040D080405040808040D070803050408050D070805080304070304050D080805040807080405030D08080405030504080D0504080708|4,8,6,3,5,7,2,1,|201004:DOLORE ENIM CONSECTETU|100440:MOLLIT CILLUM CONSEQUAT|040140:EXCEPTEUR CONSECTETU NISI",
+  "2|1764976071|4|0D030508070808050404040503080D0508080704050804070D0805040803080D08050407030408050D0805050704040308080803040508050807040D040808050D070305040807080D04050508040308|4,8,6,3,5,7,2,1,|04012010:DOLORE ENIM CONSECTETU NON|08020140:LABORIS EXCEPTEUR ELIT CULPA|04404002:DESERUNT SIT NISI NULLA",
+  "2|-735284893|3|04070805080D0805040304080D0708040305050808080407050304050D0807030D080404050508080305080508080407040D0D0504080808040503070804080307050405080D05070804030D08050408|7,3,2,6,8,1,4,5,|200401:DUIS PARIATUR ANIM|400802:TEMPOR SIT ADIPISCING|044002:SIT AUTE NULLA",
+  "2|-735284893|4|0803050D080805040407030D0704050804050808080305080D0705040408080803050407040D0508040D0508080308070504070D080503080404050803040D04080505080807050D0504080708030804|7,3,2,6,8,1,4,5,|02010420:DUIS PARIATUR EIUSMOD VOLUPTATE|40080102:COMMODO EST ADIPISCING ENIM|10084040:IRURE INCIDIDUNT SIT DOLOR",
+  "2|-778|3|08050D080407040308050D040405050307080808050304080D050708080408080D04080403050507080507030408050D0408080804040705030D05080808080504050704030D03080804070804050D05|4,5,2,8,3,6,7,1,|201008:LABORIS IPSUM LABORE|044001:DESERUNT LABORUM EXCEPTEUR|401008:AUTE VENIAM COMMODO",
+  "2|-778|4|08050D0404070808050304080504030708080D05050808050D04080304070508040808040305070D08030D08050407080504080804080D0705050403070805080D03080504040D040805080805030704|4,5,2,8,3,6,7,1,|10022008:OCCAECAT OFFICIA LABORE LOREM|08021040:DESERUNT LABORUM NISI IRURE|04400240:ALIQUIP INCIDIDUNT QUI ADIPISCING",
+  "2|-1|3|080D050803080405040705040703050D080408080D0804050808070504030D080408030408070505080D08040508040507030803080804070504050D08040D050507080308040508030704080408050D|4,2,8,6,1,5,3,7,|040220:INCIDIDUNT MOLLIT EXCEPTEUR|041040:MINIM PROIDENT ADIPISCING|084001:QUI SIT SINT",
+  "2|-1|4|05040307080805080D040D040408050508030708040D04030808070508050D080507080503080404080D050405080407030805050308080804040D070807040D08030508040503070D04080505080408|4,2,8,6,1,5,3,7,|01200402:DESERUNT MOLLIT EXCEPTEUR COMMODO|04014010:VELIT VENIAM NISI DESERUNT|40401008:ALIQUIP SIT EXCEPTEUR QUIS"
+ ],
+ "dice": {
+  "0": {
+   "random1": [
+    0.8037165289279073,
+    0.9627692063804716,
+    0.25496661313809454,
+    0.647407483542338,
+    0.8767704309429973,
+    0.5383547921665013,
+    0.19197851745411754,
+    0.41108293761499226,
+    0.3818994585890323,
+    0.9778025897685438,
+    0.8387087760493159,
+    0.19087718334048986
+   ],
+   "irandomN": [
+    0.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    6.0,
+    1.0,
+    8.0,
+    3.0,
+    8.0,
+    6.0
+   ],
+   "irandom_big": [
+    984642480.0,
+    213810260.0,
+    1947681836.0,
+    60749706.0,
+    1449571385.0,
+    946881990.0,
+    1740808719.0,
+    1107202871.0,
+    837415812.0,
+    324276750.0,
+    1676610782.0,
+    1108686241.0
+   ],
+   "irandom_range": [
+    9.0,
+    -4.0,
+    0.0,
+    7.0,
+    7.0,
+    9.0,
+    -3.0,
+    2.0,
+    9.0,
+    3.0,
+    -1.0,
+    7.0
+   ],
+   "choose5": [
+    2.0,
+    0.0,
+    0.0,
+    4.0,
+    2.0,
+    1.0,
+    4.0,
+    3.0,
+    0.0,
+    0.0,
+    4.0,
+    0.0
+   ],
+   "shuffle23": [
+    17,
+    21,
+    0,
+    2,
+    5,
+    11,
+    22,
+    6,
+    20,
+    12,
+    14,
+    18,
+    13,
+    10,
+    1,
+    7,
+    15,
+    4,
+    3,
+    8,
+    16,
+    9,
+    19,
+    1697053094
+   ]
+  },
+  "777": {
+   "random1": [
+    0.4768314342945814,
+    0.2827978008426726,
+    0.00031652837060392,
+    0.7905362735036761,
+    0.17334562120959163,
+    0.06414806330576539,
+    0.686161732301116,
+    0.3651799135841429,
+    0.05391892744228244,
+    0.4619534504599869,
+    0.41916332487016916,
+    0.5714772983919829
+   ],
+   "irandomN": [
+    0.0,
+    1.0,
+    2.0,
+    0.0,
+    2.0,
+    0.0,
+    1.0,
+    3.0,
+    1.0,
+    5.0,
+    9.0,
+    11.0
+   ],
+   "irandom_big": [
+    182222734.0,
+    349563418.0,
+    1295541442.0,
+    1788946478.0,
+    2052246307.0,
+    266794443.0,
+    2033981017.0,
+    1676849689.0,
+    278883866.0,
+    492995943.0,
+    2050734478.0,
+    1315309579.0
+   ],
+   "irandom_range": [
+    7.0,
+    -3.0,
+    3.0,
+    6.0,
+    7.0,
+    1.0,
+    7.0,
+    2.0,
+    5.0,
+    -5.0,
+    3.0,
+    -3.0
+   ],
+   "choose5": [
+    1.0,
+    1.0,
+    4.0,
+    1.0,
+    4.0,
+    4.0,
+    0.0,
+    1.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "shuffle23": [
+    22,
+    13,
+    1,
+    9,
+    6,
+    18,
+    12,
+    20,
+    15,
+    21,
+    14,
+    7,
+    10,
+    11,
+    8,
+    0,
+    17,
+    4,
+    16,
+    5,
+    19,
+    3,
+    2,
+    725712106
+   ]
+  },
+  "-1764976072": {
+   "random1": [
+    0.4062515904661268,
+    0.9330050742719322,
+    0.19861038331873715,
+    0.6319806883111596,
+    0.5430960545782,
+    0.513688184088096,
+    0.13905710680410266,
+    0.7644185635726899,
+    0.4917795811779797,
+    0.01207878976128995,
+    0.5193732162006199,
+    0.7443967945873737
+   ],
+   "irandomN": [
+    0.0,
+    1.0,
+    1.0,
+    2.0,
+    0.0,
+    4.0,
+    2.0,
+    5.0,
+    4.0,
+    2.0,
+    0.0,
+    3.0
+   ],
+   "irandom_big": [
+    1169355267.0,
+    1986730581.0,
+    302676752.0,
+    721100245.0,
+    68449585.0,
+    35076164.0,
+    1759005936.0,
+    437480555.0,
+    30405960.0,
+    221155066.0,
+    254825469.0,
+    460679018.0
+   ],
+   "irandom_range": [
+    3.0,
+    6.0,
+    -4.0,
+    9.0,
+    0.0,
+    8.0,
+    6.0,
+    7.0,
+    -4.0,
+    -3.0,
+    -3.0,
+    -5.0
+   ],
+   "choose5": [
+    0.0,
+    1.0,
+    1.0,
+    3.0,
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "shuffle23": [
+    20,
+    13,
+    16,
+    1,
+    15,
+    0,
+    19,
+    7,
+    9,
+    21,
+    11,
+    14,
+    8,
+    18,
+    2,
+    12,
+    22,
+    10,
+    4,
+    3,
+    5,
+    6,
+    17,
+    369783739
+   ]
+  },
+  "-1": {
+   "random1": [
+    0.5903457768727094,
+    0.5926518656779081,
+    0.9283722583204508,
+    0.7943194422405213,
+    0.03383558592759073,
+    0.02588035818189383,
+    0.7295772961806506,
+    0.43635006551630795,
+    0.20320228138007224,
+    0.8934202922973782,
+    0.9422173853963614,
+    0.5951639767736197
+   ],
+   "irandomN": [
+    0.0,
+    0.0,
+    2.0,
+    3.0,
+    2.0,
+    0.0,
+    1.0,
+    2.0,
+    0.0,
+    2.0,
+    5.0,
+    5.0
+   ],
+   "irandom_big": [
+    1183905624.0,
+    73062305.0,
+    367633319.0,
+    439278208.0,
+    2104718084.0,
+    569277898.0,
+    1867121302.0,
+    655718466.0,
+    262019906.0,
+    550351311.0,
+    1856402401.0,
+    130020248.0
+   ],
+   "irandom_range": [
+    3.0,
+    2.0,
+    -3.0,
+    8.0,
+    2.0,
+    4.0,
+    7.0,
+    3.0,
+    4.0,
+    7.0,
+    2.0,
+    6.0
+   ],
+   "choose5": [
+    0.0,
+    1.0,
+    3.0,
+    2.0,
+    0.0,
+    2.0,
+    2.0,
+    1.0,
+    3.0,
+    2.0,
+    1.0,
+    1.0
+   ],
+   "shuffle23": [
+    0,
+    19,
+    15,
+    16,
+    10,
+    22,
+    18,
+    7,
+    5,
+    11,
+    1,
+    17,
+    13,
+    2,
+    14,
+    6,
+    8,
+    20,
+    21,
+    3,
+    9,
+    4,
+    12,
+    2033721923
+   ]
+  }
+ },
+ "hsv_of": [
+  [
+   255,
+   189,
+   189,
+   0,
+   66,
+   255
+  ],
+  [
+   186,
+   186,
+   77,
+   43,
+   149,
+   186
+  ],
+  [
+   15,
+   15,
+   248,
+   170,
+   240,
+   248
+  ],
+  [
+   23,
+   23,
+   232,
+   170,
+   230,
+   232
+  ],
+  [
+   1,
+   1,
+   66,
+   170,
+   251,
+   66
+  ],
+  [
+   166,
+   166,
+   160,
+   43,
+   9,
+   166
+  ],
+  [
+   28,
+   28,
+   198,
+   170,
+   219,
+   198
+  ],
+  [
+   190,
+   190,
+   190,
+   0,
+   0,
+   190
+  ],
+  [
+   221,
+   221,
+   218,
+   43,
+   3,
+   221
+  ],
+  [
+   158,
+   158,
+   190,
+   170,
+   43,
+   190
+  ],
+  [
+   216,
+   216,
+   66,
+   43,
+   177,
+   216
+  ],
+  [
+   255,
+   88,
+   75,
+   3,
+   180,
+   255
+  ],
+  [
+   205,
+   205,
+   25,
+   43,
+   224,
+   205
+  ],
+  [
+   54,
+   54,
+   110,
+   170,
+   130,
+   110
+  ],
+  [
+   187,
+   187,
+   187,
+   0,
+   0,
+   187
+  ],
+  [
+   107,
+   107,
+   30,
+   43,
+   184,
+   107
+  ],
+  [
+   246,
+   246,
+   104,
+   43,
+   147,
+   246
+  ],
+  [
+   76,
+   76,
+   171,
+   170,
+   142,
+   171
+  ],
+  [
+   176,
+   176,
+   54,
+   43,
+   177,
+   176
+  ],
+  [
+   171,
+   171,
+   235,
+   170,
+   69,
+   235
+  ],
+  [
+   17,
+   17,
+   234,
+   170,
+   236,
+   234
+  ],
+  [
+   60,
+   60,
+   60,
+   0,
+   0,
+   60
+  ],
+  [
+   255,
+   190,
+   219,
+   236,
+   65,
+   255
+  ],
+  [
+   16,
+   16,
+   157,
+   170,
+   229,
+   157
+  ],
+  [
+   74,
+   74,
+   181,
+   170,
+   151,
+   181
+  ],
+  [
+   178,
+   178,
+   12,
+   43,
+   238,
+   178
+  ],
+  [
+   233,
+   233,
+   45,
+   43,
+   206,
+   233
+  ],
+  [
+   39,
+   39,
+   127,
+   170,
+   177,
+   127
+  ],
+  [
+   123,
+   123,
+   123,
+   0,
+   0,
+   123
+  ],
+  [
+   77,
+   77,
+   90,
+   170,
+   37,
+   90
+  ]
+ ],
+ "make_hsv": [
+  [
+   99,
+   203,
+   225,
+   46,
+   225,
+   105
+  ],
+  [
+   84,
+   224,
+   52,
+   7,
+   52,
+   6
+  ],
+  [
+   252,
+   236,
+   148,
+   148,
+   11,
+   21
+  ],
+  [
+   75,
+   189,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   201,
+   29,
+   208,
+   202,
+   184,
+   208
+  ],
+  [
+   214,
+   247,
+   53,
+   53,
+   2,
+   51
+  ],
+  [
+   112,
+   101,
+   145,
+   88,
+   145,
+   124
+  ],
+  [
+   186,
+   58,
+   191,
+   164,
+   148,
+   191
+  ],
+  [
+   136,
+   228,
+   220,
+   23,
+   181,
+   220
+  ],
+  [
+   72,
+   116,
+   14,
+   10,
+   14,
+   8
+  ],
+  [
+   131,
+   233,
+   246,
+   21,
+   227,
+   246
+  ],
+  [
+   187,
+   64,
+   254,
+   216,
+   190,
+   254
+  ],
+  [
+   158,
+   64,
+   154,
+   115,
+   126,
+   154
+  ],
+  [
+   143,
+   206,
+   119,
+   23,
+   84,
+   119
+  ],
+  [
+   242,
+   232,
+   227,
+   227,
+   20,
+   84
+  ],
+  [
+   223,
+   171,
+   93,
+   93,
+   31,
+   78
+  ],
+  [
+   222,
+   1,
+   114,
+   114,
+   114,
+   114
+  ],
+  [
+   211,
+   177,
+   208,
+   203,
+   64,
+   208
+  ],
+  [
+   56,
+   26,
+   229,
+   222,
+   229,
+   206
+  ],
+  [
+   209,
+   104,
+   90,
+   87,
+   53,
+   90
+  ],
+  [
+   56,
+   24,
+   88,
+   85,
+   88,
+   80
+  ],
+  [
+   21,
+   117,
+   147,
+   147,
+   113,
+   80
+  ],
+  [
+   32,
+   89,
+   15,
+   15,
+   14,
+   10
+  ],
+  [
+   5,
+   143,
+   232,
+   232,
+   117,
+   102
+  ],
+  [
+   146,
+   153,
+   168,
+   67,
+   124,
+   168
+  ],
+  [
+   232,
+   14,
+   211,
+   211,
+   199,
+   206
+  ],
+  [
+   236,
+   224,
+   248,
+   248,
+   30,
+   128
+  ],
+  [
+   15,
+   132,
+   14,
+   14,
+   9,
+   7
+  ],
+  [
+   231,
+   5,
+   20,
+   20,
+   20,
+   20
+  ],
+  [
+   17,
+   185,
+   201,
+   201,
+   114,
+   55
+  ]
+ ]
+}

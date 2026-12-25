@@ -1,0 +1,1 @@
+return argument[0] == "_PROTECT" || argument[0] == "_JUMP" || argument[0] == "_HEAL" || argument[0] == "_FAIRY" || argument[0] == "_FIRE" || argument[0] == "_REFLECT" || argument[0] == "_ENIGMA" || argument[0] == "_THUNDER" || argument[0] == "_SUMMON";

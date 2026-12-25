@@ -1,0 +1,5154 @@
+[
+  {
+    "Name": "obj_start",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_obj_start_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_obj_start_Step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "obj_view_init",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Audio",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Audio_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_Audio_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Audio_Other_3"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Sound",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Input",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Input_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 75,
+        "Code": [
+          "gml_Object_Input_Other_75"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_Input_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Input_Other_3"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "g",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_g_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_g_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_g_Other_5"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_g_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_g_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_g_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "p",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_p_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_p_Other_5"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_p_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_p_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_p_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "f",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_f_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_f_Other_3"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "RoomData",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_RoomData_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObjectData",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameObjectData_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Rando",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Rando_Create_0"
+        ]
+      },
+      {
+        "Type": 1,
+        "TypeName": "Destroy",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Rando_Destroy_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "DeathScreen",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DeathScreen_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_DeathScreen_Step_1"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DeathScreen_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "NextLifeScreen",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_NextLifeScreen_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_NextLifeScreen_Step_1"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_NextLifeScreen_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameOverScreen",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameOverScreen_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_GameOverScreen_Step_1"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameOverScreen_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "ContinueSaveScreen",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ContinueSaveScreen_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_ContinueSaveScreen_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_ContinueSaveScreen_Other_5"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ContinueSaveScreen_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "FileSelect",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FileSelect_Create_0"
+        ]
+      },
+      {
+        "Type": 1,
+        "TypeName": "Destroy",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FileSelect_Destroy_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_FileSelect_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_FileSelect_Other_5"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_FileSelect_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_FileSelect_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FileSelect_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "TitleScreen",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TitleScreen_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_TitleScreen_Other_5"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TitleScreen_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Overworld",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Overworld_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_Overworld_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Overworld_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Overworld_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObjectMgr",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameObjectMgr_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_GameObjectMgr_Other_3"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObject",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 1,
+        "TypeName": "Destroy",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameObject_Destroy_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_GameObject_Other_5"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_GameObject_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameObject_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObjectA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Lonk",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectA",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GameObjectB",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GameObjectB_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GOB1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectB",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Enemy",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB1",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Boss",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Boss_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Horsehead01",
+    "Sprite": "spr_Horsehead_head1",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Helmethead01",
+    "Sprite": "spr_Helmethead_head_3",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "HelmetheadHead01",
+    "Sprite": "spr_Helmethead_head_1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_HelmetheadHead01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Rebonack01A",
+    "Sprite": "spr_Rebonack_1a",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Rebonack01B",
+    "Sprite": "spr_Iron_Knuckle_Idle1",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Carock01",
+    "Sprite": "spr_Carock_1b",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Gooma01",
+    "Sprite": "spr_Gooma_1a",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Barba01",
+    "Sprite": "spr_Barba_1a",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Thunderbird01",
+    "Sprite": "spr_Thunderbird_Body_1a",
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ShadowLonk01",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Ganon",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Boss",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Ganon1",
+    "Sprite": "spr_Moai_1a",
+    "Mask": null,
+    "Parent": "Ganon",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Ganon2",
+    "Sprite": "spr_Ganon_Form2_1a",
+    "Mask": null,
+    "Parent": "Ganon",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Ganon3",
+    "Sprite": "spr_BossBot1",
+    "Mask": null,
+    "Parent": "Ganon",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Ache01",
+    "Sprite": "spr_Ache2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Ache01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Aneru01",
+    "Sprite": "spr_Aneru1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Aneru01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Aruroda01",
+    "Sprite": "spr_Aruroda_head2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Aruroda01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Atta01",
+    "Sprite": "spr_Atta_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Backwall01",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bagin01",
+    "Sprite": "spr_Bagin_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bago01",
+    "Sprite": "spr_Bago1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Balshot01",
+    "Sprite": "spr_Balshot01b",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Blaze01",
+    "Sprite": "spr_Flame1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Blaze01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Boggnipp01",
+    "Sprite": "spr_Boggnipp_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Boon01",
+    "Sprite": "spr_Boon1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Boon01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Bot",
+    "Sprite": "spr_Bot_Norm",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bot_A",
+    "Sprite": "spr_Bot_Norm",
+    "Mask": null,
+    "Parent": "Bot",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bot_B",
+    "Sprite": "spr_Bot_Norm",
+    "Mask": null,
+    "Parent": "Bot",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "BoBoA",
+    "Sprite": "spr_BossBot1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_BoBoA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "BubbA",
+    "Sprite": "spr_Bubble1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_BubbA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "CappA",
+    "Sprite": "spr_Bot_Norm",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "DairA",
+    "Sprite": "spr_Daira2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DairA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "DeelA",
+    "Sprite": "spr_Deeler1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DeelA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "DoomA",
+    "Sprite": "spr_Doomknocker_body1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DoomA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "FokkA",
+    "Sprite": "spr_Fokka_Idle1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FokkA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "FokuA",
+    "Sprite": "spr_Fokkeru_top1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FokuA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GeldA",
+    "Sprite": "spr_Geldarm1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GlzmA",
+    "Sprite": "spr_Geldarm1_WRB",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GeruA",
+    "Sprite": "spr_Geru_1A",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GeruA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GeruB",
+    "Sprite": "spr_Geru_1A",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GeruB_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GiruA",
+    "Sprite": "spr_Girubokku1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GiruA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GoriA",
+    "Sprite": "spr_Goriya_A2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GoriA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Growkke",
+    "Sprite": "spr_0",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "MoblB",
+    "Sprite": "spr_Moblin_Hgh_Stab1A",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GumaA",
+    "Sprite": "spr_Guma1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GumaA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "IrKnA",
+    "Sprite": "spr_Iron_Knuckle_Idle1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "LeevA",
+    "Sprite": "spr_Leever1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_LeevA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "LowdA",
+    "Sprite": "spr_Lowder1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_LowdA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "MagnA",
+    "Sprite": "spr_Magnot_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "MagoA",
+    "Sprite": "spr_Mago1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Mau_A",
+    "Sprite": "spr_Mau1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Mau_A_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "MegmA",
+    "Sprite": "spr_Megmat2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_MegmA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Moa_A",
+    "Sprite": "spr_Moa1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Moa_B",
+    "Sprite": "spr_Moa1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "MoblA",
+    "Sprite": "spr_Moblin_High_DrawA",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_MoblA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "MobyA",
+    "Sprite": "spr_Moby1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_MobyA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Myu_A",
+    "Sprite": "spr_Myu2",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Myu_A_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Octorok01",
+    "Sprite": "spr_Octorok_Idle",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Octorok01_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Ra__A",
+    "Sprite": "spr_Ra1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Slog",
+    "Sprite": "spr_Slog2",
+    "Mask": null,
+    "Parent": "Aneru01",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Slog_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Snaraa",
+    "Sprite": "spr_Snaraa_1a_3_WRB",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "StfnA",
+    "Sprite": "spr_Stalfoon_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_StfnA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "StalA",
+    "Sprite": "spr_Stalfos_body1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_StalA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Stallakk",
+    "Sprite": "spr_Stalfos_body3",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TektA",
+    "Sprite": "spr_Tektite1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TektA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "TonnA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TyellManager",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Tyell",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Wheep",
+    "Sprite": "spr_Wheep_1a",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "WizaA",
+    "Sprite": "spr_Wizard1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_WizaA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "WosuA",
+    "Sprite": "spr_Wosu1",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_WosuA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "ZoraA",
+    "Sprite": "spr_Zora_stand",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ZoraA_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Kakusu",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Enemy",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "KakusuA",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "KakusuB",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu000",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu001",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu002",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu003",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu004",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu005",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu006",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu007",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu008",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu009",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu010",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu011",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu012",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu013",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Kakusu014",
+    "Sprite": "spr_Bot2_Norm",
+    "Mask": null,
+    "Parent": "Kakusu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GOB2",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectB",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Spawner",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpawnerHostile",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Spawner",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Spawner_Boggnipp",
+    "Sprite": "spr_Boggnipp_1a",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpBaA",
+    "Sprite": "spr_Bago1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpPoA",
+    "Sprite": "spr_Rising_Bubble_01",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpBuA",
+    "Sprite": "spr_Ra1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpDrA",
+    "Sprite": "spr_Column_top1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpGrA",
+    "Sprite": "spr_Moblin_Low_Draw",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpMaA",
+    "Sprite": "spr_Mau1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpMoA",
+    "Sprite": "spr_Moby1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpRoA",
+    "Sprite": "spr_Rock1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpWoA",
+    "Sprite": "spr_Wosu1",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpBlA",
+    "Sprite": "spr_Block_01a",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Spawner_FallingBlock",
+    "Sprite": "spr_Block_01a",
+    "Mask": null,
+    "Parent": "SpawnerHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpawnerFriendly",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Spawner",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpNPA",
+    "Sprite": "spr_NPC_A1",
+    "Mask": null,
+    "Parent": "SpawnerFriendly",
+    "Depth": 0,
+    "Visible": false,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpawnerStab",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Spawner",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpStA",
+    "Sprite": "spr_Iron_Knuckle_Idle1",
+    "Mask": null,
+    "Parent": "SpawnerStab",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_0",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_2",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_3",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_4",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_5",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_6",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_7",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_8",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_9",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_A",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_B",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_C",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "NPC_D",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Zelda",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "NPC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Item",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA0",
+    "Sprite": "spr_Item_Candle",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA1",
+    "Sprite": "spr_Item_Glove",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA2",
+    "Sprite": "spr_Item_Raft",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA3",
+    "Sprite": "spr_Item_Boots",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA4",
+    "Sprite": "spr_Item_Flute",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA5",
+    "Sprite": "spr_Item_Cross_1a_1",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA6",
+    "Sprite": "spr_Item_Hammer",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA7",
+    "Sprite": "spr_Item_Sword_1a_3",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA8",
+    "Sprite": "spr_FairyA",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmA9",
+    "Sprite": "spr_Item_Bracelet_1b",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAA",
+    "Sprite": "spr_Item_Book_1b",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAB",
+    "Sprite": "spr_Item_Meat_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAC",
+    "Sprite": "spr_Item_Necklace",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAD",
+    "Sprite": "spr_Item_Mask_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAE",
+    "Sprite": "spr_Item_Shield_2a_2",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmAF",
+    "Sprite": "spr_Item_Ring",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK0",
+    "Sprite": "spr_Item_Bottle_3a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK1",
+    "Sprite": "spr_Item_Bottle_1b",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK2",
+    "Sprite": "spr_Item_Axe",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK3",
+    "Sprite": "spr_FairyB",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK4",
+    "Sprite": "spr_Item_Melody1_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK5",
+    "Sprite": "spr_Item_Tablet_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK6",
+    "Sprite": "spr_Item_Skull_key_1a_1",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK7",
+    "Sprite": "spr_Item_Feather_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK8",
+    "Sprite": "spr_Item_Map_2a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmK9",
+    "Sprite": "spr_Item_Map_2b",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmKA",
+    "Sprite": "spr_Item_Magical_Key",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmKB",
+    "Sprite": "spr_Item_Melody1_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmD8",
+    "Sprite": "spr_0",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmB0",
+    "Sprite": "spr_Item_Heart_container",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmB1",
+    "Sprite": "spr_Item_Magic_container",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC0",
+    "Sprite": "spr_Item_Trophy",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC1",
+    "Sprite": "spr_Item_Map",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC2",
+    "Sprite": "spr_Item_Mirror",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC3",
+    "Sprite": "spr_Item_Medicine",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC4",
+    "Sprite": "spr_Item_Child",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmC5",
+    "Sprite": "spr_Item_Bottle_8a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmD0",
+    "Sprite": "spr_Item_Key",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmE0",
+    "Sprite": "spr_Item_Bottle",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmF0",
+    "Sprite": "spr_Item_PBag",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmG0",
+    "Sprite": "spr_Item_Extra_life",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmH0",
+    "Sprite": "spr_Triforce_1a",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ItmS0",
+    "Sprite": "spr_SpellItem01",
+    "Mask": null,
+    "Parent": "Item",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Elevator",
+    "Sprite": "spr_Elevator_2a_WRB",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ElevA",
+    "Sprite": "spr_Elevator_1A",
+    "Mask": null,
+    "Parent": "Elevator",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ElevatorB",
+    "Sprite": "spr_Elevator_3a_WRB",
+    "Mask": null,
+    "Parent": "Elevator",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "LoDoA",
+    "Sprite": "spr_Locked_Door1B",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ReFaA",
+    "Sprite": "spr_FairyA",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "CrHoA",
+    "Sprite": "spr_Crystal_1a",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "BarrA",
+    "Sprite": "spr_Barrier_1a",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Barrier2",
+    "Sprite": "spr_Block_02a",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "FaBlA",
+    "Sprite": "spr_Block_01a",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "BlckB",
+    "Sprite": "spr_Block_02a",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpikeTrap",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpTrA",
+    "Sprite": "spr_Spike_ball_2a",
+    "Mask": null,
+    "Parent": "SpikeTrap",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpTrB",
+    "Sprite": "spr_Myu_2b",
+    "Mask": null,
+    "Parent": "SpikeTrap",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpTrC",
+    "Sprite": "spr_Spike_ball_1a",
+    "Mask": null,
+    "Parent": "SpikeTrap",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpikeTrapD",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "SpikeTrap",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Switch",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SwchA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Switch",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SwchB",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Switch",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PushA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PushableRefresher",
+    "Sprite": "spr_PillarHead01b",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Target",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TargA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Target",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "FiRoA",
+    "Sprite": "spr_Fireball2",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Torch",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TorchA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Torch",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ArenaGate",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ArenaGateA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "ArenaGate",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cucco",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Blooby",
+    "Sprite": "spr_Blooby_2a_1",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Eyenocc",
+    "Sprite": "spr_Eyenocc01_1",
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SmasherTrapManager",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SmasherTrap",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GOB2",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SmasherTrap01",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "SmasherTrap",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GameObjectC",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ProjectileHostile",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ProjectileHostile_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Axe",
+    "Sprite": "spr_Axe1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bolo",
+    "Sprite": "spr_Bolo1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Boomerang",
+    "Sprite": "spr_Boomerang1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bullet1",
+    "Sprite": "spr_Bullet1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Bullet2",
+    "Sprite": "spr_Bullet1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Drop",
+    "Sprite": "spr_Drop1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Fireball1",
+    "Sprite": "spr_Fireball1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Fireball2",
+    "Sprite": "spr_Fireball1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Flame1",
+    "Sprite": "spr_Flame1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Flame2",
+    "Sprite": "spr_Flame1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Mace1",
+    "Sprite": "spr_Mace1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Mace2",
+    "Sprite": "spr_Mace2",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "RisingBubble",
+    "Sprite": "spr_Rising_Bubble_01",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Rock1",
+    "Sprite": "spr_Rock1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Rock2",
+    "Sprite": "spr_Rock1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Rock3",
+    "Sprite": "spr_Rock1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SoundWave",
+    "Sprite": "spr_SoundWave1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Spear",
+    "Sprite": "spr_Spear_piece1",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SwordBeam",
+    "Sprite": "spr_Enemy_Sword_beam",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "BossExplosion",
+    "Sprite": "spr_Explosion1B",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "SpikeBall1",
+    "Sprite": "spr_Spike_ball_1a",
+    "Mask": null,
+    "Parent": "ProjectileHostile",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "ProjectileFriendly",
+    "Sprite": "spr_Link_sword_beam",
+    "Mask": null,
+    "Parent": "GameObjectC",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ProjectileFriendly_Create_0"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ProjectileFriendly_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObjectD",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Platform",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectD",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PlatformA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Platform",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PlatformB",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Platform",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PlatformCloud",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Platform",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "PlatformRaft",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Platform",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "BurnableMgr",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectD",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_BurnableMgr_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_BurnableMgr_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_BurnableMgr_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_BurnableMgr_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GameObjectE",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectE",
+    "Depth": 0,
+    "Visible": false,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_BlockConfiguration",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_IntermittentPlatformSequence",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Challenge_IntermittentPlatformSequence_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Challenge_SwitchA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_SwitchB",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_SwitchC",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_SwitchD",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "MiniGame",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "MnGmA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "MiniGame",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TogglingPathDirection",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TogglingPathDirectionA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "TogglingPathDirection",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "TogglingPathDirectionB",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "TogglingPathDirection",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_DefeatAll",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_DefeatAllA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge_DefeatAll",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_LightTorches",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_LightTorchesA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge_LightTorches",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_SpellSequence",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_SpellSequenceA",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge_SpellSequence",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_PushableMatching1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Challenge_Secret01",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Challenge",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GameObjectF",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObjectF",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_SariaBridge",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_MagicalKeyHouse",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_EnterFromChimney",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_2",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_GameEnd_1A",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth2",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Cutscene",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "GameObjectG",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "GameObject",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": []
+  },
+  {
+    "Name": "Exit",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Exit_Create_0"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Exit_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "HUD",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_HUD_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_HUD_Step_0"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_HUD_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Menu",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Menu_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "PauseMenu",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Menu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_PauseMenu_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_PauseMenu_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_PauseMenu_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "LevelUpMenu",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Menu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_LevelUpMenu_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_LevelUpMenu_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_LevelUpMenu_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "DialogueWindow",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Menu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DialogueWindow_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_DialogueWindow_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_DialogueWindow_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "OptionsMenu",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Menu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_OptionsMenu_Create_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_OptionsMenu_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_OptionsMenu_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "QuitAppMenu",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": "Menu",
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_QuitAppMenu_Create_0"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_QuitAppMenu_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "TileSwapperStart",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TileSwapperStart_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 2,
+        "Code": [
+          "gml_Object_TileSwapperStart_Step_2"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TileSwapperStart_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "TileSwapperEnd",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TileSwapperEnd_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 2,
+        "Code": [
+          "gml_Object_TileSwapperEnd_Step_2"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_TileSwapperEnd_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Dev_StabToCheat",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Other_5"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Dev_StabToCheat_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "FrameIndicator",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FrameIndicator_Create_0"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_FrameIndicator_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "ValDisplay2",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ValDisplay2_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_ValDisplay2_Step_1"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_ValDisplay2_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Tester1",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Tester1_Create_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "PaletteEditor",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_PaletteEditor_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_PaletteEditor_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_PaletteEditor_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_PaletteEditor_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 74,
+        "Code": [
+          "gml_Object_PaletteEditor_Draw_74"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_PaletteEditor_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Dev_RmWarper",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Dev_RmWarper_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 1,
+        "Code": [
+          "gml_Object_Dev_RmWarper_Step_1"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 4,
+        "Code": [
+          "gml_Object_Dev_RmWarper_Other_4"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Dev_RmWarper_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Dev_RmWarper_Draw_0"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "RandoDebug01",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": false,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_RandoDebug01_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_RandoDebug01_Step_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 5,
+        "Code": [
+          "gml_Object_RandoDebug01_Other_5"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "GraphicsEffectsEditor",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GraphicsEffectsEditor_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_GraphicsEffectsEditor_Step_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_GraphicsEffectsEditor_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 64,
+        "Code": [
+          "gml_Object_GraphicsEffectsEditor_Draw_64"
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "Surface",
+    "Sprite": null,
+    "Mask": null,
+    "Parent": null,
+    "Depth": 0,
+    "Visible": true,
+    "Solid": false,
+    "Persistent": true,
+    "UsesPhysics": false,
+    "Events": [
+      {
+        "Type": 0,
+        "TypeName": "Create",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Surface_Create_0"
+        ]
+      },
+      {
+        "Type": 3,
+        "TypeName": "Step",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Surface_Step_0"
+        ]
+      },
+      {
+        "Type": 7,
+        "TypeName": "Other",
+        "Subtype": 3,
+        "Code": [
+          "gml_Object_Surface_Other_3"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 75,
+        "Code": [
+          "gml_Object_Surface_Draw_75"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 74,
+        "Code": [
+          "gml_Object_Surface_Draw_74"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 73,
+        "Code": [
+          "gml_Object_Surface_Draw_73"
+        ]
+      },
+      {
+        "Type": 8,
+        "TypeName": "Draw",
+        "Subtype": 0,
+        "Code": [
+          "gml_Object_Surface_Draw_0"
+        ]
+      }
+    ]
+  }
+]

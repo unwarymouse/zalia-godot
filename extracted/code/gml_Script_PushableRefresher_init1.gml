@@ -1,0 +1,16 @@
+init_vars_draw_1a();
+init_vars_phys_1a();
+init_vars_coll_1a();
+init_vars_coll_2a();
+init_vars_go_1a();
+init_vars_go_2a();
+init_vars_go_3a();
+init_vars_go_4a();
+GO_depth_init(128);
+scr_step = 361;
+var _i = 0;
+sub_state_IDLE = _i++;
+sub_state_TRIGGERED = _i++;
+sub_state_SPAWNING = _i++;
+sub_state_COOLDOWN = _i++;
+sub_state = sub_state_IDLE;

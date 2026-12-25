@@ -1,0 +1,64 @@
+ZALiA Godot port - all key and gamepad bindings
+Generated 2026-12-20 from the code (godot/scripts/main.gd:5783-5890,
+godot/scripts/game_input.gd, godot/ui/*.gd). Keys are PHYSICAL key positions.
+
+=== GAMEPLAY (game_input.gd) - keyboard is fixed, gamepad is remappable ===
+Arrow keys      D-pad                          pad: D-pad
+X               Jump (A)                       pad: A (bottom)
+Z               Attack (B)                     pad: X (left)
+Enter           Pause / menu confirm           pad: Start
+C               Cast spell / Magic held        pad: Select (Back)
+Tab             Cycle selected spell
+
+=== DEBUG - ENGINE / NAVIGATION (main.gd) ===
+Delete          Toggle engine pause (freezes all graphics + sound)
+Page Up         Engine speed +25% (max 100%)
+Page Down       Engine speed -25% (min 25%)
+[               Previous scene
+]               Next scene
+G               Open the "go to scene" prompt (type a name prefix)
+0               Show the overworld
+Escape          Leave overworld mode / remove the player (free camera)
+F6              Debug spawn the player (on the overworld map: enter OW mode)
+
+=== DEBUG - LETTER KEYS (main.gd) ===
+H               Toggle the legacy hitbox overlay
+B               Spawn a Bot
+L               Summon Shadow Lonk next to the player
+K               Grant a key (current dungeon)
+I               Grant all sword moves (downstab + upstab)
+P               Learn the next spell
+T               Full heal + magic restore
+
+=== DEBUG - ITEMS / SAVE / CAPTURE (main.gd) ===
+F7              Grant every item
+F5              Save run
+F9              Load run
+Home            Take screenshot
+F12             Save user://shot.png
+
+=== DEBUG - OVERLAYS / CAMERA (main.gd, debug_menu.gd) ===
+\               Toggle the debug button panel
+=               Toggle the debug mouse crosshair + coordinates
+-  or Numpad -  Camera zoom x0.5
+Numpad +        Camera zoom x2
+W A S D / arrows   Pan the free camera (only with no player spawned,
+                   outside title / file select)
+Shift (held)    Free camera pans 3x faster
+Shift (held)    Debug-menu nudge moves 8px instead of 1px
+
+=== MENUS ===
+O               Open / close the Options menu
+F               Toggle fullscreen
+Ctrl+G          Step window scale up (Ctrl+Shift+G = down)
+Space           Options: start editing a control binding; audio-custom
+                preview (pad: Y)
+Escape / Backspace   Options: cancel a binding edit; back out of the
+                     graphics-effects menu
+Shift / Ctrl (held)  Graphics-effects menu: alternate step sizes
+Shift           SELECT on File Select; "do not save" on the end-credits prompt
+F4 (held)       Pause menu: KEYS panel (key randomizer only)     pad: Y
+F3 (held)       Pause menu: FOUND-HINTS panel (NPC hints only)   pad: X
+Escape          Quit-app menu: open / cancel                     pad: B cancels
+Enter           Quit-app menu: confirm                           pad: Start
+Up / Down       Quit-app menu: toggle choice                     pad: Select

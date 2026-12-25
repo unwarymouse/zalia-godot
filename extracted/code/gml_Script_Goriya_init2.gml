@@ -1,0 +1,16 @@
+BVR_IDLE = 0;
+BVR_ATK1 = 1;
+BVR_ATK2 = 3;
+projectile_OBJ = 232;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+VSPD_GRAV = 2;
+vspd_grav = VSPD_GRAV;
+ATK_DIST = 96;
+attack_dist = ATK_DIST;
+counter = 0;
+SPR_ATK2 = 177;
+SPR_ATK1 = 176;
+SPR_IDL2 = 175;
+SPR_IDL1 = 174;

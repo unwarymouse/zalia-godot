@@ -1,0 +1,319 @@
+CHANGING ZALiA
+==============
+
+There are two ways:
+
+- An adventure of its own in the folder mods, made with the editor. This is the easier way.
+- Files next to ZALiA.exe that take the place of the game's own, changed with any program you like.
+
+
+YOUR OWN ADVENTURE
+
+    ZALiA.exe --edit testmod      opens the editor, and makes mods\testmod if it is not there
+    ZALiA.exe --edit              shows a list of your adventures ("ZALiA Editor.bat" does the same)
+    ZALiA.exe --mod testmod       plays it
+    ZALiA.exe --mod example       plays the small example that comes with the game
+
+Everything belongs into one folder, which you can zip and give to others:
+
+    mods\testmod\mod.json         title, author, and the door where a new game starts
+    mods\testmod\data, rm_tile_data, ow_tile_data, assets
+                                  as described below; only what is different from the game
+
+An adventure has its own saves. Settings and keys are the same for all. Files that lie loose next to
+ZALiA.exe do not count when you start with --mod, so that it is the same for everybody. You can name
+several: ZALiA.exe --mod one --mod two. The later one goes over the earlier one.
+
+Take adventures only from people you trust. The game has not been checked against files that somebody made to do
+harm.
+
+mod.json can also say where Link goes on after a game over, by town or palace:
+
+    { "title": "My Quest", "start": "_TownA_120", "continue": { "_Rauru": "_TownA_120" } }
+
+_TownA_120 is the left end of the first street of Rauru. The name of a door is the name of its room and two more
+digits; the tab Doors shows them. If the door does not exist, a new game starts at the first door of that
+room, or as in the original if there is no such room, and mod_log.txt says so.
+
+
+THE EDITOR
+
+Top:     the menus: File, Edit, View, Room, Values, Play, Help. Under them buttons for what you need most.
+Left:    all rooms. Green = changed by you. "New room..." makes one, empty or as a copy.
+Middle:  the room. The wheel zooms. The middle button, or Space and the left button, moves it.
+Right:   five tabs.
+
+Tiles       Choose a layer, choose tiles (drag for several), draw. The game shows the layers behind
+            Link and in front of him; "Walls" is what he can stand on. What he sees and what is a
+            wall are two things: a new piece of ground needs both.
+            B draw, E erase, G fill, R box, I or right button: take the tile under the mouse.
+            S select, then Ctrl+C: the next click puts the copy down, also in another room.
+            X and Y turn the brush over.
+Entities    Click a kind, then the place. Shift+click puts down several. Click one in the room to
+            change its settings, drag it to move it, Del deletes it. Alt: single pixels.
+            "Variant" makes an enemy a special one of its kind, see VARIANTS OF ENEMIES.
+Doors       Where the room is left, and where Link comes in. "By clicking": then open the other room
+            and click its door. Double click on a door goes through it. A lift comes with its cage.
+Room        Name, size, music, colour, light. Some of the game's rooms share their tiles; the tab says so
+            and can give the room its own.
+Adventure   Title, author, start. "Look for problems" lists doors that lead nowhere and the like.
+            Own tiles: a PNG of 128 x 128 pixels in assets\tilesets of your adventure, then "Look for
+            new tile pictures".
+
+THE NUMBERS OF THE GAME (menu "Values")
+
+Link        Experience for each level, damage of the sword at each attack level. What he has when a new
+            game begins: levels, containers, lives, experience, items, spells, sword skills.
+Enemies     Everything that fights or hurts, bosses, traps and shots too: health, experience, strength,
+            what it leaves behind, what hurts it, colour, for each version. Not every kind has all of these.
+Damage      What Link loses when something of strength 1 to 10 hits him, at each life level.
+Magic       What each spell costs at each magic level.
+Items       Experience in bags, how much jars fill, experience lost to enemies that drain it.
+
+Green numbers are yours; the original's number stands beside them or appears when the mouse rests on
+the field. "All on this page as in the original" takes back a whole page, Ctrl+Z brings yours back.
+Esc goes back to the room. In the tab Entities, "Values of all of this kind" leads here too.
+
+The numbers count for all of a kind in the whole adventure. Where the original has stronger ones in some
+areas (the Great Palace), yours count there as well. What Link starts with counts for new games, not for
+saves that are there already, and not for games of the randomizer, which has levels, containers and costs of its
+own. A next level may also cost less than the one before. Enemies whose colour belongs to them in the original
+(Bubble, Blaze, Blooby and others) keep it. Speed can only be changed for Lowder, Megmat, Stallakk and Wosu;
+the others have theirs in the program. What the page does not offer for a kind has no effect on it.
+
+VARIANTS OF ENEMIES (menu "Values", "Enemy variants")
+
+A variant is an enemy with another name, colour and numbers, and with abilities that its kind does not have: a
+Stalfos that also shoots, a Bot that falls into two. The numbers on the page Enemies count for all of a kind; a
+variant is only where you put it. The game has a few of its own. You can use them, change them and copy them.
+
+1. New... and choose the enemy it is made from. Type a name. Or take one from the list and press Copy.
+2. Choose a colour, and change health, experience and strength if you like. The number in brackets is what its kind
+   has. "times its own" is for enemies that have more health in later palaces: 2 = twice as much as there.
+3. Add abilities, as many as you want:
+
+   Shoot          Any shot of the game: which one, how many, how high, where to, how strong.
+   Dash or jump   Towards Link, away from him or over him. It does not run into a pit.
+   Bring          Other enemies come out of it, or a fire that burns for a while.
+   Armour         The sword clanks off where there is a check mark, for each of Link's four stabs. Where there is
+                  none it hurts, past the enemy's own shield too. This one holds always, the others come at a
+                  moment. With the better sword Link gets through.
+   Heal others    Gives health back to the enemies near it.
+
+   For each say when: every so often, when it was wounded, when Link jumps, when it dies and so on. "Warning"
+   is how long it flashes before, so that the player can see it coming; "Rest" is how long it waits afterwards.
+   60 frames are a second. What is grey does nothing for this enemy: a Bubble cannot dash, a Lowder cannot jump.
+   Several shots "when it dies" come close behind each other, whatever the time between them is: the body is soon gone.
+
+4. Go to a room, put down an enemy of that kind, click it, and choose the variant in the tab Entities. The room shows
+   it in its colour and with its name. The button "..." beside it leads back to the page.
+
+Delete takes away one of your own; where it stood, there is an ordinary enemy again. For one of the game's the button
+is "As it was". "Look for problems" (menu "File") tells you if a room names a variant that does not exist, what the game
+cannot use in the table of variants, and which moments never come: a Bot has no attack, so it never comes to the end
+of one.
+
+Try it with F5. Remember that Link begins with three hearts: a shot of strength 4 or more kills him at once.
+Fireballs, flames, axes, bolos and maces go through his plain shield.
+
+Ctrl+Z, Ctrl+Y  undo, redo          F5  play from a place that you click
+Ctrl+S          save                F6  play from the start
+Ctrl+F          search for a room   Alt+Left  the room before, if no entity is selected
+
+F5 and F6 save first. These trials have their own saves. The version before the last save is kept as
+.bak. You can change the files of your adventure in other programs while the editor is open: it takes them over
+when you come back. If you had changed the same file here, the editor's version counts and the other one is kept
+with .outside behind its name. A file that cannot be read is never lost either: it is kept as .damaged, and the
+line at the bottom says what is wrong with it.
+
+The overworld, texts and pictures cannot be changed in the editor yet; the rest of this file says how to do
+it by hand, in the folder of your adventure.
+
+Tiled finds the tiles of the rooms that the editor has saved, as long as the adventure is in the folder mods next
+to ZALiA.exe. If you copy a map into your adventure yourself, copy the folder tiled into it as well.
+
+
+FILES NEXT TO THE PROGRAM
+
+The game looks for its files next to ZALiA.exe first. Whatever is not there comes from ZALiA.exe
+itself. So a mod only needs the files it changes, and deleting a file brings the original back.
+
+If a file is damaged, the game uses its own and says so in mod_log.txt. That file also lists every changed
+file the game has used since it was started. It is next to ZALiA.exe, and with --mod in the folder of the
+adventure. No mod_log.txt = no changed file was used, or the folder cannot be written to. If only a part of a
+table does not fit (a word where a number belongs), only that part is left out.
+
+Please keep copies of what you change.
+
+
+WHAT IS WHERE
+
+rm_tile_data\       The rooms, as maps for the free program Tiled (mapeditor.org).
+ow_tile_data\       The overworld, also for Tiled: the ground, the towns, the caves, the raft and more.
+data\               Tables as text: enemies, items, texts, music, colours, what stands in which room.
+mods\               Adventures, see above.
+assets\             Empty at first. Put pictures, sounds and music here, see below.
+assets_original.zip The game's own pictures and sounds, to start from.
+custom_playercharacter_graphics\   Up to 4 skins for Link: Name_Author.png
+custom_dungeon_graphics\           Up to 4 sets of palace tiles: Name_Author.png, for the randomizer
+tiled\              The tiles for Tiled. The game does not read this folder.
+
+
+PICTURES, SOUNDS, MUSIC
+
+Open assets_original.zip, take the file, change it, and put it in the assets folder under the same
+name and in the same subfolder. Example:
+
+    assets\enemies\spr_Megmat1_0.png
+
+- Pictures are .png. Keep the size of the original.
+- Most pictures use a few basic colours (white, red, blue, ...) that the game replaces by the
+  colours of the room. Keep to the colours the original picture has.
+- Sounds and music are .ogg or .wav. The ending has to stay the same.
+- Music is not in assets_original.zip because it is too big. The names are in data\music.json; the
+  files belong in assets\music\. You can also write the name of a new file into data\music.json.
+
+
+ROOMS
+
+Open a file of rm_tile_data in Tiled, change it and save it. You see the change the next time you
+enter the room. Leave the names of the layers alone: the game knows by them what is a wall, water,
+spikes and so on. In Map Properties, the Tile Layer Format must stay CSV and Infinite must stay off.
+
+A new tileset goes to assets\tilesets\ as a picture of 128 x 128 pixels.
+Who stands in a room and where its doors lead is not in the map but in data\spawns.json.
+
+
+THE OVERWORLD
+
+Open ow_tile_data\OvrwA_00.json in Tiled. Everything in it counts, not only the ground. Start the
+game again to see a change. The map has to stay 256 x 256 tiles, and the names of the layers have
+to stay as they are. If a layer is missing, the game uses its own.
+
+main1                 The ground. Where a town, a cave or a boulder stands, main1 is often empty,
+                      because the picture belongs to the marker. If you move the marker away, paint
+                      something there, or it becomes water.
+_Solid                Where Link cannot walk: the grey tile, the second one of ts_tile_marker_1a.
+_Exit_Town, _Exit_Palace, _Exit_WestA, ...
+                      One marker for each entrance, see below.
+_Boulder              Boulders for the hammer. What is under them is in main1.
+_Raft                 Docks. _Raft is 0101 and 0102 for the two ends of route 1, 0201 and 0202 for
+                      route 2, and so on. Both ends have to be in one row or one column.
+_Monster              The River Devil.
+CHANGE_01, ...        Water that Link can cross with the boots.
+_Hidden_Exits_Help    The sparkles of the option MARK HIDDEN OVERWORLD EXITS.
+AREA_WestA_01, ...    Rectangles: which encounters happen there (data\ow_encounters.json).
+AREA_NAMES            The name in the pause menu, which also picks the music. One marker for each
+                      name, from the green frame in the 11th row on: NORTH CASTLE FIELD, NORTH CASTLE
+                      WOODS, NORTH CASTLE LAKE, RAURU WOODS, TANTARI DESERT, PARAPA DESERT, RUTO
+                      MOUNTAINS, SARIA FIELD, SARIA WOODS, SARIA BAY, SARIA CEMETERY, MORUGE SWAMP,
+                      MIDORO FIELD, MIDORO SWAMP, ROYAL CEMETERY, DEATH MOUNTAIN, NABOORU FIELD,
+                      NABOORU BAY, DARUNIA FIELD, DARUNIA FOREST, DARUNIA MOUNTAINS, KASUTO CEMETERY,
+                      KASUTO FOREST, KASUTO SWAMP, SEASHORE, VALLEY OF DEATH, MAZE ISLAND, WHALE
+                      ISLAND, SARIA RIVER, NABOORU WOODS, MAKARRHA, DRAGMIRE.
+_Scene_OWRC           Where on the pause map Link is while he is in these rooms.
+
+An entrance has these fields (Tiled: Custom Properties). Copy one that is similar to what you want.
+
+_RmName     The room it leads to, such as _EastA_02.
+_AccessRm   Four doors of that room: where Link comes in when he walks right, left, down, up. FF =
+            he cannot go in that way. "20 10 20 10" is a tunnel: door 20 is the left end of the
+            room, 10 the right end. The doors of a room are the last two digits of the exits in
+            data\spawns.json.
+_AccessOw   Where he stands when he comes out, for each door: "10+00+01_1, 20+00-01_2" = by door 10
+            no row down, one column to the right, facing right; by door 20 one column to the left,
+            facing left. The numbers are hexadecimal. 1 = right, 2 = left, 4 = down, 8 = up.
+_Open       1 = open. 0 = shut until something in the game opens it.
+_CutScene   _Fall_04 = he falls in. 0 = he walks in.
+_Info       How the game finds the places of its story: towns, palaces, the boulders of the circle,
+            the house in the forest. Take it along when you move one of these. In a copy, write 0.
+
+To move a town, move all its markers to the new tile. A town has two on the same tile, one for each
+end of the street. Turn on snapping to the grid (Tiled: View, Snapping).
+
+A cave needs a room. This is a new one, with the tiles of WestA_100 and one door to the overworld:
+
+    data\spawns.json
+    { "rooms": { "_WestA_F0": { "tile": "WestA_100", "exits": [
+      { "name": "_WestA_F020", "num": 32, "type": 0, "x": -2, "y": -32, "w": 2, "h": 96,
+        "spawn_x": 2, "spawn_y": 22, "goto": "OW", "open": 1 } ] } } }
+
+and its entrance: _RmName "_WestA_F0", _AccessRm "20 FF FF FF", _AccessOw "20+00-01_2".
+
+If a marker names a room or door that is not there, only this marker is left out, and mod_log.txt
+says which one and why. If Link comes out near the North Castle instead of at your cave, no marker
+has that door in its _AccessOw.
+
+What you change in data\ow_world.json, data\ow_exit_table.json and the other tables of the overworld
+goes over the map.
+
+The option ALTERNATE OVERWORLD GRAPHICS shows a second picture of the original overworld, from
+ow_tile_data\anarkhya_OvrwA_00.json. It does not know your changes.
+
+A changed OverworldData01.txt made for the original game also works if you put it in ow_tile_data.
+Only its tiles and walls count.
+
+
+TABLES
+
+You can change a table in place, or make a new file of that name with only your changes in it:
+
+    data\enemies.json
+    { "MegmA": { "hp": 20 } }
+
+Everything you leave out keeps its value from the game. So deleting a line does not remove
+anything; to remove an entry, give it the value null, or [] for a list. A list always counts as a
+whole. Most tables are read when the game starts.
+
+data\balance.json is the table of the menu "Values", without the page Damage, which is in data\combat.json.
+A red Iron Knuckle with 90 health and strength 6, the first attack level for 40 points, five hearts:
+
+    { "enemies": { "IrKnA": { "2": { "hp": 90, "attack": 6 } } },
+      "levels": { "attack": [40, 500, 1000, 2000, 3000, 5000, 8000, 9900, 9999] },
+      "start": { "hearts": 5 } }
+
+An enemy can have hp, xp, attack (0-15), sword, beam, fire (true or false: does it hurt), thunder (0 nothing,
+1 kills, 2 takes 50, 3 takes 2), drop (0 nothing, 1 small, 2 large), colour (ORG, RED, BLU, PUR), speed.
+It goes over what enemies.json and combat.json say.
+
+data\variants.json is the table of the page "Enemy variants". An orange Stalfos who shoots a fireball after his own
+blow, if Link is 48 pixels away or more:
+
+    { "orange_knight": {
+        "name": "Orange Knight", "kind": "StalA", "ver": 1, "pal": "ORG", "hp": 12, "xp": 50,
+        "abilities": [
+          { "do": "shoot", "when": "after_attack", "flash": 24, "rest": 64,
+            "shot": "fireball1", "height": "knee", "strength": 2, "far": 48 } ] } }
+
+An enemy in data\spawns.json becomes one with "variant": "orange_knight" in its line. Its "obj" and "ver" have to
+be the kind and the version of the variant. The editor does that for you.
+
+"do" is shoot, burst (dash or jump), bring, armour or mend (heal others). "when" is every, after_attack, wounded,
+blocked (its shield stopped a blow), link_jumps, link_between (Link stands at a distance), landing or dies. The
+easiest way to see how the rest is written: set it in the editor, save, and look into the file. What you leave out
+has its usual value. A part that the game cannot use is left out, and mod_log.txt says which; it also names a line in
+spawns.json whose variant does not exist or belongs to another enemy.
+Two names could mean two things. There that of the moment has "when_" before it: "when_frames" for burst with every,
+"when_within" for mend with link_jumps.
+
+A variant can also have beam, fire, thunder and drop as in balance.json; the page does not show these. With
+"hard": true the game may use it for the additional enemies of the difficulty Hard.
+
+
+A FOLDER SOMEWHERE ELSE
+
+A folder with the same subfolders in it can be anywhere. Name it when you start the game:
+
+    ZALiA.exe "--mods=D:\my mod"
+
+It goes over the files next to ZALiA.exe. You can name several; each goes over the ones before it. If the folder
+is not there, the game says so and does not start.
+
+
+GOOD TO KNOW
+
+- Changed rooms, items or enemies can keep a saved game from fitting, and a randomizer seed can
+  give another world. Start a new game, or keep a copy of your saves.
+- The randomizer knows its towns and palaces from the map, so it works when you have moved them. It
+  needs all of them.
+- How enemies behave and the rules of the game are program code. They cannot be changed this way.

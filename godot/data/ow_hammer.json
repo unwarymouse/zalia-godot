@@ -1,0 +1,309 @@
+{
+ "_meta": {
+  "source": "game/ow_tile_data/OverworldData01.txt (dg_boulders + _Map0)",
+  "gml": "Overworld_Step.gml:117-269 (hammer ladder), g_Room_Start.gml:605-649 (transit reset) + :734-765 (circle re-arm), new_quest_init_puzzles.gml:20-52 (save-shuffled order), qual_fall_scene.gml + get_fall_scene_type.gml + g_Create.gml:2301-2330 (falls)",
+  "boulder_default_under": {
+   "tile": 213,
+   "tset": 4
+  },
+  "grass_tile": 32,
+  "tree_tile": 48,
+  "boulder_lo": 96,
+  "boulder_hi": 103
+ },
+ "new_kasuto": {
+  "owrc": 38328,
+  "hex": "95B8",
+  "clm": 184,
+  "row": 149,
+  "room": "_TownA_12",
+  "open_default": 0,
+  "town_tsrc": 1138,
+  "town_tile": 114,
+  "town_tset": 4
+ },
+ "forest_hammer": [
+  {
+   "owrc": 34183,
+   "hex": "8587",
+   "clm": 135,
+   "row": 133,
+   "value": 257,
+   "room": "_EastA_70",
+   "open_default": 0,
+   "house_tsrc": 1263,
+   "house_tile": 239,
+   "house_tset": 4
+  }
+ ],
+ "boulders": [
+  {
+   "owrc": 24663,
+   "hex": "6057",
+   "clm": 87,
+   "row": 96,
+   "state": 1,
+   "under_tsrc": 1237,
+   "under_tile": 213,
+   "under_tset": 4
+  },
+  {
+   "owrc": 25949,
+   "hex": "655D",
+   "clm": 93,
+   "row": 101,
+   "state": 1,
+   "under_tsrc": 1056,
+   "under_tile": 32,
+   "under_tset": 4
+  },
+  {
+   "owrc": 27953,
+   "hex": "6D31",
+   "clm": 49,
+   "row": 109,
+   "state": 1,
+   "under_tsrc": 1080,
+   "under_tile": 56,
+   "under_tset": 4
+  },
+  {
+   "owrc": 29782,
+   "hex": "7456",
+   "clm": 86,
+   "row": 116,
+   "state": 1,
+   "under_tsrc": 1237,
+   "under_tile": 213,
+   "under_tset": 4
+  },
+  {
+   "owrc": 34199,
+   "hex": "8597",
+   "clm": 151,
+   "row": 133,
+   "state": 1,
+   "under_tsrc": 1060,
+   "under_tile": 36,
+   "under_tset": 4
+  },
+  {
+   "owrc": 44594,
+   "hex": "AE32",
+   "clm": 50,
+   "row": 174,
+   "state": 1,
+   "under_tsrc": 1224,
+   "under_tile": 200,
+   "under_tset": 4
+  },
+  {
+   "owrc": 48702,
+   "hex": "BE3E",
+   "clm": 62,
+   "row": 190,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 48960,
+   "hex": "BF40",
+   "clm": 64,
+   "row": 191,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 49473,
+   "hex": "C141",
+   "clm": 65,
+   "row": 193,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 49984,
+   "hex": "C340",
+   "clm": 64,
+   "row": 195,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 50238,
+   "hex": "C43E",
+   "clm": 62,
+   "row": 196,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 49980,
+   "hex": "C33C",
+   "clm": 60,
+   "row": 195,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 49467,
+   "hex": "C13B",
+   "clm": 59,
+   "row": 193,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 48956,
+   "hex": "BF3C",
+   "clm": 60,
+   "row": 191,
+   "state": 1,
+   "under_tsrc": 1412,
+   "under_tile": 132,
+   "under_tset": 5
+  },
+  {
+   "owrc": 60343,
+   "hex": "EBB7",
+   "clm": 183,
+   "row": 235,
+   "state": 1,
+   "under_tsrc": 1224,
+   "under_tile": 200,
+   "under_tset": 4
+  },
+  {
+   "owrc": 3946,
+   "hex": "0F6A",
+   "clm": 106,
+   "row": 15,
+   "state": 1,
+   "under_tsrc": 1060,
+   "under_tile": 36,
+   "under_tset": 4
+  },
+  {
+   "owrc": 4203,
+   "hex": "106B",
+   "clm": 107,
+   "row": 16,
+   "state": 1,
+   "under_tsrc": 1060,
+   "under_tile": 36,
+   "under_tset": 4
+  },
+  {
+   "owrc": 3690,
+   "hex": "0E6A",
+   "clm": 106,
+   "row": 14,
+   "state": 1,
+   "under_tsrc": 1060,
+   "under_tile": 36,
+   "under_tset": 4
+  }
+ ],
+ "circle": {
+  "owrcs": [
+   48702,
+   48960,
+   49473,
+   49984,
+   50238,
+   49980,
+   49467,
+   48956
+  ],
+  "center_owrc": 49470,
+  "center_hex": "C13E",
+  "center_clm": 62,
+  "center_row": 193,
+  "center_tsrc": 1224,
+  "center_tile": 200,
+  "center_tset": 4
+ },
+ "fall_cells": [
+  {
+   "owrc": 24515,
+   "hex": "5FC3",
+   "clm": 195,
+   "row": 95,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_MazIs_03"
+  },
+  {
+   "owrc": 25043,
+   "hex": "61D3",
+   "clm": 211,
+   "row": 97,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_MazIs_04"
+  },
+  {
+   "owrc": 34650,
+   "hex": "875A",
+   "clm": 90,
+   "row": 135,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_WestA_12"
+  },
+  {
+   "owrc": 43035,
+   "hex": "A81B",
+   "clm": 27,
+   "row": 168,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_DthMt_21"
+  },
+  {
+   "owrc": 44594,
+   "hex": "AE32",
+   "clm": 50,
+   "row": 174,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_DthMt_1A"
+  },
+  {
+   "owrc": 49470,
+   "hex": "C13E",
+   "clm": 62,
+   "row": 193,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_DthMt_31"
+  },
+  {
+   "owrc": 60343,
+   "hex": "EBB7",
+   "clm": 183,
+   "row": 235,
+   "cutscene": "_Fall_04",
+   "dir": 4,
+   "room": "_EastA_A1"
+  }
+ ],
+ "rauru_pass": [
+  87,
+  96
+ ]
+}

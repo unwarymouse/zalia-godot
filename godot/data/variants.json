@@ -1,0 +1,83 @@
+{
+ "fire_stalfos": {
+  "name": "Fire Stalfos", "kind": "StalA", "ver": 1, "pal": "ORG", "hp": 12, "xp": 50, "attack": 2,
+  "hard": true, "for": [1, 2], "not_low": true,
+  "abilities": [
+   {"do": "shoot", "when": "after_attack", "flash": 24, "rest": 64, "shot": "fireball1", "height": "knee", "dir": "face", "strength": 2, "far": 48},
+   {"do": "burst", "when": "link_between", "from": 64, "to": 160, "flash": 0, "rest": 160, "hspd": 0, "frames": 16, "strike": 1}
+  ]
+ },
+ "split_bot": {
+  "name": "Split Bot", "kind": "Bot_A", "ver": 1, "pal": "ORG", "hp_times": 2, "xp_times": 3,
+  "hard": true,
+  "abilities": [
+   {"do": "bring", "when": "dies", "flash": 0, "what": "Bot_A", "ver": 1, "count": 2}
+  ]
+ },
+ "jump_moblin": {
+  "name": "Jump-watcher Moblin", "kind": "MoblA", "ver": 1, "pal": "PUR", "hp": 8, "xp": 20, "attack": 2,
+  "hard": true, "for": [1, 2],
+  "abilities": [
+   {"do": "shoot", "when": "link_jumps", "within": 96, "flash": 8, "rest": 64, "shot": "spear", "height": "own", "dir": "link", "strength": 2}
+  ]
+ },
+ "bullet_giru": {
+  "name": "Bullet Giru", "kind": "GiruA", "ver": 1, "pal": "BLU", "hp": 16, "xp": 40, "attack": 5,
+  "hard": true,
+  "abilities": [
+   {"do": "shoot", "when": "after_attack", "flash": 16, "rest": 64, "shot": "bullet1", "height": "own", "dir": "link", "strength": 1}
+  ]
+ },
+ "ember_wosu": {
+  "name": "Ember Wosu", "kind": "WosuA", "ver": 2, "pal": "RED", "hp": 2, "xp": 5, "attack": 1, "speed": 16,
+  "hard": true, "for": [1],
+  "abilities": [
+   {"do": "bring", "when": "dies", "flash": 0, "flame": 255, "strength": 2}
+  ]
+ },
+ "ledge_lowder": {
+  "name": "Ledge Lowder", "kind": "LowdA", "ver": 2, "pal": "RED", "hp": 4, "xp": 6, "attack": 1, "speed": 12,
+  "hard": true, "for": [1],
+  "abilities": []
+ },
+ "flanking_mau": {
+  "name": "Flanking Mau", "kind": "Mau_A", "ver": 2, "pal": "BLU", "hp": 2, "xp": 10, "attack": 2,
+  "hard": true, "for": [1],
+  "abilities": []
+ },
+ "mending_mago": {
+  "name": "Mending Mago", "kind": "MagoA", "ver": 1, "pal": "BLU", "hp": 24, "xp": 200, "attack": 4,
+  "hard": true,
+  "abilities": [
+   {"do": "mend", "when": "after_attack", "flash": 16, "rest": 300, "hp": 8, "within": 480}
+  ]
+ },
+ "hollow_stalfos": {
+  "name": "Hollow Stalfos", "kind": "StalA", "ver": 2, "pal": "PUR", "hp": 8, "xp": 70, "attack": 2,
+  "hard": true, "not_low": true, "areas": ["PalcD", "PalcE", "PalcF"],
+  "abilities": [
+   {"do": "armour", "stand": 1, "crouch": 1, "down": 0, "up": 0}
+  ]
+ },
+ "lunging_knuckle": {
+  "name": "Lunging Iron Knuckle", "kind": "IrKnA", "ver": 2, "pal": "PUR", "hp": 24, "xp": 150, "attack": 4,
+  "hard": true,
+  "abilities": [
+   {"do": "burst", "when": "link_between", "from": 48, "to": 72, "flash": 16, "rest": 128, "hspd": 32, "vspd": 0, "frames": 16, "dir": "link", "strike": 1}
+  ]
+ },
+ "twin_wizard": {
+  "name": "Twin-wave Wizard", "kind": "WizaA", "ver": 1, "pal": "PUR", "hp": 1, "xp": 150, "attack": 4,
+  "hard": true, "not_low": true,
+  "abilities": [
+   {"do": "shoot", "when": "after_attack", "flash": 16, "rest": 64, "shot": "soundwave", "height": "head", "dir": "face", "most": 2}
+  ]
+ },
+ "twin_octorok": {
+  "name": "Twin-rock Octorok", "kind": "Octorok01", "ver": 3, "pal": "PUR", "hp": 8, "xp": 20, "attack": 2, "beam": true, "fire": true, "thunder": 2,
+  "hard": true, "for": [1, 2],
+  "abilities": [
+   {"do": "shoot", "when": "landing", "flash": 16, "rest": 64, "shot": "rock2", "height": "own", "dir": "link", "strength": 2}
+  ]
+ }
+}

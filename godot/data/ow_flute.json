@@ -1,0 +1,38 @@
+{
+ "_meta": {
+  "source": "game/ow_tile_data/OverworldData01.txt (_Map0)",
+  "gml": "Overworld_Step.gml:503-573 (effects), :271-335 (trigger)",
+  "tileset1_ts_idx": 4,
+  "note": "session-persistent, NOT saved (GM: no save keys for these)."
+ },
+ "river_devils": [
+  {
+   "owrc": 35469,
+   "hex": "8A8D",
+   "clm": 141,
+   "row": 138,
+   "index": "01",
+   "state": 1,
+   "rd_value": 1,
+   "under_present": true,
+   "banish_tsrc": 1203,
+   "banish_tile": 179,
+   "banish_tset": 4,
+   "fallback_path_tsrc": 1236,
+   "fallback_bridge_tsrc": 1203
+  }
+ ],
+ "three_eye": {
+  "owrc": 43948,
+  "hex": "ABAC",
+  "clm": 172,
+  "row": 171,
+  "open": 0,
+  "room": "_PalcF_00",
+  "trigger_clm": 172,
+  "trigger_row": 169,
+  "palace_tsrc": 1169,
+  "palace_tile": 145,
+  "palace_tset": 4
+ }
+}

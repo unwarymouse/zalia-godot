@@ -1,0 +1,15 @@
+BodyHB_can_draw = 0;
+BodyHB_color = g.BodyHB_COLOR;
+BodyHB_collidable = 1;
+BodyHB_IDX = 0;
+BodyHB_idx = 0;
+BodyHB_xoff = 0;
+BodyHB_yoff = 0;
+BodyHB_w = 0;
+BodyHB_h = 0;
+BodyHB_xl = 0;
+BodyHB_xr = 0;
+BodyHB_yt = 0;
+BodyHB_yb = 0;
+BodyHB_r = 0;
+solid_type = 0;

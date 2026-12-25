@@ -1,0 +1,48 @@
+var _START_TIME = current_time;
+show_debug_message("");
+show_debug_message("QuitAppMenu_Create() START");
+g.QUIT_APP_MENU = id;
+PI_MENU1 = global.PI_GUI1;
+gui_state_backup = 0;
+var _a = 1;
+sub_state_IDLE_CLOSED = _a++;
+sub_state_OPENING1 = _a++;
+sub_state_OPENING2 = _a++;
+sub_state_OPENING_ANIM = _a++;
+sub_state_OPEN1 = _a++;
+sub_state_CLOSING1 = _a++;
+sub_state_CLOSING2 = _a++;
+sub_state_CLOSING_ANIM = _a++;
+sub_state_CLOSING3 = _a++;
+sub_state = sub_state_IDLE_CLOSED;
+TEXT_CONFIRM = "GO TO THE CONTINUE-SAVE SCREEN?";
+TEXT_WARNING = "THIS IS CONSIDERED A GAME OVER.";
+cursor_option = 0;
+will_go_to_continuesave = 0;
+CLMS = max(string_length(TEXT_CONFIRM), string_length(TEXT_WARNING));
+CLMS += 4;
+ROWS = 10;
+ANIM_FRAMES_DEF = ROWS >> 1;
+anim_frame = 0;
+cnt_draw_rows = 0;
+RequestQuit_DUR1 = 64;
+RequestQuit_timer = 0;
+var _count = CLMS - 2;
+var _TSRC_DATA1 = "2";
+_TSRC_DATA1 += string_repeat("0", _count);
+_TSRC_DATA1 += "2";
+var _TSRC_DATA2 = "1";
+_TSRC_DATA2 += string_repeat("&", _count);
+_TSRC_DATA2 += "1";
+var _TSRC_DATA3 = "1";
+_TSRC_DATA3 += string_repeat("0", _count);
+_TSRC_DATA3 += "1";
+dl_tsrc_data = ds_list_create();
+for (var _i = 0; _i < ROWS; _i++)
+{
+    ds_list_add(dl_tsrc_data, _TSRC_DATA2);
+}
+ds_list_set(dl_tsrc_data, 0, _TSRC_DATA1);
+ds_list_set(dl_tsrc_data, ROWS - 1, _TSRC_DATA1);
+show_debug_message("QuitAppMenu_Create() END. " + string(current_time - _START_TIME));
+show_debug_message("");

@@ -1,0 +1,11 @@
+Challenge_init();
+var _a = 1;
+SUB_STATE_INCM_1 = _a++;
+SUB_STATE_CMPL_1 = _a++;
+SUB_STATE_CMPL_2 = _a++;
+SUB_STATE_CMPL_3 = _a++;
+sub_state = SUB_STATE_INCM_1;
+DUR_DELAY_CMP1 = 64;
+DUR_DELAY_CMP2 = 32;
+locked_door = -4;
+dg_status = ds_grid_create(0, 4);

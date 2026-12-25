@@ -1,0 +1,17 @@
+init_vars_draw_1a();
+init_vars_phys_1a();
+init_vars_coll_1a();
+init_vars_go_1a();
+init_vars_go_2a();
+init_vars_go_4a();
+PCProj_init_vars();
+DRAW_YOFF = 0;
+GO_depth_init(-32);
+ds_list_set(dl_sprites, 1, 363);
+ds_list_set(dl_sprites, 0, 356);
+GO_sprite_init(ds_list_find_value(dl_sprites, 0));
+GO_init_palidx(global.PI_MOB_ORG);
+BodyHB_xoff = 2 + g.HB_ADJ_X;
+BodyHB_yoff = 4 + g.HB_ADJ_Y;
+BodyHB_w = 4 + g.HB_ADJ_W;
+BodyHB_h = 6 + g.HB_ADJ_H;

@@ -1,0 +1,11 @@
+var _PAD1 = 2;
+var _SIZE = 8;
+var _xl = view_xview[0];
+var _yt = 36;
+var _x = _xl + _PAD1;
+var _y = _yt + _PAD1;
+var _text = "";
+var _bgW = (_PAD1 << 1) + (_SIZE * string_length(_text));
+var _bgH = (_PAD1 << 1) + _SIZE;
+draw_sprite_(525, 0, _xl, _yt, -1, _bgW, _bgH, 0);
+draw_text_(_x, _y, _text);

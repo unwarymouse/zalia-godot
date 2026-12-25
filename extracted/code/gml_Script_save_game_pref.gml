@@ -1,0 +1,75 @@
+var _dm = ds_map_create();
+var _dm_save_data = ds_map_create();
+var _FILE_NAME = "UserPreferences.txt";
+ds_map_set(_dm_save_data, f.SDNAME_volume_sound, Audio.snd_vol);
+ds_map_set(_dm_save_data, f.SDNAME_volume_music, Audio.mus_vol);
+ds_map_set(_dm_save_data, "_Music_Set", Audio.audio_set);
+ds_map_set(_dm_save_data, "_Audio_Random_Custom", json_encode(Audio.dm_random_custom));
+ds_map_set(_dm_save_data, "_Fullscreen", window_get_fullscreen());
+ds_map_set(_dm_save_data, "_Window_Scale", g.WindowScale_scale);
+ds_map_set(_dm_save_data, "_PC_Sprite_Set", val(ds_map_find_value(global.pc.dm_skins, "_Current_Idx")));
+ds_map_set(_dm_save_data, "_Background_Flashing", p.BackgroundFlash_setting);
+ds_map_set(_dm_save_data, "_Screen_Shake", g.ScreenShake_user_pref);
+ds_map_set(_dm_save_data, "_Dialogue_Speed", g.mod_DLG_SPEED);
+ds_map_set(_dm_save_data, "_Game_Font", global.game_font_idx);
+ds_map_set(_dm_save_data, "_Indicate_Spell_Active", g.mod_IndicateSpellActive);
+ds_map_set(_dm_save_data, "_Torch_Lighting", g.torch_lighting_method);
+ds_map_set(_dm_save_data, "_HUD_Type", global.HUD_state);
+ds_map_set(_dm_save_data, "_Quest_Timer_Show", global.QuestTimer_show);
+ds_map_set(_dm_save_data, "_Frenzy_Stab", g.mod_StabFrenzy);
+ds_map_set(_dm_save_data, "_Cucco_Spell02_Preference", g.CuccoSpell2_Option);
+ds_map_set(_dm_save_data, "_Overworld_Mark_Hidden_Exit", g.HiddenExitIndicator_enabled);
+ds_map_set(_dm_save_data, "_Halloween01", global.Halloween1_enabled);
+ds_map_set(_dm_save_data, "_Overworld_Mark_Acquired", global.MarkItemLocations_state);
+ds_map_set(_dm_save_data, "_Rando_Palette", g.RandoPalette_state);
+ds_map_set(_dm_save_data, "_Rando_Enemy", global.EnemyRando_enabled);
+ds_map_set(_dm_save_data, "_Rando_Overworld_TSRC", global.can_rando_ow_tsrc);
+ds_map_set(_dm_save_data, "_Rando_Scene", global.SceneRando_enabled);
+ds_map_set(_dm_save_data, "_Rando_Hint", global.RandoHints_enabled);
+ds_map_set(_dm_save_data, "_Rando_Dungeon_Tileset_", global.RandoDungeonTilesets_enabled);
+ds_map_set(_dm_save_data, "_Map_Show_Key", g.RandoKeys_MAP_items_show_keys);
+ds_map_set(_dm_save_data, "_Input_Preferences", json_encode(Input.dm_UserInputConfig));
+ds_map_set(_dm_save_data, "_DevTools_State", g.DevTools_state);
+ds_map_set(_dm_save_data, "_DoubleJump_State", g.DoubleJump_state);
+ds_map_set(_dm_save_data, "_DevDash_State", g.DevDash_state);
+ds_map_set(_dm_save_data, "_Debug_Overlay_State", g.can_show_debug_overlay);
+ds_map_set(_dm_save_data, "_All_BGR_Black_State", g.all_bg_black_only);
+ds_map_set(_dm_save_data, "_Frame_Count_App_can_draw", global.App_frame_count_can_draw);
+ds_map_set(_dm_save_data, "_Frame_Count_App_Unpaused_can_draw", global.App_frame_count_unpaused_can_draw);
+ds_map_set(_dm_save_data, "_Frame_Count_Room_can_draw", global.Room_frame_count_can_draw);
+ds_map_set(_dm_save_data, "_Retro_Shaders_Enabled", global.RetroShaders_enabled);
+ds_map_set(_dm_save_data, "_Retro_Shaders_Surface_Scale", global.RetroShaders_surface_scale);
+ds_map_clear(_dm);
+with (g.surf.GEE)
+{
+    ds_map_set(_dm, "_Brightness_State", ds_grid_get(dg_Brightness, Brightness_ENABLE, 5));
+    ds_map_set(_dm, "_BrightnessA", ds_grid_get(dg_Brightness, Brightness_EDIT, 5));
+    ds_map_set(_dm, "_Saturation_State", ds_grid_get(dg_Saturation, Saturation_ENABLE, 5));
+    ds_map_set(_dm, "_SaturationA", ds_grid_get(dg_Saturation, Saturation_EDIT, 5));
+    ds_map_set(_dm, "_Scanlines_State", ds_grid_get(dg_Scanlines, Scanlines_ENABLE, 5));
+    ds_map_set(_dm, "_ScanlinesA", ds_grid_get(dg_Scanlines, Scanlines_EDIT, 5));
+    ds_map_set(_dm, "_Bloom_State", ds_grid_get(dg_Bloom, Bloom_ENABLE, 5));
+    ds_map_set(_dm, "_BloomA", ds_grid_get(dg_Bloom, Bloom_A, 5));
+    ds_map_set(_dm, "_BloomB", ds_grid_get(dg_Bloom, Bloom_B, 5));
+    ds_map_set(_dm, "_BloomC", ds_grid_get(dg_Bloom, Bloom_C, 5));
+    ds_map_set(_dm, "_BloomD", ds_grid_get(dg_Bloom, Bloom_D, 5));
+    ds_map_set(_dm, "_BloomE", ds_grid_get(dg_Bloom, Bloom_E, 5));
+    ds_map_set(_dm, "_BloomF", ds_grid_get(dg_Bloom, Bloom_F, 5));
+    ds_map_set(_dm, "_BloomG", ds_grid_get(dg_Bloom, Bloom_G, 5));
+    ds_map_set(_dm, "_Blur_State", ds_grid_get(dg_Blur, Blur_ENABLE, 5));
+    ds_map_set(_dm, "_BlurA", ds_grid_get(dg_Blur, Blur_EDIT, 5));
+    ds_map_set(_dm_save_data, "_Graphics_Effects_Preferences", json_encode(_dm));
+}
+if (1 && !file_exists(_FILE_NAME))
+{
+    show_debug_message("save_game_pref():  '" + _FILE_NAME + "'  created!");
+}
+var _ENCODED = json_encode(_dm_save_data);
+var _FILE = file_text_open_write(working_directory + _FILE_NAME);
+file_text_write_string(_FILE, _ENCODED);
+file_text_close(_FILE);
+show_debug_message("save_game_pref():  '" + _FILE_NAME + "'  saved!");
+ds_map_destroy(_dm_save_data);
+_dm_save_data = undefined;
+ds_map_destroy(_dm);
+_dm = undefined;

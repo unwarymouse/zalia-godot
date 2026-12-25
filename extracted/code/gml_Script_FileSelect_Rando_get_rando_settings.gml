@@ -1,0 +1,71 @@
+var _dm_SETTINGS = ds_map_create();
+ds_map_set(_dm_SETTINGS, "_LimitObscure", ds_grid_get(dg_RandoITEM_Options, RandoITEM_OBSCURE_LOCS, 2));
+ds_map_set(_dm_SETTINGS, "_DarkRoom_Difficulty", ds_grid_get(dg_RandoITEM_Options, RandoITEM_DARKROOM, 2));
+ds_map_set(_dm_SETTINGS, "_Item_Location_Hint", ds_grid_get(dg_RandoITEM_Options, RandoITEM_HINTS, 2));
+ds_map_set(_dm_SETTINGS, "_Zelda_Hint", ds_grid_get(dg_RandoITEM_Options, RandoITEM_ZELDA_HINT, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Item_Locations", ds_grid_get(dg_RandoITEM_Options, RandoITEM_LOCS, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_PBAG_Locations", ds_grid_get(dg_RandoITEM_Options, RandoITEM_PBAG, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Key_Locations", ds_grid_get(dg_RandoITEM_Options, RandoITEM_KEYS, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Spell_Locations", ds_grid_get(dg_RandoSPELL_Options, RandoSPELL_LOCS, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Spell_Cost", ds_grid_get(dg_RandoSPELL_Options, RandoSPELL_COST, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Dungeon_Room", 0);
+ds_map_set(_dm_SETTINGS, "_Randomize_Dungeon_Room", ds_grid_get(dg_RandoDUNGEON_Options, RandoDUNGEON_ROOM, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Dungeon_Locations", ds_grid_get(dg_RandoDUNGEON_Options, RandoDUNGEON_LOCATION, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Dungeon_Boss", ds_grid_get(dg_RandoDUNGEON_Options, RandoDUNGEON_BOSS, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Town_Locations", ds_grid_get(dg_RandoDUNGEON_Options, RandoTOWN_LOCATION, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_Difficulty", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_DIFF, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_Method", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_CHAR, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_Spawner", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_SPAWNERS, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_ENIGMA", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_ENIGMA, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_HP", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_HP, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Enemy_Damage", ds_grid_get(dg_RandoENEMY_Options, RandoENEMY_DAMAGE, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Level_Cost", ds_grid_get(dg_RandoMAIN_Options, RandoMAIN_LVLCOST, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_XP", ds_grid_get(dg_RandoMAIN_Options, RandoMAIN_XP, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Palette", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_PALETTE, 2));
+ds_map_set(_dm_SETTINGS, "_Randomize_Dungeon_Tileset_", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_DUNGEON_TS, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Quest", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_cursor_QUEST, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Level_Attack", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_cursor_ATTACK, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Level_Magic", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_cursor_MAGIC, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Level_Life", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_cursor_LIFE, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_CANDLE", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_CANDLE, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_FLUTE", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_FLUTE, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_MEAT", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_BAIT, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_SHIELD", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_SHIELD, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_RING", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_RING, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_PENDANT", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_PENDANT, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_SWORD", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_SWORD, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_FEATHER", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_FEATHER, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_NOTE", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_NOTE, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_MAP1", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_MAP1, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_MAP2", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_MAP2, 2));
+var _start_items = 0;
+for (var _i = 0; _i < RandoOTHER_ITEMS_item_cursor_COUNT; _i++)
+{
+    if (ds_grid_get(dg_RandoOTHER_ITEMS, _i, 2))
+    {
+        var _val = string(ds_grid_get(dg_RandoOTHER_ITEMS, _i, 3));
+        _val = val(ds_map_find_value(g.dm_ITEM, _val + "_Bit"));
+        _start_items |= _val;
+    }
+}
+ds_map_set(_dm_SETTINGS, "_File_Start_Items", _start_items);
+ds_map_set(_dm_SETTINGS, "_File_Start_Container_HP", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_HEART, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Container_MP", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_MAGIC, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_Dolls", ds_grid_get(dg_RandoOTHER_ITEMS, RandoOTHER_ITEMS_item_cursor_DOLLS, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_PROTECT", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_PROTECT, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_JUMP", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_JUMP, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_HEAL", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_HEAL, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_FAIRY", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_FAIRY, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_FIRE", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_FIRE, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_REFLECT", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_REFLECT, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_ENIGMA", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_ENIGMA, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_THUNDER", ds_grid_get(dg_RandoOTHER_SPELLS, RandoOTHER_SPELLS_cursor_THUNDER, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_STABDOWN", ds_grid_get(dg_RandoOTHER_SKILLS, RandoOTHER_SKILLS_cursor_STABDOWN, 2));
+ds_map_set(_dm_SETTINGS, "_File_Start_STABUP", ds_grid_get(dg_RandoOTHER_SKILLS, RandoOTHER_SKILLS_cursor_STABUP, 2));
+ds_map_set(_dm_SETTINGS, "_Kakusu_Required_Count", ds_grid_get(dg_RandoOTHER_REQUIRE, RandoOTHER_REQUIRE_cursor_KAKUSU, 2));
+ds_map_set(_dm_SETTINGS, "_Crystal_Required_Count", ds_grid_get(dg_RandoOTHER_REQUIRE, RandoOTHER_REQUIRE_cursor_CRYSTALS, 2));
+ds_map_set(_dm_SETTINGS, "_ForceQuitPenalty", ds_grid_get(dg_RandoOTHER_Options, RandoOTHER_MAIN_WARP_PENALTY, 2));
+var _SETTINGS = json_encode(_dm_SETTINGS);
+ds_map_destroy(_dm_SETTINGS);
+_dm_SETTINGS = undefined;
+return _SETTINGS;

@@ -1,0 +1,1 @@
+GraphicsEffectsEditor_Create();

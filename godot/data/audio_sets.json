@@ -1,0 +1,8005 @@
+{
+ "sets": [
+  {
+   "key": "_Default",
+   "name": "ZELDA II (NES)"
+  },
+  {
+   "key": "_Zelda2_FDS",
+   "name": "ZELDA II (FDS)"
+  },
+  {
+   "key": "_Nikos8BitStereo",
+   "name": "NIKOS 8BIT STEREO (Z2 8BS STYLE)"
+  },
+  {
+   "key": "_Zelda1",
+   "name": "THE LEGEND OF ZELDA 1"
+  },
+  {
+   "key": "_IsabelleChiming",
+   "name": "ISABELLE CHIMING (VRC6 OST)"
+  },
+  {
+   "key": "_SteelCrescent",
+   "name": "Nomaph"
+  },
+  {
+   "key": "_SteelCrescent2",
+   "name": "Nomaph - ALT"
+  },
+  {
+   "key": "_SteelCrescent3",
+   "name": "Nomaph - NES PLUS"
+  },
+  {
+   "key": "_SteelCrescent4",
+   "name": "Nomaph - SKUG"
+  },
+  {
+   "key": "_SteelCrescent5",
+   "name": "Nomaph - SYNTH"
+  },
+  {
+   "key": "_Wyng",
+   "name": "WYNG - ORCHESTRAL SOUNDTRACK"
+  },
+  {
+   "key": "_Random1",
+   "name": "RANDOM"
+  },
+  {
+   "key": "_RandomCustom",
+   "name": "RANDOM-CUSTOM"
+  }
+ ],
+ "exc01_sets": [
+  "_IsabelleChiming",
+  "_IsabelleChiming2",
+  "_SteelCrescent",
+  "_SteelCrescent2",
+  "_SteelCrescent3",
+  "_SteelCrescent4",
+  "_SteelCrescent5",
+  "_Wyng",
+  "_Castlevania2"
+ ],
+ "themes": {
+  "_GannonLaugh": {
+   "desc": "GAME OVER LAUGH",
+   "alt": {
+    "_Default": {
+     "file": "snd_Laugh_Ganon_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_GanonLaugh.ogg",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Laugh_Ganon_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_GanonLaugh.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_PC_Damage": {
+   "desc": "PLAYER DAMAGE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Grunt_PC_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_PCGrunt.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Grunt_PC_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_PCGrunt.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Stab": {
+   "desc": "STAB",
+   "alt": {
+    "_Default": {
+     "file": "snd_Sword_Stab_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_PCSwordStab.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "snd_Z1_Stab01.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Sword_Stab_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_PCSwordStab.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Zelda1",
+     "file": "snd_Z1_Stab01.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Sword_Beam": {
+   "desc": "SWORD BEAM",
+   "alt": {
+    "_Default": {
+     "file": "snd_Sword_Beam_1a.wav",
+     "vol": 0.6,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "snd_Z1_SwordBeam.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Sword_Beam_1a.wav",
+     "vol": 0.6,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Zelda1",
+     "file": "snd_Z1_SwordBeam.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_StrikeEnemy": {
+   "desc": "ENEMY DAMAGE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Strike_Enemy_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Strike_Enemy_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_HitShield": {
+   "desc": "SHIELD DING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Ding_Shield_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Ding_Shield_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Boomerang": {
+   "desc": "BOOMERANG",
+   "alt": {
+    "_Default": {
+     "file": "snd_Boomerang_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Boomerang_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_StrikeSolid": {
+   "desc": "STRIKE SOLID",
+   "alt": {
+    "_Default": {
+     "file": "snd_Strike_Solid_1a.wav",
+     "vol": 0.6,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Strike_Solid_1a.wav",
+     "vol": 0.6,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_PC_Death": {
+   "desc": "PLAYER DEATH",
+   "alt": {
+    "_Default": {
+     "file": "snd_Death_PC_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_PCDeath.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "snd_Castlevania2_PCDeath.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Death_PC_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_PCDeath.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "snd_Castlevania2_PCDeath.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_EnemyDeath": {
+   "desc": "ENEMY DEATH",
+   "alt": {
+    "_Default": {
+     "file": "snd_Death_Enemy_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Death_Enemy_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Boss_Explode": {
+   "desc": "BOSS EXPLODE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Boss_Explode_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_BossExplode.ogg",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Boss_Explode_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_BossExplode.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_WalkWater01": {
+   "desc": "WALK IN WATER 1",
+   "alt": {
+    "_Default": {
+     "file": "snd_Walk_Water_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Walk_Water_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_WalkWater02": {
+   "desc": "WALK IN WATER 2",
+   "alt": {
+    "_Default": {
+     "file": "snd_Walk_Water_1b.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Walk_Water_1b.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_BlockBreak": {
+   "desc": "TILE BREAK",
+   "alt": {
+    "_Default": {
+     "file": "snd_Break_Block_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Break_Block_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_BridgeCrumble": {
+   "desc": "TILE CRUMBLE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Crumble_Bridge_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Crumble_Bridge_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_ItemDrop": {
+   "desc": "ITEM DROP",
+   "alt": {
+    "_Default": {
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_ElevatorMove": {
+   "desc": "ELEVATOR",
+   "alt": {
+    "_Default": {
+     "file": "snd_Elevator_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Elevator_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_RaiseBarrier": {
+   "desc": "BARRIER RAISING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Raise_Barrier_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Raise_Barrier_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Open_LockedDoor": {
+   "desc": "LOCKED DOOR OPENING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Lock_Open_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Lock_Open_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Cast_Spell": {
+   "desc": "CAST SPELL",
+   "alt": {
+    "_Default": {
+     "file": "snd_Cast_Spell_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_CastSpell.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Cast_Spell_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_CastSpell.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Flute": {
+   "desc": "FLUTE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Flute_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "snd_Z1_Flute.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_Flute.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Flute_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Zelda1",
+     "file": "snd_Z1_Flute.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_Flute.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Warp_Flute": {
+   "desc": "WARP FLUTE",
+   "alt": {
+    "_Default": {
+     "file": "snd_MagicalKeyHouse.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_MagicalKeyHouse.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_MagicalKeyHouse.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Zelda1",
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_MagicalKeyHouse.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_LowHPBeep": {
+   "desc": "LOW HP BEEP",
+   "alt": {
+    "_Default": {
+     "file": "snd_Beep_Low_HP_1a_1.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_LowHPBeep.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Beep_Low_HP_1a_1.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_LowHPBeep.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_OpenGUI": {
+   "desc": "OPEN MENU",
+   "alt": {
+    "_Default": {
+     "file": "snd_GUI_Open_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_OpenMenu.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_GUI_Open_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_OpenMenu.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_CursorSpellMenu": {
+   "desc": "SPELL MENU CURSOR",
+   "alt": {
+    "_Default": {
+     "file": "snd_Cursor_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Cursor_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_CursorFileSelect": {
+   "desc": "FILE SELECT CURSOR",
+   "alt": {
+    "_Default": {
+     "file": "snd_Cursor_Move_2a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_CursorFileSelect.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Cursor_Move_2a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_CursorFileSelect.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_CursorRegisterName": {
+   "desc": "REGISTER NAME CURSOR",
+   "alt": {
+    "_Default": {
+     "file": "snd_Cursor_Move_3a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_CursorNameEntry.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Cursor_Move_3a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_CursorNameEntry.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_TypeChar": {
+   "desc": "TYPE CHARACTER",
+   "alt": {
+    "_Default": {
+     "file": "snd_Type_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Type_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_ChooseChar": {
+   "desc": "CHOOSE CHARACTER",
+   "alt": {
+    "_Default": {
+     "file": "snd_Choose_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_InputLetter.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Choose_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_InputLetter.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_EliminateFile": {
+   "desc": "ELIMINATE FILE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Eliminate_file_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_EliminateFile.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Eliminate_file_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_EliminateFile.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_FallScene_Sound": {
+   "desc": "FALL SCENE",
+   "alt": {
+    "_Default": {
+     "file": "snd_FallScene01.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_FallScene.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_FallScene01.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_FallScene.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Encounter_Enter": {
+   "desc": "ENTER ENCOUNTER",
+   "alt": {
+    "_Default": {
+     "file": "snd_Encounter_Enter_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Encounter_Enter_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Encounter_Leave": {
+   "desc": "LEAVE ENCOUNTER",
+   "alt": {
+    "_Default": {
+     "file": "snd_Encounter_Leave_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Encounter_Leave_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Fairy_Greeting": {
+   "desc": "FAIRY GREETING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Anounce_Fairy_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_FairyGreeting.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Anounce_Fairy_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_FairyGreeting.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_MagicalKeyHouse": {
+   "desc": "REVEAL SECRET HOUSE",
+   "alt": {
+    "_Default": {
+     "file": "snd_MagicalKeyHouse.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_MagicalKeyHouse.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_MagicalKeyHouse.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Zelda1",
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_MagicalKeyHouse.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_XPTick": {
+   "desc": "XP TICK",
+   "alt": {
+    "_Default": {
+     "file": "snd_Cursor_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Cursor_Move_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_FairyFly": {
+   "desc": "FAIRY FLYING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_ZeldaTalk": {
+   "desc": "ZELDA TALKING",
+   "alt": {
+    "_Default": {
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Item_Drop_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "snd_NikoTengoku_ItemDrop.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_StabItem": {
+   "desc": "STAB ITEM",
+   "alt": {
+    "_Default": {
+     "file": "snd_Sword_Beam_1a.wav",
+     "vol": 0.6,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Sword_Beam_1a.wav",
+     "vol": 0.6,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_SpikeTrap": {
+   "desc": "SPIKETRAP HIT SOLID",
+   "alt": {
+    "_Default": {
+     "file": "snd_Type_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Type_Char_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Secret": {
+   "desc": "SECRET JINGLE",
+   "alt": {
+    "_Default": {
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "snd_Z1_Secret.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 0
+    }
+   ]
+  },
+  "_Overworld_Standard": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Overworld_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Overworld_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Overworld_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Overworld_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Overworld_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Overworld_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Overworld01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Overworld_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Overworld_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Overworld_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Overworld_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Overworld_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Overworld01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Overworld_DeathMountain": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld_DeathMtn.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_DeathMountain.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_DeathMountain.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_DeathMountain.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_DeathMountain.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DeathMountain.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_DeathMountain01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld_DeathMtn.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_DeathMountain.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_DeathMountain.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_DeathMountain.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_DeathMountain.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DeathMountain.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_DeathMountain01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Overworld_MazeIsland": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld_MazeIsl.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Overworld_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Overworld_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_MazeIsland.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_MazeIsland.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_MazeIsland.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_MazeIsland_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_MazeIsland_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld_MazeIsl.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Overworld_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_MazeIsland.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_MazeIsland.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_MazeIsland.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_MazeIsland_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_MazeIsland_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Overworld_ValleyOfDeath": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld_DeathMtn.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_DeathMountain.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_DeathMountain.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_DeathMountain.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_DeathMountain.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DeathMountain.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld_DeathMtn.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_DeathMtn_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_DeathMountain.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_DeathMountain.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_DeathMountain.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_DeathMountain.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DeathMountain.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Overworld_Dragmire": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld_Dragmire_Body.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Dragmire.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dragmire.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dragmire.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dragmire.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Dragmire.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld_Dragmire_Body.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Dragmire.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dragmire.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dragmire.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dragmire.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Dragmire.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Overworld_Makarrha": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Overworld_MazeIsl.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Makarrha.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_SwordIsland.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_MazeIsland.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_MazeIsland.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_SwordIsland.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Overworld_Body_1a.ogg",
+     "vol": 0.9,
+     "intro": "mus_Overworld_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Overworld.ogg",
+     "vol": 0.9,
+     "intro": "mus_ZeldaII_FDS_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Overworld_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Overworld_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Overworld_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Overworld_MazeIsl.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Overworld_MazeIsl_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Makarrha.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_SwordIsland.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_MazeIsland.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_MazeIsland.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_SwordIsland.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_MazeIsland_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Rauru": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Ruto": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Saria": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Mido": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Nabooru": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Darunia": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_New_Kasuto": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Town01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Old_Kasuto": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_House_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_House.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_OldKasuto.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_OldKasuto_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_OldKasuto2.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_OldKasuto.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_OldKasuto.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_House.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_House.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_OldKasuto_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    },
+    "_Other": {
+     "file": "mus_SteelCrescent_OldKasuto.ogg",
+     "vol": 0.39,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_House_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_House.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_OldKasuto.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_OldKasuto_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_OldKasuto2.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_OldKasuto.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_OldKasuto.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_House.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_House.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_OldKasuto_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Other",
+     "file": "mus_SteelCrescent_OldKasuto.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Bulblin": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Bulblin01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Town_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Town_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Town.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Town_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Town.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Town_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Town_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Town_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Town_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Town_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Town_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Bulblin01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Town_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Town_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon1": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon1.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon1_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg"
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon1.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon2": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon2.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon2_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg"
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon2.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon3": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon3.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon3_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg"
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon3.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon3_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Dungeon_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Dungeon_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon4": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon4.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon4_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon4.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon4_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon5": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon5.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon5_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon5.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon5_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon6": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon6.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon6_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon1_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon6.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon6_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Dungeon2.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Dungeon_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Dungeon_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DungeonTheme02.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Dungeon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon7": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Great_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Great_Palace_Intro_1a.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon2_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon2_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon2.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Dungeon7.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon7_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_GreatPalace2_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_GreatPalace2_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_GreatPalace_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_GreatPalace_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_GreatPalace_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_GreatPalace_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_GreatPalace_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_GreatPalace_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_GreatPalace_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_GreatPalace_Intro.ogg"
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_GreatPalace01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Other": {
+     "file": "mus_SteelCrescent_GreatPalace_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_GreatPalace_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Great_Palace_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Great_Palace_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon2_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon2.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Dungeon7.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Dungeon7_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_GreatPalace2_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_GreatPalace2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_GreatPalace_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_GreatPalace_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_GreatPalace_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_GreatPalace_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_GreatPalace_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_GreatPalace_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_GreatPalace_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_GreatPalace_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_GreatPalace01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Other",
+     "file": "mus_SteelCrescent_GreatPalace_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_GreatPalace_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Dungeon8": {
+   "desc": null,
+   "alt": {
+    "_Default": {
+     "file": "mus_Broomietunes_DragmireTower.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Dungeon2_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon2_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Dungeon2.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_DragmireTower_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_DragmireTower_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_DragmireTower.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_DragmireTower.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_DragmireTower.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_DragmireTower.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DragmireTower.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_DragmireTower01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Broomietunes_DragmireTower.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Dungeon.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Dungeon2_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_NikoTengoku_Dungeon2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Dungeon2.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_DragmireTower_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_DragmireTower_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_DragmireTower.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_DragmireTower.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_DragmireTower.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_DragmireTower.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DragmireTower.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_Dungeon_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_Dungeon_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_DragmireTower01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Boss01": {
+   "desc": "BOSS: REGULAR",
+   "alt": {
+    "_Default": {
+     "file": "mus_Boss_Battle_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Boss.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Boss1.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Boss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Boss_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Boss.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Boss.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Boss.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Boss.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Boss.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Boss_Battle_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Boss.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Boss1.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Boss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Boss_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Boss.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Boss.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Boss.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Boss.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Boss.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_ThunderBird": {
+   "desc": "BOSS: THUNDERBIRD",
+   "alt": {
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_ThunderBird.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ThunderBird_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Thunderbird.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Thunderbird.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Thunderbird.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Thunderbird.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Thunderbird.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Thunderbird01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_ThunderBird.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ThunderBird_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Thunderbird.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Thunderbird.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Thunderbird.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Thunderbird.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Thunderbird.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Thunderbird01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_ShadowBoss01": {
+   "desc": "BOSS: SHADOW LINK (1ST QUEST)",
+   "alt": {
+    "_Default": {
+     "file": "mus_Broomietunes_darklink_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Broomietunes_darklink_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_ShadowBoss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ShadowBoss_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_DarkLink.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_ShadowBoss.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_ShadowBoss.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_ShadowBoss.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_ShadowBoss.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_ShadowBoss_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Broomietunes_darklink_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Broomietunes_darklink_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_ShadowBoss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ShadowBoss_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_DarkLink.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_ShadowBoss.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_ShadowBoss.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_ShadowBoss.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_ShadowBoss.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_ShadowBoss_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_ShadowBoss02": {
+   "desc": "BOSS: SHADOW LINK (2ND QUEST)",
+   "alt": {
+    "_Default": {
+     "file": "mus_Broomietunes_darklink_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Broomietunes_darklink_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_EvilHeart_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_EvilHeart_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_DarkLink.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_ShadowBoss.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_ShadowBoss.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_ShadowBoss.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_ShadowBoss.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_ShadowBoss_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Broomietunes_darklink_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Broomietunes_darklink_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_EvilHeart_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_EvilHeart_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_DarkLink.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_ShadowBoss.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_ShadowBoss.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_ShadowBoss.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_ShadowBoss.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_ShadowBoss_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Ganon1": {
+   "desc": "BOSS A1",
+   "alt": {
+    "_Default": {
+     "file": "mus_Boss_Battle_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Boss.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Boss1.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Boss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Boss_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Ganon01.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Ganon01_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Ganon01_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Ganon1And2_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Ganon1And2_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Ganon01.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Ganon01.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Boss_Battle_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Boss.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Boss1.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Boss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Boss_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Ganon01.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Ganon01_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Ganon01_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Ganon1And2_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Ganon1And2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Ganon01.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Ganon01.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Ganon2": {
+   "desc": "BOSS A2",
+   "alt": {
+    "_Default": {
+     "file": "mus_Shadow_Link_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_ShadowBoss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ShadowBoss_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Ganon01.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Ganon01_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Ganon01_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Ganon1And2_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Ganon1And2_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Ganon01.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Ganon01.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Shadow_Link_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Boss2.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_ShadowBoss.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_ShadowBoss_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Ganon01.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Ganon01_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Ganon01_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Ganon1And2_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Ganon1And2_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Ganon01.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Ganon01.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_BossBattle01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Ganon3": {
+   "desc": "BOSS A3",
+   "alt": {
+    "_Default": {
+     "file": "mus_Ganon_Battle1_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Ganon_Battle1_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Ganon3.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Ganon3_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Ganon_FinalPhase.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Ganon02.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_GanonPhase03.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Ganon03.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Ganon03.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Ganon01.wav",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Ganon_Battle1_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Ganon_Battle1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Ganon3.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Ganon3_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Ganon_FinalPhase.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Ganon02.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_GanonPhase03.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Ganon03.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Ganon03.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Ganon01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Title": {
+   "desc": "TITLE",
+   "alt": {
+    "_Default": {
+     "file": "mus_Title_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Title_Intro_1a.ogg"
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Title.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Title_Intro.ogg"
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Title_Body.ogg",
+     "vol": 0.7,
+     "intro": "mus_NikoTengoku_Title_Intro.ogg"
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Title.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Title.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Title_Intro_1.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Title_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Title_Intro.ogg"
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Title_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Title_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Title_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Title_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Title_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Title_Intro.ogg"
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Title_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Title_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Title01.wav",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_GameStart.ogg",
+     "vol": 1.0,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Title_Body_1a.ogg",
+     "vol": 1.0,
+     "intro": "mus_Title_Intro_1a.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Title.ogg",
+     "vol": 1.0,
+     "intro": "mus_ZeldaII_FDS_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Title_Body.ogg",
+     "vol": 0.7,
+     "intro": "mus_NikoTengoku_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Title.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Title.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Title_Intro_1.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Title_Body.ogg",
+     "vol": 0.39,
+     "intro": "mus_SteelCrescent_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Title_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Title_Body.ogg",
+     "vol": 0.56,
+     "intro": "mus_SteelCrescent3_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Title_Body.ogg",
+     "vol": 0.24,
+     "intro": "mus_SteelCrescent4_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Title_Body.ogg",
+     "vol": 0.36,
+     "intro": "mus_SteelCrescent5_Title_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Title01.wav",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_GameStart.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_FileSelect": {
+   "desc": "FILE SELECT",
+   "alt": {
+    "_Default": {
+     "file": "mus_Broomietunes_FileSelect01.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_FileSelect.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_FileSelect_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_FileSelect2.ogg",
+     "vol": 0.8,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_FileSelect.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_FileSelect.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_FileSelect.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_FileSelect.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_FileSelect_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_GameStart.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Other": {
+     "file": "mus_SteelCrescent_FileSelect.ogg",
+     "vol": 0.8,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Broomietunes_FileSelect01.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_FileSelect.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_FileSelect_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_FileSelect2.ogg",
+     "vol": 0.8,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_FileSelect.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_FileSelect.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_FileSelect.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_FileSelect.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_FileSelect_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_GameStart.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Other",
+     "file": "mus_SteelCrescent_FileSelect.ogg",
+     "vol": 0.8,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_ContinueSave": {
+   "desc": "CONTINUE/SAVE",
+   "alt": {
+    "_Default": {
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_GameOver.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_GameOver_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_ContinueSave.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_ContinueSave_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_GameOver.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_GameOver_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_ContinueSave.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent2_ContinueSave.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_ContinueSave_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_House01": {
+   "desc": "IN HOUSE",
+   "alt": {
+    "_Default": {
+     "file": "mus_House_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_House.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_House.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_InDoors.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_InDoors_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_House.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_House_1.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_House.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_House.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_House.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_House_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_House_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_House.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_House.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_InDoors.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_InDoors_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_House.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_House_1.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_House.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_House.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_House.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_House_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Basement01": {
+   "desc": "FAST TRAVEL TUNNELS",
+   "alt": {
+    "_Default": {
+     "file": "mus_House_1a_Triangle_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_FastTravel_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_FastTravel_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_FastTravelTunnels.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_TravelTunnels.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_TravelTunnels.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_TravelTunnels.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_TravelTunnels.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_FastTravelTunnels_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_House_1a_Triangle_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_FastTravel_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_FastTravel_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_FastTravelTunnels.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_TravelTunnels.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_TravelTunnels.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_TravelTunnels.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_TravelTunnels.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_FastTravelTunnels_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Minigame01": {
+   "desc": "MINIGAME",
+   "alt": {
+    "_Default": {
+     "file": "mus_Minigame1.ogg",
+     "vol": 1.0,
+     "intro": "mus_Minigame1_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Minigame_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Minigame_Intro.ogg"
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_MiniGame_Body.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Minigame_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Minigame_Intro.ogg"
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_Minigame_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Minigame_Intro.ogg"
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_MiniGame.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_MiniGame.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Minigame_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Minigame1.ogg",
+     "vol": 1.0,
+     "intro": "mus_Minigame1_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Minigame_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_Minigame_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_MiniGame_Body.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Minigame_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Minigame_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_Minigame_Body.ogg",
+     "vol": 0.34,
+     "intro": "mus_SteelCrescent2_Minigame_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_MiniGame.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_MiniGame.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Minigame_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Battle1": {
+   "desc": "BATTLE 1",
+   "alt": {
+    "_Default": {
+     "file": "mus_Battle_Main_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Battle1.ogg",
+     "vol": 0.9,
+     "intro": null
+    },
+    "_Other": {
+     "file": "mus_NikoTengoku_Battle1_2.ogg",
+     "vol": 0.6,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Battle.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Battle1_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Battle.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Battle.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Battle.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Battle.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Battle.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Battle.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_BloodyTears_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_BloodyTears_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Battle_Main_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Battle1.ogg",
+     "vol": 0.9,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Other",
+     "file": "mus_NikoTengoku_Battle1_2.ogg",
+     "vol": 0.6,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Battle.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Battle1_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Battle.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Battle.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Battle.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Battle.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Battle.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Battle.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_BloodyTears_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_BloodyTears_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_Battle2": {
+   "desc": "BATTLE 2",
+   "alt": {
+    "_Default": {
+     "file": "mus_Battle_Main_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Battle1_2.ogg",
+     "vol": 0.6,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Battle.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming2": {
+     "file": "mus_IsabelleChiming_BattleJPN_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_BattleJPN_Intro.ogg"
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Battle2_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Battle.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Battle.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Battle.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Battle.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Battle.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Battle.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Castlevania2": {
+     "file": "mus_Castlevania2_BloodyTears_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_BloodyTears_Intro.ogg"
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Battle_Main_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Battle1_2.ogg",
+     "vol": 0.6,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Battle.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming2",
+     "file": "mus_IsabelleChiming_BattleJPN_Body.ogg",
+     "vol": 0.58,
+     "intro": "mus_IsabelleChiming_BattleJPN_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Battle2_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Battle.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Battle.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Battle.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Battle.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Battle.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Battle.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Castlevania2",
+     "file": "mus_Castlevania2_BloodyTears_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Castlevania2_BloodyTears_Intro.ogg",
+     "music": 1
+    }
+   ]
+  },
+  "_PlaceCrystal": {
+   "desc": "PLACE CRYSTAL",
+   "alt": {
+    "_Default": {
+     "file": "mus_PlaceCrystal01.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_PlaceCrystal.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_DungeonClear.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_PalaceClear.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_DungeonClear.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_DungeonClear.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_DungeonClear.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_DungeonClear.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_DungeonClear_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_PlaceCrystal01.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_PlaceCrystal.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_DungeonClear.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_PalaceClear.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_DungeonClear.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_DungeonClear.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_DungeonClear.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_DungeonClear.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_DungeonClear_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_GameClear": {
+   "desc": "GAME CLEAR",
+   "alt": {
+    "_Default": {
+     "file": "mus_Victory_Fanfare_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_GameClear.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_GameClear.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_GameClear.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_GameClear_PirateVer.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_GameClear.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_GameClear.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_GameClear.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_GameClear.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_GameClear_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Victory_Fanfare_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_GameClear.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_GameClear.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_GameClear.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_GameClear_PirateVer.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_GameClear.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_GameClear.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_GameClear.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_GameClear.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_GameClear_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_WakeZelda": {
+   "desc": "WAKE ZELDA - 1ST QUEST",
+   "alt": {
+    "_Default": {
+     "file": "mus_Wake_Zelda_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Credits_Intro.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_WakeZelda.wav",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_WakeZelda.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_WakeZelda.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_PrincessZeldaQuest1_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Wake_Zelda_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Credits_Intro.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_WakeZelda.wav",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_WakeZelda.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_WakeZelda.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_PrincessZeldaQuest1_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_WakeZelda2": {
+   "desc": "WAKE ZELDA - 2ND QUEST",
+   "alt": {
+    "_Default": {
+     "file": "mus_Wake_Zelda_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Credits_Intro.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_WakeZelda.wav",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_WakeZelda.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_WakeZelda.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_PrincessZeldaQuest2_Body.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Wake_Zelda_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_GameOver_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_WakeZelda.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Credits_Intro.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_WakeZelda.wav",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_WakeZelda.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_WakeZelda.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_PrincessZeldaQuest2_Body.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Credits": {
+   "desc": "CREDITS",
+   "alt": {
+    "_Default": {
+     "file": "mus_End_Credits_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_EndCredits.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Credits_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Credits_Intro.ogg"
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Credits.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Credits_Body.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Credits_Body.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent3_Credits_Body.ogg",
+     "vol": 0.56,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_Credits.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_Credits.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_Credits.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_End_Credits_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_EndCredits.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Credits_Body.ogg",
+     "vol": 1.0,
+     "intro": "mus_Z1_Credits_Intro.ogg",
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Credits.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Credits_Body.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Credits_Body.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent3_Credits_Body.ogg",
+     "vol": 0.56,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_Credits.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_Credits.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_Credits.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_GetSpell": {
+   "desc": "GET SPELL",
+   "alt": {
+    "_Default": {
+     "file": "mus_Get_Spell_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_GetSpell.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_GetSpell.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_GetSpell.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_GetSpell.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_GetSpell.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_GetSpell.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Get_Spell_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_GetSpell.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_GetSpell.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_GetSpell.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_GetSpell.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_GetSpell.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_GetSpell.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_SaveGame": {
+   "desc": "SAVE GAME",
+   "alt": {
+    "_Default": {
+     "file": "mus_SaveGame_Default.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_SaveGame.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_SaveGame.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_SaveGame.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_SaveGame.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_SaveGame.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_SaveGame.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_SaveGame_Default.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_SaveGame.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_SaveGame.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_SaveGame.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_SaveGame.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_SaveGame.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_SaveGame.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_LevelUp": {
+   "desc": "LEVEL UP",
+   "alt": {
+    "_Default": {
+     "file": "mus_Level_Up_1a.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_LevelUp.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_LevelUp.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_LevelUp.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_LevelUp.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_LevelUp.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_LevelUp.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_LevelUp.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Level_Up_1a.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_LevelUp.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_LevelUp.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_LevelUp.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_LevelUp.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_LevelUp.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_LevelUp.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_LevelUp.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_Fanfare": {
+   "desc": "FANFARE",
+   "alt": {
+    "_Default": {
+     "file": "mus_Fanfare01.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_Fanfare01.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_Fanfare01.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_ShowTriforce.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_Fanfare01.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_Fanfare01.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_Fanfare.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_Fanfare.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_LevelUp.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_Fanfare01.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_Fanfare01.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_Fanfare01.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_ShowTriforce.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_Fanfare01.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_Fanfare01.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_Fanfare.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_Fanfare.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_LevelUp.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_GetItem01": {
+   "desc": "GET ITEM 1",
+   "alt": {
+    "_Default": {
+     "file": "mus_GetItem01.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_GetItem.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_GetItem01.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_GetItem01.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_GetItem01.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_GetItem01.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_GetItem01.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_CompleteContainer.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_GetItem01.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_GetItem.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_GetItem01.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_GetItem01.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_GetItem01.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_GetItem01.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_GetItem01.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_LevelUp.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_LevelUp.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_CompleteContainer.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  },
+  "_GetItem02": {
+   "desc": "GET ITEM 2",
+   "alt": {
+    "_Default": {
+     "file": "mus_GetItem02.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Zelda2_FDS": {
+     "file": "mus_ZeldaII_FDS_GetItem2.ogg",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_Nikos8BitStereo": {
+     "file": "mus_NikoTengoku_GetItem02.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_Zelda1": {
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null
+    },
+    "_IsabelleChiming": {
+     "file": "mus_IsabelleChiming_GetItem02.ogg",
+     "vol": 0.58,
+     "intro": null
+    },
+    "_SteelCrescent": {
+     "file": "mus_SteelCrescent_GetItem.ogg",
+     "vol": 0.39,
+     "intro": null
+    },
+    "_SteelCrescent2": {
+     "file": "mus_SteelCrescent2_GetItem02.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent3": {
+     "file": "mus_SteelCrescent2_GetItem02.ogg",
+     "vol": 0.34,
+     "intro": null
+    },
+    "_SteelCrescent4": {
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null
+    },
+    "_SteelCrescent5": {
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null
+    },
+    "_Wyng": {
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null
+    }
+   },
+   "tracks": [
+    {
+     "set": "_Default",
+     "file": "mus_GetItem02.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda2_FDS",
+     "file": "mus_ZeldaII_FDS_GetItem2.ogg",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Nikos8BitStereo",
+     "file": "mus_NikoTengoku_GetItem02.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Zelda1",
+     "file": "mus_Z1_Get_Item_1a.wav",
+     "vol": 1.0,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_IsabelleChiming",
+     "file": "mus_IsabelleChiming_GetItem02.ogg",
+     "vol": 0.58,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent",
+     "file": "mus_SteelCrescent_GetItem.ogg",
+     "vol": 0.39,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent2",
+     "file": "mus_SteelCrescent2_GetItem02.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent3",
+     "file": "mus_SteelCrescent2_GetItem02.ogg",
+     "vol": 0.34,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent4",
+     "file": "mus_SteelCrescent4_GetSpell.ogg",
+     "vol": 0.24,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_SteelCrescent5",
+     "file": "mus_SteelCrescent5_GetSpell.ogg",
+     "vol": 0.36,
+     "intro": null,
+     "music": 1
+    },
+    {
+     "set": "_Wyng",
+     "file": "mus_Wyng1_GetSpell.ogg",
+     "vol": 0.42,
+     "intro": null,
+     "music": 1
+    }
+   ]
+  }
+ },
+ "music_themes": [
+  "_Overworld_Standard",
+  "_Overworld_DeathMountain",
+  "_Overworld_MazeIsland",
+  "_Overworld_ValleyOfDeath",
+  "_Overworld_Dragmire",
+  "_Overworld_Makarrha",
+  "_Rauru",
+  "_Ruto",
+  "_Saria",
+  "_Mido",
+  "_Nabooru",
+  "_Darunia",
+  "_New_Kasuto",
+  "_Old_Kasuto",
+  "_Bulblin",
+  "_Dungeon1",
+  "_Dungeon2",
+  "_Dungeon3",
+  "_Dungeon4",
+  "_Dungeon5",
+  "_Dungeon6",
+  "_Dungeon7",
+  "_Dungeon8",
+  "_Boss01",
+  "_ThunderBird",
+  "_ShadowBoss01",
+  "_ShadowBoss02",
+  "_Ganon1",
+  "_Ganon2",
+  "_Ganon3",
+  "_Title",
+  "_FileSelect",
+  "_ContinueSave",
+  "_House01",
+  "_Basement01",
+  "_Minigame01",
+  "_Battle1",
+  "_Battle2",
+  "_PlaceCrystal",
+  "_GameClear",
+  "_WakeZelda",
+  "_WakeZelda2",
+  "_Credits",
+  "_GetSpell",
+  "_SaveGame",
+  "_LevelUp",
+  "_Fanfare",
+  "_GetItem01",
+  "_GetItem02"
+ ],
+ "exc02_themes": [
+  "_Encounter_Enter",
+  "_Encounter_Leave",
+  "_GetSpell",
+  "_SaveGame",
+  "_LevelUp",
+  "_Fanfare",
+  "_GetItem01",
+  "_GetItem02"
+ ],
+ "exc01_assets": [
+  "mus_SteelCrescent_DeathMountain.ogg",
+  "mus_SteelCrescent2_DeathMountain.ogg",
+  "mus_SteelCrescent3_DeathMountain.ogg",
+  "mus_SteelCrescent4_DeathMountain.ogg",
+  "mus_SteelCrescent5_DeathMountain.ogg",
+  "mus_SteelCrescent_MazeIsland.ogg",
+  "mus_SteelCrescent2_MazeIsland.ogg",
+  "mus_SteelCrescent3_MazeIsland.ogg",
+  "mus_SteelCrescent4_MazeIsland.ogg",
+  "mus_SteelCrescent_Dragmire.ogg",
+  "mus_SteelCrescent2_Dragmire.ogg",
+  "mus_SteelCrescent3_Dragmire.ogg",
+  "mus_SteelCrescent4_Dragmire.ogg",
+  "mus_SteelCrescent5_Dragmire.ogg",
+  "mus_SteelCrescent2_SwordIsland.ogg",
+  "mus_SteelCrescent5_SwordIsland.ogg",
+  "mus_SteelCrescent2_Dungeon2.ogg",
+  "mus_SteelCrescent5_DungeonTheme02.ogg",
+  "mus_SteelCrescent_DragmireTower.ogg",
+  "mus_SteelCrescent2_DragmireTower.ogg",
+  "mus_SteelCrescent3_DragmireTower.ogg",
+  "mus_SteelCrescent4_DragmireTower.ogg",
+  "mus_SteelCrescent5_DragmireTower.ogg",
+  "mus_Wyng1_MazeIsland_Body.ogg",
+  "mus_Wyng1_OldKasuto_Body.ogg",
+  "mus_Wyng1_Overworld01.wav",
+  "mus_Wyng1_DeathMountain01.wav",
+  "mus_Wyng1_Dungeon01.wav",
+  "mus_Wyng1_GreatPalace01.wav",
+  "mus_Wyng1_DragmireTower01.wav"
+ ],
+ "exc02_assets": [
+  "mus_IsabelleChiming_Overworld_Dragmire_Body.ogg",
+  "mus_IsabelleChiming_WakeZelda.ogg",
+  "mus_IsabelleChiming_Credits.ogg",
+  "mus_SteelCrescent_DeathMountain.ogg",
+  "mus_SteelCrescent2_DeathMountain.ogg",
+  "mus_SteelCrescent3_DeathMountain.ogg",
+  "mus_SteelCrescent4_DeathMountain.ogg",
+  "mus_SteelCrescent5_DeathMountain.ogg",
+  "mus_SteelCrescent_MazeIsland.ogg",
+  "mus_SteelCrescent2_MazeIsland.ogg",
+  "mus_SteelCrescent3_MazeIsland.ogg",
+  "mus_SteelCrescent4_MazeIsland.ogg",
+  "mus_SteelCrescent_Dragmire.ogg",
+  "mus_SteelCrescent2_Dragmire.ogg",
+  "mus_SteelCrescent3_Dragmire.ogg",
+  "mus_SteelCrescent4_Dragmire.ogg",
+  "mus_SteelCrescent5_Dragmire.ogg",
+  "mus_SteelCrescent2_SwordIsland.ogg",
+  "mus_SteelCrescent5_SwordIsland.ogg",
+  "mus_SteelCrescent2_OldKasuto.ogg",
+  "mus_SteelCrescent3_OldKasuto.ogg",
+  "mus_SteelCrescent5_DungeonTheme02.ogg",
+  "mus_SteelCrescent_DragmireTower.ogg",
+  "mus_SteelCrescent2_DragmireTower.ogg",
+  "mus_SteelCrescent3_DragmireTower.ogg",
+  "mus_SteelCrescent4_DragmireTower.ogg",
+  "mus_SteelCrescent5_DragmireTower.ogg",
+  "mus_SteelCrescent_Boss.ogg",
+  "mus_SteelCrescent2_Boss.ogg",
+  "mus_SteelCrescent3_Boss.ogg",
+  "mus_SteelCrescent4_Boss.ogg",
+  "mus_SteelCrescent5_Boss.ogg",
+  "mus_SteelCrescent_Thunderbird.ogg",
+  "mus_SteelCrescent2_Thunderbird.ogg",
+  "mus_SteelCrescent3_Thunderbird.ogg",
+  "mus_SteelCrescent4_Thunderbird.ogg",
+  "mus_SteelCrescent5_Thunderbird.ogg",
+  "mus_SteelCrescent_DarkLink.ogg",
+  "mus_SteelCrescent2_ShadowBoss.ogg",
+  "mus_SteelCrescent3_ShadowBoss.ogg",
+  "mus_SteelCrescent4_ShadowBoss.ogg",
+  "mus_SteelCrescent5_ShadowBoss.ogg",
+  "mus_SteelCrescent4_Ganon01.ogg",
+  "mus_SteelCrescent5_Ganon01.ogg",
+  "mus_SteelCrescent2_Ganon02.ogg",
+  "mus_SteelCrescent_Ganon_FinalPhase.ogg",
+  "mus_SteelCrescent3_GanonPhase03.ogg",
+  "mus_SteelCrescent4_Ganon03.ogg",
+  "mus_SteelCrescent5_Ganon03.ogg",
+  "mus_SteelCrescent_FileSelect.ogg",
+  "mus_SteelCrescent2_FileSelect.ogg",
+  "mus_SteelCrescent3_FileSelect.ogg",
+  "mus_SteelCrescent4_FileSelect.ogg",
+  "mus_SteelCrescent5_FileSelect.ogg",
+  "mus_SteelCrescent_ContinueSave.ogg",
+  "mus_SteelCrescent2_ContinueSave.ogg",
+  "mus_SteelCrescent_House.ogg",
+  "mus_SteelCrescent2_House_1.ogg",
+  "mus_SteelCrescent3_House.ogg",
+  "mus_SteelCrescent4_House.ogg",
+  "mus_SteelCrescent5_House.ogg",
+  "mus_SteelCrescent_FastTravelTunnels.ogg",
+  "mus_SteelCrescent2_TravelTunnels.ogg",
+  "mus_SteelCrescent4_TravelTunnels.ogg",
+  "mus_SteelCrescent5_TravelTunnels.ogg",
+  "mus_SteelCrescent_MiniGame_Body.ogg",
+  "mus_SteelCrescent4_MiniGame.ogg",
+  "mus_SteelCrescent5_MiniGame.ogg",
+  "mus_SteelCrescent_Battle.ogg",
+  "mus_SteelCrescent2_Battle.ogg",
+  "mus_SteelCrescent3_Battle.ogg",
+  "mus_SteelCrescent4_Battle.ogg",
+  "mus_SteelCrescent5_Battle.ogg",
+  "mus_SteelCrescent_Credits_Intro.ogg",
+  "mus_SteelCrescent2_Credits_Body.ogg",
+  "mus_SteelCrescent3_Credits_Body.ogg",
+  "mus_SteelCrescent4_Credits.ogg",
+  "mus_SteelCrescent5_Credits.ogg",
+  "mus_Wyng1_MazeIsland_Body.ogg",
+  "mus_Wyng1_OldKasuto_Body.ogg",
+  "mus_Wyng1_ShadowBoss_Body.ogg",
+  "mus_Wyng1_FileSelect_Body.ogg",
+  "mus_Wyng1_ContinueSave_Body.ogg",
+  "mus_Wyng1_House_Body.ogg",
+  "mus_Wyng1_FastTravelTunnels_Body.ogg",
+  "mus_Wyng1_Minigame_Body.ogg",
+  "mus_Wyng1_Battle1_Body.ogg",
+  "mus_Wyng1_Battle2_Body.ogg",
+  "mus_Wyng1_DungeonClear_Body.ogg",
+  "mus_Wyng1_GameClear_Body.ogg",
+  "mus_Wyng1_PrincessZeldaQuest1_Body.ogg",
+  "mus_Wyng1_PrincessZeldaQuest2_Body.ogg",
+  "mus_Wyng1_Credits.ogg",
+  "mus_Wyng1_Overworld01.wav",
+  "mus_Wyng1_DeathMountain01.wav",
+  "mus_Wyng1_Town01.wav",
+  "mus_Wyng1_Bulblin01.wav",
+  "mus_Wyng1_Dungeon01.wav",
+  "mus_Wyng1_GreatPalace01.wav",
+  "mus_Wyng1_DragmireTower01.wav",
+  "mus_Wyng1_BossBattle01.wav",
+  "mus_Wyng1_Thunderbird01.wav",
+  "mus_Wyng1_Ganon01.wav",
+  "mus_Wyng1_Title01.wav",
+  "mus_Castlevania2_GameStart.ogg",
+  "mus_Castlevania2_Town_Body.ogg",
+  "mus_Castlevania2_Town_Intro.ogg",
+  "mus_Castlevania2_BloodyTears_Body.ogg",
+  "mus_Castlevania2_BloodyTears_Intro.ogg",
+  "mus_Castlevania2_Night_Body.ogg",
+  "mus_Castlevania2_Night_Intro.ogg",
+  "mus_Castlevania2_Dungeon_Body.ogg",
+  "mus_Castlevania2_Dungeon_Intro.ogg"
+ ],
+ "loop_windows": {
+  "mus_Wyng1_Overworld01.wav": [
+   11.319,
+   77.617
+  ],
+  "mus_Wyng1_DeathMountain01.wav": [
+   6.909,
+   51.818
+  ],
+  "mus_Wyng1_Town01.wav": [
+   3.535,
+   62.959
+  ],
+  "mus_Wyng1_Bulblin01.wav": [
+   3.968,
+   68.655
+  ],
+  "mus_Wyng1_Dungeon01.wav": [
+   3.31,
+   99.955
+  ],
+  "mus_Wyng1_GreatPalace01.wav": [
+   33.529,
+   149.019
+  ],
+  "mus_Wyng1_DragmireTower01.wav": [
+   17.021,
+   80.222
+  ],
+  "mus_Wyng1_BossBattle01.wav": [
+   1.333,
+   32.0
+  ],
+  "mus_Wyng1_Thunderbird01.wav": [
+   4.145,
+   40.073
+  ],
+  "mus_Wyng1_Ganon01.wav": [
+   5.901,
+   84.708
+  ],
+  "mus_Wyng1_Title01.wav": [
+   7.752,
+   60.945
+  ]
+ },
+ "rando1": [],
+ "rando2": [
+  "mus_SteelCrescent4_Overworld_Body.ogg",
+  "mus_SteelCrescent4_Overworld_Intro.ogg",
+  "mus_SteelCrescent4_DeathMountain.ogg",
+  "mus_SteelCrescent4_MazeIsland.ogg",
+  "mus_SteelCrescent4_Dragmire.ogg",
+  "mus_SteelCrescent4_Town_Body.ogg",
+  "mus_SteelCrescent4_Town_Intro.ogg",
+  "mus_SteelCrescent4_House.ogg",
+  "mus_SteelCrescent4_Dungeon_Body.ogg",
+  "mus_SteelCrescent4_Dungeon_Intro.ogg",
+  "mus_SteelCrescent4_GreatPalace_Body.ogg",
+  "mus_SteelCrescent4_GreatPalace_Intro.ogg",
+  "mus_SteelCrescent4_DragmireTower.ogg",
+  "mus_SteelCrescent4_Boss.ogg",
+  "mus_SteelCrescent4_Thunderbird.ogg",
+  "mus_SteelCrescent4_ShadowBoss.ogg",
+  "mus_SteelCrescent4_Ganon01.ogg",
+  "mus_SteelCrescent4_Ganon03.ogg",
+  "mus_SteelCrescent4_Title_Body.ogg",
+  "mus_SteelCrescent4_Title_Intro.ogg",
+  "mus_SteelCrescent4_FileSelect.ogg",
+  "mus_SteelCrescent4_TravelTunnels.ogg",
+  "mus_SteelCrescent4_MiniGame.ogg",
+  "mus_SteelCrescent4_Battle.ogg",
+  "mus_SteelCrescent4_WakeZelda.ogg",
+  "mus_SteelCrescent4_Credits.ogg"
+ ],
+ "loop0_files": [
+  "mus_Wyng1_Credits.ogg"
+ ]
+}

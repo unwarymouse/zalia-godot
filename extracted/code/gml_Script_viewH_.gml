@@ -1,0 +1,1 @@
+return viewH() >> 1;

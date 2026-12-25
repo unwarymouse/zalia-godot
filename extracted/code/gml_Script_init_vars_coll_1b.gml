@@ -1,0 +1,12 @@
+ShieldHB_can_draw = 0;
+ShieldHB_color = 16776960;
+ShieldHB_collidable = 1;
+ShieldHB_IDX = 0;
+ShieldHB_idx = ShieldHB_IDX;
+ShieldHB_xoff = 0;
+ShieldHB_yoff = 0;
+ShieldHB_w = 0;
+ShieldHB_h = 0;
+ShieldHB_x = 0;
+ShieldHB_y = 0;
+ShieldHB_r = 0;

@@ -1,0 +1,11 @@
+var _dl_RC = ds_list_create();
+ds_list_copy(_dl_RC, dl_WaterSparkle_RC2);
+ds_list_shuffle(_dl_RC);
+var _return = 0;
+_return |= ((ds_list_find_value(_dl_RC, 0) + 0) << 0);
+_return |= ((ds_list_find_value(_dl_RC, 1) + 8) << 8);
+_return |= ((ds_list_find_value(_dl_RC, 2) + 128) << 16);
+_return |= ((ds_list_find_value(_dl_RC, 3) + 136) << 24);
+ds_list_destroy(_dl_RC);
+_dl_RC = undefined;
+return _return;

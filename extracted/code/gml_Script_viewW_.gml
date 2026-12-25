@@ -1,0 +1,1 @@
+return viewW() >> 1;

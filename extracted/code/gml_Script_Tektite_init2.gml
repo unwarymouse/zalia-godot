@@ -1,0 +1,15 @@
+projectile_OBJ = 234;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+ds_list_set(dl_sprites, 1, 273);
+ds_list_set(dl_sprites, 0, 272);
+GO_init_palidx(global.PI_MOB_BLU);
+Legs_sprite = 274;
+draw_yoff = 0;
+legsYOff = 16;
+VSPD_GRAV = 2;
+vspd_grav = VSPD_GRAV;
+BODY_HB_IDX_TALL = 2;
+BODY_HB_IDX_SHRT = 10;
+BodyHB_idx = BODY_HB_IDX_TALL;

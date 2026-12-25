@@ -1,0 +1,12 @@
+GameObjectB_init();
+is_from_HelmetHead = 0;
+control = 0;
+projectile_OBJ = 233;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+Rise_yt = 0;
+Rise_done = 0;
+Bounce_MAX = 3;
+Bounce_VSPD = 32;
+Bounce_vspd = 0;

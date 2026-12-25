@@ -1,0 +1,14 @@
+# regenerable / large / external
+godot/.godot/
+/build/
+/tools/
+/game/
+/_downloaded/
+/screenshots/
+# upstream GM project (1.1 GB, read-only reference) and decompiled audio (302 MB)
+ZALiA-src/
+extracted/sounds/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+/_sweep_logs/

@@ -1,0 +1,2063 @@
+{
+ "_source": "extract_rando_enemy.py (task #203 R4c) \u2014 g_Create pools, Rando_init_enemy_data tiers, rm_data _EnemyRandoOmit, GameObjectData_Create placement sizes",
+ "difficulty": {
+  "Ache0101": 1,
+  "Ache0102": 2,
+  "Aneru0101": 1,
+  "Aneru0102": 1,
+  "Aneru0103": 2,
+  "Aruroda0101": 3,
+  "Atta0101": 2,
+  "Bagin0101": 1,
+  "Bago0101": 1,
+  "Blaze0101": 1,
+  "Blaze0102": 2,
+  "BoBoA01": 4,
+  "Boggnipp0101": 1,
+  "Boon0101": 2,
+  "Bot_A01": 1,
+  "Bot_A02": 1,
+  "BubbA01": 1,
+  "BubbA02": 2,
+  "BubbA08": 2,
+  "CappA01": 1,
+  "DairA01": 2,
+  "DairA02": 2,
+  "DeelA01": 1,
+  "DeelA02": 2,
+  "DoomA01": 3,
+  "FiRoA01": 2,
+  "FokkA01": 4,
+  "FokkA02": 4,
+  "FokuA01": 4,
+  "GeldA01": 1,
+  "GeruA01": 2,
+  "GeruA02": 3,
+  "GeruA03": 3,
+  "GeruB01": 2,
+  "GiruA01": 2,
+  "GlzmA01": 2,
+  "GlzmA02": 3,
+  "GoriA01": 1,
+  "GoriA02": 1,
+  "GoriA03": 2,
+  "GumaA01": 2,
+  "IrKnA01": 2,
+  "IrKnA02": 2,
+  "IrKnA03": 3,
+  "LeevA01": 2,
+  "LowdA01": 1,
+  "MagnA01": 2,
+  "MagoA01": 2,
+  "Mau_A01": 1,
+  "MegmA01": 1,
+  "Moa_A01": 1,
+  "Moa_A02": 3,
+  "Moa_B01": 2,
+  "MoblA01": 1,
+  "MoblA02": 1,
+  "MoblA03": 2,
+  "MoblB01": 1,
+  "MobyA01": 1,
+  "Myu_A01": 1,
+  "Octorok0101": 1,
+  "Octorok0102": 2,
+  "Octorok0103": 2,
+  "Ra__A01": 1,
+  "Ra__A02": 1,
+  "Ra__A03": 2,
+  "Snaraa01": 1,
+  "SpTrC01": 2,
+  "StalA01": 1,
+  "StalA02": 2,
+  "Stallakk01": 1,
+  "TektA01": 2,
+  "Wheep01": 1,
+  "WizaA01": 3,
+  "WosuA01": 1,
+  "ZoraA01": 2
+ },
+ "difficulty_max": 4,
+ "dripper_tiers": {
+  "1": [
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0102",
+    "ver": 2
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A02",
+    "ver": 2
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA02",
+    "ver": 2
+   },
+   {
+    "obj": "LowdA",
+    "objver": "LowdA01",
+    "ver": 1
+   },
+   {
+    "obj": "MegmA",
+    "objver": "MegmA01",
+    "ver": 1
+   },
+   {
+    "obj": "Moa_A",
+    "objver": "Moa_A01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA02",
+    "ver": 2
+   },
+   {
+    "obj": "MoblB",
+    "objver": "MoblB01",
+    "ver": 1
+   },
+   {
+    "obj": "Myu_A",
+    "objver": "Myu_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A01",
+    "ver": 1
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A02",
+    "ver": 2
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA01",
+    "ver": 1
+   },
+   {
+    "obj": "Stallakk",
+    "objver": "Stallakk01",
+    "ver": 1
+   },
+   {
+    "obj": "WosuA",
+    "objver": "WosuA01",
+    "ver": 1
+   }
+  ],
+  "2": [
+   {
+    "obj": "Blaze01",
+    "objver": "Blaze0102",
+    "ver": 2
+   },
+   {
+    "obj": "Boon01",
+    "objver": "Boon0101",
+    "ver": 1
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA02",
+    "ver": 2
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA08",
+    "ver": 8
+   },
+   {
+    "obj": "DairA",
+    "objver": "DairA01",
+    "ver": 1
+   },
+   {
+    "obj": "DairA",
+    "objver": "DairA02",
+    "ver": 2
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA01",
+    "ver": 1
+   },
+   {
+    "obj": "GiruA",
+    "objver": "GiruA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA03",
+    "ver": 3
+   },
+   {
+    "obj": "GumaA",
+    "objver": "GumaA01",
+    "ver": 1
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA01",
+    "ver": 1
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA02",
+    "ver": 2
+   },
+   {
+    "obj": "Moa_B",
+    "objver": "Moa_B01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA03",
+    "ver": 3
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0102",
+    "ver": 2
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A03",
+    "ver": 3
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA02",
+    "ver": 2
+   },
+   {
+    "obj": "TektA",
+    "objver": "TektA01",
+    "ver": 1
+   },
+   {
+    "obj": "ZoraA",
+    "objver": "ZoraA01",
+    "ver": 1
+   }
+  ],
+  "3": [
+   {
+    "obj": "Aruroda01",
+    "objver": "Aruroda0101",
+    "ver": 1
+   },
+   {
+    "obj": "DoomA",
+    "objver": "DoomA01",
+    "ver": 1
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA02",
+    "ver": 2
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA03",
+    "ver": 3
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA03",
+    "ver": 3
+   },
+   {
+    "obj": "Moa_A",
+    "objver": "Moa_A02",
+    "ver": 2
+   }
+  ],
+  "4": [
+   {
+    "obj": "BoBoA",
+    "objver": "BoBoA01",
+    "ver": 1
+   },
+   {
+    "obj": "FokkA",
+    "objver": "FokkA01",
+    "ver": 1
+   },
+   {
+    "obj": "FokkA",
+    "objver": "FokkA02",
+    "ver": 2
+   },
+   {
+    "obj": "FokuA",
+    "objver": "FokuA01",
+    "ver": 1
+   }
+  ]
+ },
+ "enigma_tiers": {
+  "1": [
+   {
+    "obj": "Ache01",
+    "objver": "Ache0101",
+    "ver": 1
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A02",
+    "ver": 2
+   },
+   {
+    "obj": "LowdA",
+    "objver": "LowdA01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblB",
+    "objver": "MoblB01",
+    "ver": 1
+   },
+   {
+    "obj": "Myu_A",
+    "objver": "Myu_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Wheep",
+    "objver": "Wheep01",
+    "ver": 1
+   }
+  ],
+  "2": [
+   {
+    "obj": "Ache01",
+    "objver": "Ache0102",
+    "ver": 2
+   },
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0101",
+    "ver": 1
+   },
+   {
+    "obj": "MegmA",
+    "objver": "MegmA01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA01",
+    "ver": 1
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0101",
+    "ver": 1
+   },
+   {
+    "obj": "WosuA",
+    "objver": "WosuA01",
+    "ver": 1
+   }
+  ],
+  "3": [
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0102",
+    "ver": 2
+   },
+   {
+    "obj": "Boon01",
+    "objver": "Boon0101",
+    "ver": 1
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA01",
+    "ver": 1
+   },
+   {
+    "obj": "GeldA",
+    "objver": "GeldA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA01",
+    "ver": 1
+   },
+   {
+    "obj": "Moa_A",
+    "objver": "Moa_A01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA02",
+    "ver": 2
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0102",
+    "ver": 2
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A01",
+    "ver": 1
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA01",
+    "ver": 1
+   },
+   {
+    "obj": "Stallakk",
+    "objver": "Stallakk01",
+    "ver": 1
+   }
+  ],
+  "4": [
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0103",
+    "ver": 3
+   },
+   {
+    "obj": "BoBoA",
+    "objver": "BoBoA01",
+    "ver": 1
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA02",
+    "ver": 2
+   },
+   {
+    "obj": "GiruA",
+    "objver": "GiruA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA02",
+    "ver": 2
+   },
+   {
+    "obj": "GumaA",
+    "objver": "GumaA01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA03",
+    "ver": 3
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A02",
+    "ver": 2
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA02",
+    "ver": 2
+   }
+  ]
+ },
+ "go_prop": {
+  "Ache01": {
+   "h": 48,
+   "idx": 40,
+   "w": 16
+  },
+  "Aneru01": {
+   "h": 16,
+   "idx": 41,
+   "w": 8
+  },
+  "ArenaGateA": {
+   "h": 64,
+   "idx": 221,
+   "w": 64
+  },
+  "Aruroda01": {
+   "h": 32,
+   "idx": 42,
+   "w": 48
+  },
+  "Atta01": {
+   "h": 16,
+   "idx": 43,
+   "w": 16
+  },
+  "Axe": {
+   "h": 16,
+   "idx": 230,
+   "w": 16
+  },
+  "Backwall01": {
+   "h": 64,
+   "idx": 44,
+   "w": 64
+  },
+  "Bagin01": {
+   "h": 16,
+   "idx": 45,
+   "w": 16
+  },
+  "Bago01": {
+   "h": 16,
+   "idx": 46,
+   "w": 16
+  },
+  "Balshot01": {
+   "h": 16,
+   "idx": 47,
+   "w": 8
+  },
+  "Barba01": {
+   "h": 16,
+   "idx": 33,
+   "w": 8
+  },
+  "BarrA": {
+   "h": 16,
+   "idx": 201,
+   "w": 32
+  },
+  "Barrier2": {
+   "h": 24,
+   "idx": 202,
+   "w": 16
+  },
+  "Blaze01": {
+   "h": 16,
+   "idx": 48,
+   "w": 16
+  },
+  "BlckB": {
+   "h": 24,
+   "idx": 204,
+   "w": 16
+  },
+  "Blooby": {
+   "h": 16,
+   "idx": 223,
+   "w": 16
+  },
+  "BoBoA": {
+   "h": 64,
+   "idx": 54,
+   "w": 64
+  },
+  "Boggnipp01": {
+   "h": 16,
+   "idx": 49,
+   "w": 16
+  },
+  "Bolo": {
+   "h": 16,
+   "idx": 231,
+   "w": 8
+  },
+  "Boomerang": {
+   "h": 16,
+   "idx": 232,
+   "w": 16
+  },
+  "Boon01": {
+   "h": 16,
+   "idx": 50,
+   "w": 16
+  },
+  "BossExplosion": {
+   "h": 16,
+   "idx": 249,
+   "w": 16
+  },
+  "Bot_A": {
+   "h": 9,
+   "idx": 52,
+   "w": 9
+  },
+  "BubbA": {
+   "h": 4,
+   "idx": 55,
+   "w": 4
+  },
+  "Bullet1": {
+   "h": 16,
+   "idx": 233,
+   "w": 8
+  },
+  "Bullet2": {
+   "h": 16,
+   "idx": 234,
+   "w": 8
+  },
+  "CappA": {
+   "h": 9,
+   "idx": 56,
+   "w": 9
+  },
+  "Carock01": {
+   "h": 32,
+   "idx": 31,
+   "w": 16
+  },
+  "Challenge_BlockConfiguration": {
+   "h": 64,
+   "idx": 261,
+   "w": 64
+  },
+  "Challenge_DefeatAllA": {
+   "h": 64,
+   "idx": 273,
+   "w": 64
+  },
+  "Challenge_IntermittentPlatformSequence": {
+   "h": 64,
+   "idx": 262,
+   "w": 64
+  },
+  "Challenge_LightTorchesA": {
+   "h": 64,
+   "idx": 275,
+   "w": 64
+  },
+  "Challenge_PushableMatching1": {
+   "h": 64,
+   "idx": 278,
+   "w": 64
+  },
+  "Challenge_Secret01": {
+   "h": 64,
+   "idx": 279,
+   "w": 64
+  },
+  "Challenge_SpellSequenceA": {
+   "h": 64,
+   "idx": 277,
+   "w": 64
+  },
+  "Challenge_SwitchA": {
+   "h": 64,
+   "idx": 263,
+   "w": 64
+  },
+  "Challenge_SwitchB": {
+   "h": 64,
+   "idx": 264,
+   "w": 64
+  },
+  "Challenge_SwitchC": {
+   "h": 64,
+   "idx": 265,
+   "w": 64
+  },
+  "Challenge_SwitchD": {
+   "h": 64,
+   "idx": 266,
+   "w": 64
+  },
+  "CrHoA": {
+   "h": 16,
+   "idx": 200,
+   "w": 16
+  },
+  "Cutscene_CreateWaterfall": {
+   "h": 64,
+   "idx": 291,
+   "w": 64
+  },
+  "Cutscene_EnterFromChimney": {
+   "h": 64,
+   "idx": 284,
+   "w": 64
+  },
+  "Cutscene_FloorTrap_1": {
+   "h": 64,
+   "idx": 292,
+   "w": 64
+  },
+  "Cutscene_GameEnd_1A": {
+   "h": 64,
+   "idx": 287,
+   "w": 64
+  },
+  "Cutscene_GameEnd_1B": {
+   "h": 64,
+   "idx": 288,
+   "w": 64
+  },
+  "Cutscene_MagicalKeyHouse": {
+   "h": 64,
+   "idx": 283,
+   "w": 64
+  },
+  "Cutscene_MoaiOpenMouth2": {
+   "h": 16,
+   "idx": 290,
+   "w": 16
+  },
+  "Cutscene_MoaiOpenMouth_1": {
+   "h": 16,
+   "idx": 289,
+   "w": 16
+  },
+  "Cutscene_SariaBridge": {
+   "h": 64,
+   "idx": 282,
+   "w": 64
+  },
+  "Cutscene_ShadowBoss_1": {
+   "h": 64,
+   "idx": 285,
+   "w": 64
+  },
+  "Cutscene_ShadowBoss_2": {
+   "h": 64,
+   "idx": 286,
+   "w": 64
+  },
+  "DairA": {
+   "h": 16,
+   "idx": 57,
+   "w": 16
+  },
+  "DeelA": {
+   "h": 16,
+   "idx": 58,
+   "w": 16
+  },
+  "DoomA": {
+   "h": 16,
+   "idx": 59,
+   "w": 32
+  },
+  "Drop": {
+   "h": 16,
+   "idx": 235,
+   "w": 8
+  },
+  "ElevA": {
+   "h": 64,
+   "idx": 196,
+   "w": 64
+  },
+  "ElevatorB": {
+   "h": 64,
+   "idx": 197,
+   "w": 64
+  },
+  "FaBlA": {
+   "h": 16,
+   "idx": 203,
+   "w": 8
+  },
+  "FiRoA": {
+   "h": 64,
+   "idx": 217,
+   "w": 64
+  },
+  "Fireball1": {
+   "h": 16,
+   "idx": 236,
+   "w": 8
+  },
+  "Fireball2": {
+   "h": 16,
+   "idx": 237,
+   "w": 8
+  },
+  "Flame1": {
+   "h": 16,
+   "idx": 238,
+   "w": 16
+  },
+  "Flame2": {
+   "h": 16,
+   "idx": 239,
+   "w": 16
+  },
+  "FokkA": {
+   "h": 16,
+   "idx": 60,
+   "w": 32
+  },
+  "FokuA": {
+   "h": 16,
+   "idx": 61,
+   "w": 16
+  },
+  "GameObject": {
+   "h": 64,
+   "idx": 19,
+   "w": 64
+  },
+  "GameObjectB": {
+   "h": 64,
+   "idx": 22,
+   "w": 64
+  },
+  "GeldA": {
+   "h": 64,
+   "idx": 62,
+   "w": 64
+  },
+  "GeruA": {
+   "h": 8,
+   "idx": 64,
+   "w": 8
+  },
+  "GeruB": {
+   "h": 16,
+   "idx": 65,
+   "w": 16
+  },
+  "GiruA": {
+   "h": 16,
+   "idx": 66,
+   "w": 8
+  },
+  "GlzmA": {
+   "h": 64,
+   "idx": 63,
+   "w": 64
+  },
+  "Gooma01": {
+   "h": 32,
+   "idx": 32,
+   "w": 16
+  },
+  "GoriA": {
+   "h": 32,
+   "idx": 67,
+   "w": 16
+  },
+  "Growkke": {
+   "h": 64,
+   "idx": 68,
+   "w": 64
+  },
+  "GumaA": {
+   "h": 8,
+   "idx": 70,
+   "w": 24
+  },
+  "Helmethead01": {
+   "h": 8,
+   "idx": 27,
+   "w": 8
+  },
+  "HelmetheadHead01": {
+   "h": 8,
+   "idx": 28,
+   "w": 8
+  },
+  "Horsehead01": {
+   "h": 48,
+   "idx": 26,
+   "w": 16
+  },
+  "IrKnA": {
+   "h": 8,
+   "idx": 71,
+   "w": 8
+  },
+  "ItmA0": {
+   "h": 64,
+   "idx": 152,
+   "w": 64
+  },
+  "ItmA1": {
+   "h": 64,
+   "idx": 153,
+   "w": 64
+  },
+  "ItmA2": {
+   "h": 64,
+   "idx": 154,
+   "w": 64
+  },
+  "ItmA3": {
+   "h": 64,
+   "idx": 155,
+   "w": 64
+  },
+  "ItmA4": {
+   "h": 64,
+   "idx": 156,
+   "w": 64
+  },
+  "ItmA5": {
+   "h": 64,
+   "idx": 157,
+   "w": 64
+  },
+  "ItmA6": {
+   "h": 64,
+   "idx": 158,
+   "w": 64
+  },
+  "ItmA7": {
+   "h": 64,
+   "idx": 159,
+   "w": 64
+  },
+  "ItmA8": {
+   "h": 64,
+   "idx": 160,
+   "w": 64
+  },
+  "ItmA9": {
+   "h": 64,
+   "idx": 161,
+   "w": 64
+  },
+  "ItmAA": {
+   "h": 64,
+   "idx": 162,
+   "w": 64
+  },
+  "ItmAB": {
+   "h": 64,
+   "idx": 163,
+   "w": 64
+  },
+  "ItmAC": {
+   "h": 64,
+   "idx": 164,
+   "w": 64
+  },
+  "ItmAD": {
+   "h": 64,
+   "idx": 165,
+   "w": 64
+  },
+  "ItmAE": {
+   "h": 64,
+   "idx": 166,
+   "w": 64
+  },
+  "ItmAF": {
+   "h": 64,
+   "idx": 167,
+   "w": 64
+  },
+  "ItmB0": {
+   "h": 64,
+   "idx": 181,
+   "w": 64
+  },
+  "ItmB1": {
+   "h": 64,
+   "idx": 182,
+   "w": 64
+  },
+  "ItmC0": {
+   "h": 64,
+   "idx": 183,
+   "w": 64
+  },
+  "ItmC1": {
+   "h": 64,
+   "idx": 184,
+   "w": 64
+  },
+  "ItmC2": {
+   "h": 64,
+   "idx": 185,
+   "w": 64
+  },
+  "ItmC4": {
+   "h": 64,
+   "idx": 187,
+   "w": 64
+  },
+  "ItmC5": {
+   "h": 64,
+   "idx": 188,
+   "w": 64
+  },
+  "ItmD0": {
+   "h": 64,
+   "idx": 189,
+   "w": 64
+  },
+  "ItmE0": {
+   "h": 64,
+   "idx": 190,
+   "w": 64
+  },
+  "ItmF0": {
+   "h": 64,
+   "idx": 191,
+   "w": 64
+  },
+  "ItmG0": {
+   "h": 64,
+   "idx": 192,
+   "w": 64
+  },
+  "ItmH0": {
+   "h": 32,
+   "idx": 193,
+   "w": 16
+  },
+  "ItmK1": {
+   "h": 64,
+   "idx": 169,
+   "w": 64
+  },
+  "ItmK5": {
+   "h": 64,
+   "idx": 173,
+   "w": 64
+  },
+  "ItmK6": {
+   "h": 64,
+   "idx": 174,
+   "w": 64
+  },
+  "ItmK7": {
+   "h": 64,
+   "idx": 175,
+   "w": 64
+  },
+  "ItmK8": {
+   "h": 64,
+   "idx": 176,
+   "w": 64
+  },
+  "ItmK9": {
+   "h": 64,
+   "idx": 177,
+   "w": 64
+  },
+  "ItmKA": {
+   "h": 64,
+   "idx": 178,
+   "w": 64
+  },
+  "ItmS0": {
+   "h": 64,
+   "idx": 194,
+   "w": 64
+  },
+  "LeevA": {
+   "h": 8,
+   "idx": 72,
+   "w": 8
+  },
+  "LoDoA": {
+   "h": 32,
+   "idx": 198,
+   "w": 16
+  },
+  "LowdA": {
+   "h": 8,
+   "idx": 73,
+   "w": 8
+  },
+  "Mace1": {
+   "h": 16,
+   "idx": 240,
+   "w": 8
+  },
+  "Mace2": {
+   "h": 16,
+   "idx": 241,
+   "w": 8
+  },
+  "MagnA": {
+   "h": 8,
+   "idx": 74,
+   "w": 8
+  },
+  "MagoA": {
+   "h": 32,
+   "idx": 75,
+   "w": 32
+  },
+  "Mau_A": {
+   "h": 32,
+   "idx": 76,
+   "w": 32
+  },
+  "MegmA": {
+   "h": 16,
+   "idx": 77,
+   "w": 8
+  },
+  "Moa_A": {
+   "h": 64,
+   "idx": 78,
+   "w": 64
+  },
+  "Moa_B": {
+   "h": 64,
+   "idx": 79,
+   "w": 64
+  },
+  "MoblA": {
+   "h": 32,
+   "idx": 80,
+   "w": 16
+  },
+  "MoblB": {
+   "h": 40,
+   "idx": 69,
+   "w": 16
+  },
+  "MobyA": {
+   "h": 8,
+   "idx": 81,
+   "w": 8
+  },
+  "Myu_A": {
+   "h": 8,
+   "idx": 82,
+   "w": 8
+  },
+  "NPC_0": {
+   "h": 64,
+   "idx": 136,
+   "w": 64
+  },
+  "NPC_1": {
+   "h": 64,
+   "idx": 137,
+   "w": 64
+  },
+  "NPC_2": {
+   "h": 64,
+   "idx": 138,
+   "w": 64
+  },
+  "NPC_3": {
+   "h": 64,
+   "idx": 139,
+   "w": 64
+  },
+  "NPC_4": {
+   "h": 64,
+   "idx": 140,
+   "w": 64
+  },
+  "NPC_5": {
+   "h": 64,
+   "idx": 141,
+   "w": 64
+  },
+  "NPC_6": {
+   "h": 64,
+   "idx": 142,
+   "w": 64
+  },
+  "NPC_7": {
+   "h": 64,
+   "idx": 143,
+   "w": 64
+  },
+  "NPC_8": {
+   "h": 64,
+   "idx": 144,
+   "w": 64
+  },
+  "NPC_9": {
+   "h": 64,
+   "idx": 145,
+   "w": 64
+  },
+  "NPC_A": {
+   "h": 64,
+   "idx": 146,
+   "w": 64
+  },
+  "NPC_B": {
+   "h": 64,
+   "idx": 147,
+   "w": 64
+  },
+  "NPC_C": {
+   "h": 64,
+   "idx": 148,
+   "w": 64
+  },
+  "NPC_D": {
+   "h": 64,
+   "idx": 149,
+   "w": 64
+  },
+  "Octorok01": {
+   "h": 6,
+   "idx": 83,
+   "w": 6
+  },
+  "ProjectileHostile": {
+   "h": 64,
+   "idx": 229,
+   "w": 64
+  },
+  "PushA": {
+   "h": 64,
+   "idx": 213,
+   "w": 64
+  },
+  "PushableRefresher": {
+   "h": 16,
+   "idx": 214,
+   "w": 16
+  },
+  "Ra__A": {
+   "h": 8,
+   "idx": 84,
+   "w": 8
+  },
+  "Rebonack01A": {
+   "h": 64,
+   "idx": 29,
+   "w": 64
+  },
+  "Rebonack01B": {
+   "h": 8,
+   "idx": 30,
+   "w": 8
+  },
+  "RisingBubble": {
+   "h": 16,
+   "idx": 242,
+   "w": 16
+  },
+  "Rock1": {
+   "h": 16,
+   "idx": 243,
+   "w": 8
+  },
+  "Rock2": {
+   "h": 16,
+   "idx": 244,
+   "w": 8
+  },
+  "Rock3": {
+   "h": 16,
+   "idx": 245,
+   "w": 8
+  },
+  "ShadowLonk01": {
+   "h": 64,
+   "idx": 35,
+   "w": 64
+  },
+  "SmasherTrap01": {
+   "h": 48,
+   "idx": 227,
+   "w": 24
+  },
+  "SmasherTrapManager": {
+   "h": 48,
+   "idx": 225,
+   "w": 24
+  },
+  "Snaraa": {
+   "h": 24,
+   "idx": 86,
+   "w": 16
+  },
+  "SoundWave": {
+   "h": 16,
+   "idx": 246,
+   "w": 16
+  },
+  "SpBaA": {
+   "h": 64,
+   "idx": 120,
+   "w": 64
+  },
+  "SpBuA": {
+   "h": 64,
+   "idx": 122,
+   "w": 64
+  },
+  "SpDrA": {
+   "h": 64,
+   "idx": 123,
+   "w": 64
+  },
+  "SpGrA": {
+   "h": 64,
+   "idx": 124,
+   "w": 64
+  },
+  "SpMaA": {
+   "h": 64,
+   "idx": 125,
+   "w": 64
+  },
+  "SpMoA": {
+   "h": 64,
+   "idx": 126,
+   "w": 64
+  },
+  "SpNPA": {
+   "h": 64,
+   "idx": 132,
+   "w": 64
+  },
+  "SpPoA": {
+   "h": 64,
+   "idx": 121,
+   "w": 64
+  },
+  "SpRoA": {
+   "h": 64,
+   "idx": 127,
+   "w": 64
+  },
+  "SpStA": {
+   "h": 64,
+   "idx": 134,
+   "w": 64
+  },
+  "SpTrA": {
+   "h": 16,
+   "idx": 206,
+   "w": 16
+  },
+  "SpTrB": {
+   "h": 6,
+   "idx": 207,
+   "w": 6
+  },
+  "SpTrC": {
+   "h": 16,
+   "idx": 208,
+   "w": 8
+  },
+  "SpWoA": {
+   "h": 64,
+   "idx": 128,
+   "w": 64
+  },
+  "Spawner_Boggnipp": {
+   "h": 64,
+   "idx": 119,
+   "w": 64
+  },
+  "Spawner_FallingBlock": {
+   "h": 64,
+   "idx": 130,
+   "w": 64
+  },
+  "Spear": {
+   "h": 16,
+   "idx": 247,
+   "w": 8
+  },
+  "SpikeBall1": {
+   "h": 32,
+   "idx": 250,
+   "w": 32
+  },
+  "SpikeTrapD": {
+   "h": 64,
+   "idx": 209,
+   "w": 64
+  },
+  "StalA": {
+   "h": 24,
+   "idx": 88,
+   "w": 24
+  },
+  "Stallakk": {
+   "h": 64,
+   "idx": 89,
+   "w": 64
+  },
+  "StfnA": {
+   "h": 80,
+   "idx": 87,
+   "w": 48
+  },
+  "SwchA": {
+   "h": 16,
+   "idx": 211,
+   "w": 16
+  },
+  "SwchB": {
+   "h": 16,
+   "idx": 212,
+   "w": 16
+  },
+  "SwordBeam": {
+   "h": 16,
+   "idx": 248,
+   "w": 8
+  },
+  "TektA": {
+   "h": 32,
+   "idx": 90,
+   "w": 16
+  },
+  "Thunderbird01": {
+   "h": 16,
+   "idx": 34,
+   "w": 8
+  },
+  "TogglingPathDirectionA": {
+   "h": 64,
+   "idx": 270,
+   "w": 64
+  },
+  "TogglingPathDirectionB": {
+   "h": 64,
+   "idx": 271,
+   "w": 64
+  },
+  "TonnA": {
+   "h": 64,
+   "idx": 91,
+   "w": 64
+  },
+  "Tyell": {
+   "h": 64,
+   "idx": 93,
+   "w": 64
+  },
+  "TyellManager": {
+   "h": 64,
+   "idx": 92,
+   "w": 64
+  },
+  "Wheep": {
+   "h": 16,
+   "idx": 94,
+   "w": 16
+  },
+  "WizaA": {
+   "h": 16,
+   "idx": 95,
+   "w": 16
+  },
+  "WosuA": {
+   "h": 48,
+   "idx": 96,
+   "w": 40
+  },
+  "Zelda": {
+   "h": 8,
+   "idx": 150,
+   "w": 8
+  },
+  "ZoraA": {
+   "h": 48,
+   "idx": 97,
+   "w": 24
+  }
+ },
+ "omit_rooms": [
+  "_MazIs_40",
+  "_MazIs_41",
+  "_MazIs_42",
+  "_MazIs_43",
+  "_MazIs_44",
+  "_MazIs_45",
+  "_MazIs_46",
+  "_MazIs_47",
+  "_MazIs_48",
+  "_MazIs_49",
+  "_MazIs_4A",
+  "_MazIs_4B",
+  "_MazIs_4C",
+  "_MazIs_4D",
+  "_MazIs_4E",
+  "_MazIs_4F",
+  "_MazIs_50",
+  "_MazIs_51",
+  "_MazIs_52",
+  "_MazIs_53",
+  "_MazIs_54",
+  "_MazIs_55",
+  "_MazIs_56",
+  "_MazIs_57",
+  "_MazIs_58",
+  "_MazIs_59",
+  "_MazIs_5A",
+  "_MazIs_5B",
+  "_MazIs_5C",
+  "_MazIs_5D",
+  "_MazIs_5E",
+  "_MazIs_5F",
+  "_MazIs_60",
+  "_MazIs_61",
+  "_MazIs_62",
+  "_MazIs_63",
+  "_MazIs_64",
+  "_MazIs_65",
+  "_MazIs_66",
+  "_MazIs_67",
+  "_MazIs_68",
+  "_MazIs_69",
+  "_MazIs_6A",
+  "_MazIs_6B",
+  "_MazIs_6C",
+  "_MazIs_6D",
+  "_MazIs_6E",
+  "_MazIs_6F",
+  "_MazIs_70",
+  "_MazIs_71",
+  "_MazIs_72",
+  "_MazIs_73",
+  "_MazIs_74",
+  "_MazIs_75",
+  "_MazIs_76",
+  "_MazIs_77",
+  "_MazIs_78",
+  "_MazIs_79",
+  "_MazIs_7A",
+  "_MazIs_7B",
+  "_MazIs_7C",
+  "_MazIs_7D",
+  "_MazIs_7E",
+  "_MazIs_7F",
+  "_MazIs_80",
+  "_MazIs_81",
+  "_MazIs_82",
+  "_MazIs_83",
+  "_MazIs_84",
+  "_MazIs_85",
+  "_MazIs_86",
+  "_MazIs_87",
+  "_MazIs_88",
+  "_MazIs_89",
+  "_MazIs_8A",
+  "_MazIs_8B",
+  "_MazIs_8C",
+  "_MazIs_8D",
+  "_MazIs_8E",
+  "_MazIs_8F",
+  "_MazIs_90",
+  "_MazIs_91",
+  "_MazIs_92",
+  "_MazIs_93",
+  "_MazIs_94",
+  "_MazIs_95",
+  "_MazIs_96",
+  "_MazIs_97",
+  "_MazIs_98",
+  "_MazIs_99",
+  "_MazIs_9A",
+  "_MazIs_9B",
+  "_MazIs_9C",
+  "_MazIs_9D",
+  "_MazIs_9E",
+  "_MazIs_9F",
+  "_MazIs_A0",
+  "_MazIs_A1",
+  "_MazIs_A2",
+  "_MazIs_A3",
+  "_MazIs_A4",
+  "_MazIs_A5",
+  "_MazIs_A6",
+  "_MazIs_A7",
+  "_MazIs_A8",
+  "_MazIs_A9",
+  "_MazIs_AA",
+  "_MazIs_AB",
+  "_WestA_4A"
+ ],
+ "pools": {
+  "1": [
+   "Bot_A01",
+   "Bot_A02",
+   "Myu_A01",
+   "LowdA01",
+   "MegmA01",
+   "GeldA01",
+   "Aneru0101",
+   "Aneru0102",
+   "Octorok0101",
+   "Octorok0102",
+   "Octorok0103",
+   "LeevA01",
+   "WosuA01",
+   "Stallakk01",
+   "GoriA01",
+   "GoriA02",
+   "GoriA03",
+   "GumaA01",
+   "DairA01",
+   "DairA02",
+   "DoomA01",
+   "MoblA01",
+   "MoblA02",
+   "MoblA03",
+   "StalA01",
+   "StalA02",
+   "IrKnA01",
+   "IrKnA02",
+   "GeruA01",
+   "GeruA02",
+   "MagoA01",
+   "Aruroda0101",
+   "Atta0101",
+   "GeruA03",
+   "IrKnA03",
+   "BoBoA01",
+   "Aneru0103",
+   "FokkA01",
+   "FokkA02",
+   "FokuA01",
+   "GlzmA01",
+   "GlzmA02",
+   "TektA01",
+   "ZoraA01",
+   "WizaA01",
+   "Blaze0101",
+   "Blaze0102",
+   "FiRoA01",
+   "SpTrC01"
+  ],
+  "2": [
+   "Boon0101",
+   "BubbA01",
+   "BubbA02",
+   "BubbA08",
+   "GiruA01",
+   "Moa_A01",
+   "Moa_A02",
+   "Moa_B01",
+   "MobyA01",
+   "Ra__A01",
+   "Ra__A02",
+   "Ra__A03"
+  ],
+  "3": [
+   "SpPoA01",
+   "SpRoA01",
+   "SpBaA01",
+   "SpMaA01",
+   "SpMoA01"
+  ]
+ },
+ "tiers": {
+  "1": [
+   {
+    "obj": "Ache01",
+    "objver": "Ache0101",
+    "ver": 1
+   },
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0101",
+    "ver": 1
+   },
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0102",
+    "ver": 2
+   },
+   {
+    "obj": "Bagin01",
+    "objver": "Bagin0101",
+    "ver": 1
+   },
+   {
+    "obj": "Bago01",
+    "objver": "Bago0101",
+    "ver": 1
+   },
+   {
+    "obj": "Blaze01",
+    "objver": "Blaze0101",
+    "ver": 1
+   },
+   {
+    "obj": "Boggnipp01",
+    "objver": "Boggnipp0101",
+    "ver": 1
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Bot_A",
+    "objver": "Bot_A02",
+    "ver": 2
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA01",
+    "ver": 1
+   },
+   {
+    "obj": "CappA",
+    "objver": "CappA01",
+    "ver": 1
+   },
+   {
+    "obj": "DeelA",
+    "objver": "DeelA01",
+    "ver": 1
+   },
+   {
+    "obj": "GeldA",
+    "objver": "GeldA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA02",
+    "ver": 2
+   },
+   {
+    "obj": "LowdA",
+    "objver": "LowdA01",
+    "ver": 1
+   },
+   {
+    "obj": "Mau_A",
+    "objver": "Mau_A01",
+    "ver": 1
+   },
+   {
+    "obj": "MegmA",
+    "objver": "MegmA01",
+    "ver": 1
+   },
+   {
+    "obj": "Moa_A",
+    "objver": "Moa_A01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA02",
+    "ver": 2
+   },
+   {
+    "obj": "MoblB",
+    "objver": "MoblB01",
+    "ver": 1
+   },
+   {
+    "obj": "MobyA",
+    "objver": "MobyA01",
+    "ver": 1
+   },
+   {
+    "obj": "Myu_A",
+    "objver": "Myu_A01",
+    "ver": 1
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0101",
+    "ver": 1
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A01",
+    "ver": 1
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A02",
+    "ver": 2
+   },
+   {
+    "obj": "Snaraa",
+    "objver": "Snaraa01",
+    "ver": 1
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA01",
+    "ver": 1
+   },
+   {
+    "obj": "Stallakk",
+    "objver": "Stallakk01",
+    "ver": 1
+   },
+   {
+    "obj": "Wheep",
+    "objver": "Wheep01",
+    "ver": 1
+   },
+   {
+    "obj": "WosuA",
+    "objver": "WosuA01",
+    "ver": 1
+   }
+  ],
+  "2": [
+   {
+    "obj": "Ache01",
+    "objver": "Ache0102",
+    "ver": 2
+   },
+   {
+    "obj": "Aneru01",
+    "objver": "Aneru0103",
+    "ver": 3
+   },
+   {
+    "obj": "Atta01",
+    "objver": "Atta0101",
+    "ver": 1
+   },
+   {
+    "obj": "Blaze01",
+    "objver": "Blaze0102",
+    "ver": 2
+   },
+   {
+    "obj": "Boon01",
+    "objver": "Boon0101",
+    "ver": 1
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA02",
+    "ver": 2
+   },
+   {
+    "obj": "BubbA",
+    "objver": "BubbA08",
+    "ver": 8
+   },
+   {
+    "obj": "DairA",
+    "objver": "DairA01",
+    "ver": 1
+   },
+   {
+    "obj": "DairA",
+    "objver": "DairA02",
+    "ver": 2
+   },
+   {
+    "obj": "DeelA",
+    "objver": "DeelA02",
+    "ver": 2
+   },
+   {
+    "obj": "GlzmA",
+    "objver": "GlzmA01",
+    "ver": 1
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA01",
+    "ver": 1
+   },
+   {
+    "obj": "GeruB",
+    "objver": "GeruB01",
+    "ver": 1
+   },
+   {
+    "obj": "GiruA",
+    "objver": "GiruA01",
+    "ver": 1
+   },
+   {
+    "obj": "GoriA",
+    "objver": "GoriA03",
+    "ver": 3
+   },
+   {
+    "obj": "GumaA",
+    "objver": "GumaA01",
+    "ver": 1
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA01",
+    "ver": 1
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA02",
+    "ver": 2
+   },
+   {
+    "obj": "LeevA",
+    "objver": "LeevA01",
+    "ver": 1
+   },
+   {
+    "obj": "MagnA",
+    "objver": "MagnA01",
+    "ver": 1
+   },
+   {
+    "obj": "MagoA",
+    "objver": "MagoA01",
+    "ver": 1
+   },
+   {
+    "obj": "Moa_B",
+    "objver": "Moa_B01",
+    "ver": 1
+   },
+   {
+    "obj": "MoblA",
+    "objver": "MoblA03",
+    "ver": 3
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0102",
+    "ver": 2
+   },
+   {
+    "obj": "Octorok01",
+    "objver": "Octorok0103",
+    "ver": 3
+   },
+   {
+    "obj": "Ra__A",
+    "objver": "Ra__A03",
+    "ver": 3
+   },
+   {
+    "obj": "StalA",
+    "objver": "StalA02",
+    "ver": 2
+   },
+   {
+    "obj": "TektA",
+    "objver": "TektA01",
+    "ver": 1
+   },
+   {
+    "obj": "ZoraA",
+    "objver": "ZoraA01",
+    "ver": 1
+   },
+   {
+    "obj": "FiRoA",
+    "objver": "FiRoA01",
+    "ver": 1
+   },
+   {
+    "obj": "SpTrC",
+    "objver": "SpTrC01",
+    "ver": 1
+   }
+  ],
+  "3": [
+   {
+    "obj": "Aruroda01",
+    "objver": "Aruroda0101",
+    "ver": 1
+   },
+   {
+    "obj": "DoomA",
+    "objver": "DoomA01",
+    "ver": 1
+   },
+   {
+    "obj": "GlzmA",
+    "objver": "GlzmA02",
+    "ver": 2
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA02",
+    "ver": 2
+   },
+   {
+    "obj": "GeruA",
+    "objver": "GeruA03",
+    "ver": 3
+   },
+   {
+    "obj": "IrKnA",
+    "objver": "IrKnA03",
+    "ver": 3
+   },
+   {
+    "obj": "Moa_A",
+    "objver": "Moa_A02",
+    "ver": 2
+   },
+   {
+    "obj": "WizaA",
+    "objver": "WizaA01",
+    "ver": 1
+   }
+  ],
+  "4": [
+   {
+    "obj": "BoBoA",
+    "objver": "BoBoA01",
+    "ver": 1
+   },
+   {
+    "obj": "FokkA",
+    "objver": "FokkA01",
+    "ver": 1
+   },
+   {
+    "obj": "FokkA",
+    "objver": "FokkA02",
+    "ver": 2
+   },
+   {
+    "obj": "FokuA",
+    "objver": "FokuA01",
+    "ver": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+var _t = argument0;
+var _ax = argument1;
+var _ay = argument2;
+var _aw = argument3;
+var _ah = argument4;
+var _bx = argument5;
+var _by = argument6;
+var _bw = argument7;
+var _bh = argument8;
+_t = clamp(_t, 1, min(_aw, _ah, _bw, _bh));
+return wINwAll(_ax, _t, _bx, _bw) || hINhAll(_ay, _t, _by, _bh) || wINwAll((_ax + _aw) - _t, _t, _bx, _bw) || hINhAll((_ay + _ah) - _t, _t, _by, _bh);

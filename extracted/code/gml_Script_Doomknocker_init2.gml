@@ -1,0 +1,12 @@
+projectile_OBJ = 241;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+ds_list_set(dl_sprites, 0, 143);
+GO_init_palidx(global.PI_MOB_BLU);
+VSPD_GRAV = 2;
+vspd_grav = VSPD_GRAV;
+Arm_sprite = 0;
+Arm_xoff = 4;
+Arm_yoff = 0;
+Legs_sprite = 144;

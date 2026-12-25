@@ -1,0 +1,257 @@
+[
+  {
+    "Name": "background_0",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Natural_1a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Natural_2a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Natural_4a_HMS",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Natural02",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Natural03",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Cave01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_1a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_2a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_3a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_4a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_ManMade05",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_6a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_7a_WRB",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Man_made_8a_HMS",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonA01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonB01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonC01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonD01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonE01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonF01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonG01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonH01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt02",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt03",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt04",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt05",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt06",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt07",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_DungeonAlt08",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Menu01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_tile_marker_1a_8x8",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_tile_marker_1a_16x16",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_solid_color_1a_8x8",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_SolidColors01_8x8",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_WallStyle01_01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Overworld_1",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Overworld_8x8_01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Overworld_anark01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Overworld_anark02",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_OverworldAnim01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_OverworldAnim01_00",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_OverworldAnim01_01",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_OverworldAnim01_02",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_OverworldAnim01_03",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Animation030101",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Animation030102",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Animation030103",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Animation0301",
+    "Transparent": false,
+    "Smooth": false
+  },
+  {
+    "Name": "ts_Animation0401",
+    "Transparent": false,
+    "Smooth": false
+  }
+]

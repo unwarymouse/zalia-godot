@@ -1,0 +1,2 @@
+TK_OBJ = 146;
+BOSS_OBJ = 35;

@@ -1,0 +1,17 @@
+update_idx = 0;
+disintegrate_counter = 0;
+DURATION0 = 14;
+DURATION1 = 32;
+CUE1 = 256 - DURATION0;
+timeout_BEAM1 = CUE1 - DURATION1;
+timeout_BEAM2 = CUE1 - (DURATION1 + 28);
+timeout_FIRE1 = 0;
+timeout = timeout_BEAM1;
+CUE2 = timeout_BEAM2 + (DURATION1 + (DURATION0 >> 2));
+BIT_BEM1 = 1;
+BIT_FIR1 = 2;
+type_bits = BIT_BEM1;
+var _i = 1;
+TypeID_BEAM = _i++;
+TypeID_FIRE = _i++;
+TypeID = TypeID_BEAM;

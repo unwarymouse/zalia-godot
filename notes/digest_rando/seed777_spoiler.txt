@@ -1,0 +1,362 @@
+==========================================================
+------------------  QUEST-1  ------------------
+Rando_SEED Quest-1 $00000309.  _CANDLE, _CANDLE, _CANDLE, _CANDLE, _CANDLE, _BOOTS, _CANDLE, _FLOWER, 
+--- ITEM LOCATION RANDO ---
+Remaining Locations COUNT $9D, Items $82, Keys $1C
+SPELL  _PROTECT  PLACED!
+$01. loc $26: #(_KEY0403)#  _WestA_3F - Parapa Shore Container Piece location
+++++ STEP: fewest items adding most progression ++++
+$02. loc $16: #(_GLOVE)#  _WestA_1A - PBag: North Castle Lake west exit
+$03. loc $5B: #(_KEY0301)#  _PalcB_16 - P2 1up location
+$04. loc $1E: #(_CANDLE)#  _WestA_2D - North Castle Cave Container Piece location
+$05. loc $19: #(_KEY0501)#  _WestA_26 - South Parapa Container Piece location
+$06. loc $14: #(_NOTE)#  _WestA_0D - PBag: Cave N of Midoro Swamp
+$07. loc $5F: #(_KEY0602)#  _PalcB_10 - P2 Key 4
+$08. loc $22: #(_RAFT)#  _WestA_36 - TROPHY location
+$09. loc $5D: #(_KEY0401)#  _PalcB_09 - P2 Key 2
+++++ STEP: place progression items ++++
+$0A. loc $29: #(_FLUTE)#  _WestA_47 - PBag: Secret tile Midoro Swamp near P2
+$0B. loc $91: #(_KEY0606)#  _PalcF_13 - P6 Key 4 (falling key)
+$0C. loc $18: #(_KEY0201)#  _WestA_20 - Saria Bay Container Piece location
+$0D. loc $38: #(_CHILD)#  _WestA_2F - PBag: Island N of Tantari Desert
+SPELL  _THUNDER  PLACED!
+$0E. loc $1A: #(_KEY0102)#  _WestA_29 - North Castle Field Container Piece location
+$0F. loc $07: #(_HAMMER)#  _EastA_0A - PBag: Cave S of Nabooru
+SPELL  _HEAL  PLACED!
+$10. loc $06: #(_KEY0503)#  _EastA_26 - PBag: Forest tile W of Nabooru
+$11. loc $1D: #(_TROPHY)#  _WestA_2C - Tantari Desert Container Piece location
+SPELL  _FAIRY  PLACED!
+SKILL  '_STABDOWN'  PLACED!
+SKILL  '_STABUP'  PLACED!
+$12. loc $2E: #(_KEY0404)#  _DthMt_09 - Death Mtn Maze Container Piece location (MAGIC)
+$13. loc $50: #(_MIRROR)#  _TownA_68 - New Kasuto Quest Reward location
+SPELL  _ENIGMA  PLACED!
+$14. loc $1C: #(_KEY0604)#  _WestA_2B - PBag: Forest tile S of Tantari Desert
+$15. loc $30: #(_BOOTS)#  _DthMt_1A - Death Mtn Hole Container Piece location
+$16. loc $11: #(_KEY0505)#  _MazIs_03 - Maze Isl Hole Container Piece location
+$17. loc $0D: #(_BRACELET)#  _EastA_6B - Pendant Isl Container Piece location
+$18. loc $53: #(_KEY0603)#  _PalcA_00 - P1 Container Piece location
+$19. loc $39: #(_FLOWER)#  _WestA_44 - PBag: Sea Cave N end of Ruto Mtns
+SPELL  _REFLECT  PLACED!
+$1A. loc $8E: #(_KEY0406)#  _PalcF_01 - P6 Key 1
+$1B. loc $10: #(_RFAIRY)#  _MazIs_04 - CHILD location
+$1C. loc $3B: #(_KEY0101)#  _EastA_63 - Whale Isl Item location (BOOK)
+$1D. loc $71: #(_CROSS)#  _PalcD_01 - P4 Key 1
+SPELL  _JUMP  PLACED!
+SPELL  _FIRE  PLACED!
+$1E. loc $3A: #(_KEY0304)#  _EastA_20 - North Isl Container Piece location
+$1F. loc $1B: #(_BOOK)#  _WestA_29 - PBag: Secret tile above North Castle
+$20. loc $41: #(_KEY0605)#  _EastA_0C - PBag: Kasuto Swamp cave
+All items that could've given progression have been placed.
+$21. loc $36: #(_KEY0402)#  _WestA_54 - MEAT location
+$22. loc $0A: #(_KEY0405)#  _EastA_11 - PBag: Sea cave N of Darunia
+$23. loc $3C: #(_KEY0302)#  _WestA_FF - Ruto Mtn Container Piece location
+$24. loc $7F: #(_KEY0103)#  _PalcE_08 - P5 Key 2
+$25. loc $31: #(_KEY0204)#  _DthMt_15 - HAMMER location
+$26. loc $37: #(_KEY0504)#  _WestA_55 - PBag: Forest above Saria Lake
+$27. loc $43: #(_KEY0203)#  _EastA_2C - PBag: Secret forest tile NE of P6
+$28. loc $27: #(_KEY0601)#  _WestA_42 - PBag: North Castle vertical climb challenge
+$29. loc $33: #(_KEY0202)#  _DthMt_22 - Death Mtn 1up location
+$2A. loc $0B: #(_KEY0502)#  _EastA_1C - PBag: Secret field tile E Darunia Field
+$2B. loc $4B: #(_KEY0303)#  _TownA_6F - Mido Fairy Container Piece location
+$2C. loc $94: #(_ALLKEY)#  _PalcG_3A - Great Palace Item location (SKELETON KEY)
+++++ STEP: place ALL remaining items ++++
+$2D. loc $5E: #(_HEART0902)#  _PalcB_0E - P2 Key 3
+$2E. loc $62: #(_HEART0802)#  _PalcC_04 - PBag: P3 under blocks next to key
+$2F. loc $35: #(_HEART0502)#  _WestA_4D - PBag: West Saria River Waterfall
+$30. loc $0F: #(_MAGIC0601)#  _MazIs_0A - Shoals above P4
+$31. loc $2A: #(_MAGIC0903)#  _WestA_48 - PBag: Cave ruins under North Castle Lake
+$32. loc $7B: #(_MAGIC0402)#  _PalcE_0C - PBag: JUMP locked above elevator
+$33. loc $21: #(_HEART0403)#  _WestA_34 - Midoro Swamp Container Piece location
+$34. loc $84: #(_HEART0402)#  _PalcF_1A - PBag: P6 Bottom room of pit to boss
+$35. loc $82: #(_MAGIC0901)#  _PalcE_1D - P5 Key 5
+$36. loc $70: #(_MAGIC0602)#  _PalcD_0F - PBag: Pit room left of BOOTS
+$37. loc $60: #(_MAGIC0401)#  _PalcC_13 - P3 Container Piece location
+$38. loc $5A: #(_MAGIC0502)#  _PalcB_06 - P2 Item location
+$39. loc $72: #(_MAGIC0703)#  _PalcD_02 - P4 Key 2
+$3A. loc $23: #(_HEART0603)#  _WestA_37 - MIRROR location
+$3B. loc $9E: #(_MAGIC0702)#  _PalcG_3C - PBag: Next to fast travel
+$3C. loc $52: #(_MAGIC0701)#  _TownA_5C - Old Kasuto magic piece location
+$3D. loc $7D: #(_HEART0803)#  _PalcE_13 - PBag: Locked by upthrust and GLOVE 2
+$3E. loc $09: #(_HEART0901)#  _EastA_5C - PBag: Nabooru quest cave system 1 (right of well bottom)
+$3F. loc $4D: #(_MAGIC0501)#  _TownA_91 - Darunia Minigame Reward location
+$40. loc $9F: #(_HEART0601)#  _PalcG_42 - PBag: Dead end room below top right falling blocks room
+$41. loc $69: #(_MAGIC0803)#  _PalcC_07 - P3 Key 3
+$42. loc $5C: #(_HEART0701)#  _PalcB_03 - P2 Key 1
+$43. loc $89: #(_HEART0401)#  _PalcF_0C - PBag: Endless pit 3
+$44. loc $6D: #(_HEART0501)#  _PalcD_01 - PBag: 2 Doomknockers and a key
+$45. loc $45: #(_MAGIC0603)#  _EastA_15 - Kasuto-Lake shoals
+$46. loc $75: #(_HEART0702)#  _PalcD_11 - P4 Key 5
+$47. loc $8B: #(_HEART0602)#  _PalcF_13 - PBag: Falling key room
+$48. loc $6B: #(_MAGIC0802)#  _PalcD_10 - P4 Item location
+$49. loc $15: #(_MAGIC0503)#  _WestA_11 - Midoro Field Cave Container Piece location
+$4A. loc $83: #(_MAGIC0403)#  _PalcF_08 - P6 Item location
+$4B. loc $66: #(_HEART0801)#  _PalcC_0D - PBag: Room left of Rebonack
+$4C. loc $44: #(_MAGIC0902)#  _EastA_34 - Seashore-Desert Container-Piece location
+$4D. loc $32: #(_HEART0903)#  _DthMt_24 - Death Mtn Shoals Container Piece location
+$4E. loc $97: #(_MAGIC0801)#  _PalcG_29 - PBag: Room with 1up doll
+$4F. loc $7C: #(_HEART0703)#  _PalcE_12 - PBag: JUMP or STABUP locked on top of blocks
+$50. loc $51: #(_HEART0503)#  _TownA_88 - New Kasuto MAP item location
+$51. loc $79: #(_PBAGV1C)#  _PalcE_00 - PBag: P5 Entrance
+$52. loc $57: #(_PBAGV8B)#  _PalcA_03 - P1 Key 3
+$53. loc $8D: #(_SWORD)#  _PalcF_1C - PBag: Room below Kakusu room
+$54. loc $8A: #(_PBAGV41)#  _PalcF_12 - P6 Container Piece location
+$55. loc $25: #(_PBAGV28)#  _WestA_3C - PBag: Upper North Castle Hallway
+$56. loc $3D: #(_PBAGV9A)#  _WestA_F4 - PBag: N Ruto Mtn Ruins Plaforming Challenge
+$57. loc $74: #(_PBAGV2A)#  _PalcD_0A - P4 Key 4
+$58. loc $8F: #(_PBAGV97)#  _PalcF_09 - P6 Key 2
+$59. loc $9D: #(_MAP2)#  _PalcG_30 - PBag: Room below L7 room
+$5A. loc $99: #(_PBAGV58)#  _PalcG_0B - PBag: Room with 2 Fokkeru and a pit down under block bridge
+$5B. loc $9B: #(_PBAGV7A)#  _PalcG_2D - PBag: Pit down room to Thunderbird path 2
+$5C. loc $4C: #(_PBAGV84)#  _TownA_65 - PBag: FIRE spell room
+$5D. loc $2C: #(_PBAGV39)#  _TownA_5F - Bagu Item location (NOTE)
+$5E. loc $4E: #(_PBAGV9B)#  _TownA_6A - BRACELET location
+$5F. loc $78: #(_1UP03)#  _PalcE_1A - P5 Item location
+$60. loc $7E: #(_SHIELD)#  _PalcE_02 - P5 Key 1
+$61. loc $76: #(_PBAGV65)#  _PalcD_14 - P4 Key 6
+$62. loc $49: #(_PBAGV07)#  _TownA_89 - Nabooru MAP item location
+$63. loc $86: #(_PBAGV1B)#  _PalcF_02 - PBag: GLOVE and STABUP locked 1
+$64. loc $13: #(_PBAGV0C)#  _EastA_1F - VOD Container Piece location
+$65. loc $87: #(_PBAGV8C)#  _PalcF_06 - PBag: GLOVE locked 2
+$66. loc $4A: #(_PBAGV25)#  _TownA_6E - PBag: Nabooru Chimney PBag location
+$67. loc $58: #(_PBAGV27)#  _PalcB_00 - PBag: P2 entrance
+$68. loc $8C: #(_PBAGV99)#  _PalcF_17 - PBag: Under blocks with Mau Spawner
+$69. loc $64: #(_PBAGV4F)#  _PalcC_08 - PBag: Locked by upthrust
+$6A. loc $02: #(_PBAGV9F)#  _EastA_48 - Kakusu Reward Area; SWORD Location
+$6B. loc $3E: #(_PBAGV8D)#  _WestA_FE - PBag: N Ruto Mtn Ruins Rocky Alcove
+$6C. loc $6A: #(_PBAGV9C)#  _PalcC_0A - P3 Key 4
+$6D. loc $67: #(_1UP01)#  _PalcC_04 - P3 Key 1
+$6E. loc $7A: #(_PBAGV64)#  _PalcE_0B - PBag: Locked by upthrust and GLOVE 1
+$6F. loc $20: #(_PBAGV35)#  _WestA_33 - Moruge Swamp Container Piece location
+$70. loc $93: #(_MAP1)#  _PalcF_1F - P6 Key 6
+$71. loc $0C: #(_PBAGV05)#  _EastA_3A - PBag: Nabooru Bay secret just S of Maze Isl Bridge
+$72. loc $63: #(_PBAGV09)#  _PalcC_07 - PBag: Mau Spawner room
+$73. loc $24: #(_PBAGV63)#  _WestA_38 - Royal Cemetery Container Piece location
+$74. loc $61: #(_PENDANT)#  _PalcC_12 - P3 Item location
+$75. loc $2F: #(_PBAGV29)#  _DthMt_11 - Death Mtn Maze Container Piece location (HEART)
+$76. loc $6E: #(_PBAGV7D)#  _PalcD_04 - PBag: Room with 3 Stalfos and spiketraps
+$77. loc $34: #(_PBAGV08)#  _DthMt_30 - Boulder Circle Reward location (RING)
+$78. loc $65: #(_PBAGV17)#  _PalcC_0C - PBag: On blocks on top of pillar
+$79. loc $59: #(_PBAGV1F)#  _PalcB_15 - P2 Container Piece location
+$7A. loc $12: #(_PBAGV6F)#  _EastA_3F - PBag: Secret tile in VOD
+$7B. loc $77: #(_PBAGV16)#  _PalcE_0A - P5 Container Piece location
+$7C. loc $1F: #(_PBAGV6D)#  _WestA_2E - PBag: Forest tile E of Saria
+$7D. loc $17: #(_PBAGV4A)#  _WestA_1F - PBag: Secret tile SW of Royal Cemetery
+$7E. loc $3F: #(_PBAGV62)#  _WestA_FA - RescueFairy Location
+$7F. loc $46: #(_PBAGV43)#  _TownA_61 - JUMP spell room
+$80. loc $9C: #(_PBAGV01)#  _PalcG_2F - PBag: Location right of L7 room
+$81. loc $0E: #(_1UP04)#  _EastA_51 - Carock 2 location (PENDANT)
+$82. loc $9A: #(_MEAT)#  _PalcG_2D - PBag: L7 room left side
+$83. loc $47: #(_PBAGV3D)#  _TownA_90 - Target Minigame location
+$84. loc $92: #(_PBAGV87)#  _PalcF_17 - P6 Key 5
+$85. loc $28: #(_PBAGV6E)#  _WestA_45 - PBag: Island between Death Mtn and Royal Cemetery
+$86. loc $6F: #(_PBAGV79)#  _PalcD_0B - PBag: Room with blocks on top of pillars
+$87. loc $01: #(_PBAGV70)#  _EastA_4A - PBag: Kakusu Reward Area; Cave
+$88. loc $48: #(_PBAGV38)#  _TownA_63 - PBag: FAIRY spell room
+$89. loc $2B: #(_PBAGV89)#  _WestA_5A - FLOWER location
+$8A. loc $05: #(_PBAGV98)#  _EastA_21 - PBag: Secret desert tile S of P5
+$8B. loc $40: #(_PBAGV48)#  _EastA_16 - River Devil Lake Container Piece location
+$8C. loc $6C: #(_PBAGV88)#  _PalcD_09 - P4 Container Piece location
+$8D. loc $96: #(_RING)#  _PalcG_29 - Great Palace 1up location (2ND QUEST PBAG)
+$8E. loc $42: #(_PBAGV96)#  _EastA_33 - PBag: Secret tile Kasuto Swamp
+$8F. loc $88: #(_PBAGV7C)#  _PalcF_0A - PBag: Room with Atta
+$90. loc $4F: #(_PBAGV37)#  _TownA_6A - PBag: BRACELET room
+$91. loc $81: #(_PBAGV86)#  _PalcE_13 - P5 Key 4
+$92. loc $90: #(_PBAGV3E)#  _PalcF_0B - P6 Key 3
+$93. loc $98: #(_PBAGV42)#  _PalcG_04 - PBag: Dead end room right of 1st elevator
+$94. loc $04: #(_1UP02)#  _EastA_07 - P5 Sea Container Piece location
+$95. loc $80: #(_PBAGV7B)#  _PalcE_0F - P5 Key 3
+$96. loc $2D: #(_PBAGV14)#  _WestA_60 - Under Kings Tomb location (SHIELD)
+$97. loc $68: #(_PBAGV9D)#  _PalcC_06 - P3 Key 2
+$98. loc $85: #(_PBAGV66)#  _PalcF_01 - PBag: GLOVE locked 1
+$99. loc $73: #(_PBAGV85)#  _PalcD_07 - P4 Key 3
+$9A. loc $56: #(_PBAGV9E)#  _PalcA_02 - P1 Key 2
+$9B. loc $55: #(_PBAGV4C)#  _PalcA_01 - P1 Key 1
+$9C. loc $54: #(_PBAGV12)#  _PalcA_08 - P1 Item location
+$9D. loc $03: #(_PBAGV0A)#  _EastA_12 - Nabooru Bay Cave Container Piece location
+$9E. loc $95: #(_PBAGV06)#  _PalcG_29 - Great Palace 1up location
+$9F. loc $08: #(_PBAGV0B)#  _EastA_53 - PBag: Nabooru quest cave system 2 (above last big vertical drop)
+==========================================================
+------------------  QUEST-2  ------------------
+Rando_SEED Quest-2 $FFFFFCF6.  _SWORD, _SWORD, _SWORD, _SWORD, _SWORD, _SHIELD, _SWORD, _HAMMER, 
+--- ITEM LOCATION RANDO ---
+Remaining Locations COUNT $A2, Items $86, Keys $1C
+SPELL  _FAIRY  PLACED!
+$01. loc $5C: #(_KEY0103)#  _PalcA_03 - P1 Key 3
+++++ STEP: fewest items adding most progression ++++
+$02. loc $19: #(_BRACELET)#  _WestA_26 - South Parapa Container Piece location
+$03. loc $4C: #(_KEY0202)#  _TownA_90 - Target Minigame location
+$04. loc $20: #(_CANDLE)#  _WestA_33 - Moruge Swamp Container Piece location
+$05. loc $5A: #(_KEY0605)#  _PalcA_01 - P1 Key 1
+$06. loc $64: #(_NOTE)#  _PalcB_10 - P2 Key 4
+$07. loc $1C: #(_KEY0406)#  _WestA_2B - PBag: Forest tile S of Tantari Desert
+$08. loc $22: #(_RAFT)#  _WestA_36 - TROPHY location
+$09. loc $06: #(_KEY0304)#  _EastA_26 - PBag: Forest tile W of Nabooru
+++++ STEP: place progression items ++++
+$0A. loc $23: #(_MIRROR)#  _WestA_37 - MIRROR location
+SPELL  _JUMP  PLACED!
+SKILL  '_STABUP'  PLACED!
+$0B. loc $25: #(_KEY0504)#  _WestA_3C - PBag: Upper North Castle Hallway
+$0C. loc $3C: #(_FLUTE)#  _WestA_FF - Ruto Mtn Container Piece location
+$0D. loc $96: #(_PBAGV4A)#  _PalcF_13 - P6 Key 4 (falling key)
+$0E. loc $3F: #(_KEY0201)#  _WestA_FA - RescueFairy Location
+$0F. loc $27: #(_HAMMER)#  _WestA_42 - PBag: North Castle vertical climb challenge
+SPELL  _ENIGMA  PLACED!
+$10. loc $2B: #(_KEY0403)#  _WestA_5A - FLOWER location
+$11. loc $62: #(_TROPHY)#  _PalcB_09 - P2 Key 2
+SPELL  _THUNDER  PLACED!
+$12. loc $14: #(_KEY0101)#  _WestA_0D - PBag: Cave N of Midoro Swamp
+$13. loc $05: #(_RFAIRY)#  _EastA_21 - PBag: Secret desert tile S of P5
+$14. loc $90: #(_KEY0203)#  _PalcF_13 - PBag: Falling key room
+$15. loc $1F: #(_FLOWER)#  _WestA_2E - PBag: Forest tile E of Saria
+SPELL  _REFLECT  PLACED!
+$16. loc $30: #(_KEY0302)#  _DthMt_1A - Death Mtn Hole Container Piece location
+$17. loc $07: #(_BOOTS)#  _EastA_0A - PBag: Cave S of Nabooru
+$18. loc $03: #(_KEY0204)#  _EastA_12 - Nabooru Bay Cave Container Piece location
+$19. loc $86: #(_CROSS)#  _PalcE_13 - P5 Key 4
+SPELL  _HEAL  PLACED!
+SKILL  '_STABDOWN'  PLACED!
+$1A. loc $38: #(_KEY0405)#  _WestA_2F - PBag: Island N of Tantari Desert
+$1B. loc $46: #(_GLOVE)#  _EastA_76 - PBag: Raft ride in the sea
+SPELL  _SUMMON  PLACED!
+$1C. loc $47: #(_KEY0102)#  _EastA_90 - PBag: Dragmire shoals location
+$1D. loc $13: #(_MASK)#  _EastA_1F - VOD Container Piece location
+SPELL  _FIRE  PLACED!
+$1E. loc $36: #(_KEY0503)#  _WestA_54 - MEAT location
+$1F. loc $3A: #(_BOOK)#  _EastA_20 - North Isl Container Piece location
+$20. loc $39: #(_KEY0603)#  _WestA_44 - PBag: Sea Cave N end of Ruto Mtns
+All items that could've given progression have been placed.
+$21. loc $2A: #(_KEY0604)#  _WestA_48 - PBag: Cave ruins under North Castle Lake
+$22. loc $10: #(_KEY0303)#  _MazIs_04 - CHILD location
+$23. loc $35: #(_KEY0601)#  _WestA_4D - PBag: West Saria River Waterfall
+$24. loc $09: #(_KEY0404)#  _EastA_5C - PBag: Nabooru quest cave system 1 (right of well bottom)
+$25. loc $04: #(_KEY0402)#  _EastA_07 - P5 Sea Container Piece location
+$26. loc $54: #(_KEY0401)#  _TownA_6A - PBag: BRACELET room
+$27. loc $2C: #(_KEY0606)#  _TownA_5F - Bagu Item location (NOTE)
+$28. loc $3B: #(_KEY0501)#  _EastA_63 - Whale Isl Item location (BOOK)
+$29. loc $32: #(_KEY0505)#  _DthMt_24 - Death Mtn Shoals Container Piece location
+$2A. loc $40: #(_KEY0602)#  _EastA_16 - River Devil Lake Container Piece location
+$2B. loc $0F: #(_KEY0502)#  _MazIs_0A - Shoals above P4
+$2C. loc $0B: #(_KEY0301)#  _EastA_1C - PBag: Secret field tile E Darunia Field
+$2D. loc $99: #(_ALLKEY)#  _PalcG_3A - Great Palace Item location (SKELETON KEY)
+$2E. loc $33: #(_CHILD)#  _DthMt_22 - Death Mtn 1up location
+SPELL  _PROTECT  PLACED!
+++++ STEP: place ALL remaining items ++++
+$2F. loc $72: #(_HEART0703)#  _PalcD_01 - PBag: 2 Doomknockers and a key
+$30. loc $6F: #(_HEART0401)#  _PalcC_0A - P3 Key 4
+$31. loc $17: #(_MAGIC0902)#  _WestA_1F - PBag: Secret tile SW of Royal Cemetery
+$32. loc $4D: #(_HEART0501)#  _TownA_63 - PBag: FAIRY spell room
+$33. loc $61: #(_MAGIC0603)#  _PalcB_03 - P2 Key 1
+$34. loc $75: #(_MAGIC0502)#  _PalcD_0F - PBag: Pit room left of BOOTS
+$35. loc $9A: #(_HEART0902)#  _PalcG_29 - Great Palace 1up location
+$36. loc $73: #(_MAGIC0501)#  _PalcD_04 - PBag: Room with 3 Stalfos and spiketraps
+$37. loc $7F: #(_HEART0802)#  _PalcE_0B - PBag: Locked by upthrust and GLOVE 1
+$38. loc $98: #(_HEART0403)#  _PalcF_1F - P6 Key 6
+$39. loc $60: #(_HEART0601)#  _PalcB_16 - P2 1up location
+$3A. loc $78: #(_HEART0901)#  _PalcD_07 - P4 Key 3
+$3B. loc $92: #(_MAGIC0802)#  _PalcF_1C - PBag: Room below Kakusu room
+$3C. loc $66: #(_MAGIC0403)#  _PalcC_12 - P3 Item location
+$3D. loc $52: #(_HEART0603)#  _TownA_91 - Darunia Minigame Reward location
+$3E. loc $0E: #(_MAGIC0701)#  _EastA_51 - Carock 2 location (PENDANT)
+$3F. loc $84: #(_MAGIC0903)#  _PalcE_08 - P5 Key 2
+$40. loc $79: #(_MAGIC0602)#  _PalcD_0A - P4 Key 4
+$41. loc $83: #(_MAGIC0503)#  _PalcE_02 - P5 Key 1
+$42. loc $53: #(_MAGIC0702)#  _TownA_6A - BRACELET location
+$43. loc $4F: #(_HEART0502)#  _TownA_6E - PBag: Nabooru Chimney PBag location
+$44. loc $69: #(_HEART0702)#  _PalcC_08 - PBag: Locked by upthrust
+$45. loc $6A: #(_MAGIC0401)#  _PalcC_0C - PBag: On blocks on top of pillar
+$46. loc $0A: #(_HEART0803)#  _EastA_11 - PBag: Sea cave N of Darunia
+$47. loc $9D: #(_HEART0801)#  _PalcG_04 - PBag: Dead end room right of 1st elevator
+$48. loc $5B: #(_HEART0503)#  _PalcA_02 - P1 Key 2
+$49. loc $2E: #(_HEART0602)#  _DthMt_09 - Death Mtn Maze Container Piece location (MAGIC)
+$4A. loc $56: #(_MAGIC0402)#  _TownA_88 - New Kasuto MAP item location
+$4B. loc $5D: #(_HEART0903)#  _PalcB_00 - PBag: P2 entrance
+$4C. loc $76: #(_MAGIC0803)#  _PalcD_01 - P4 Key 1
+$4D. loc $74: #(_HEART0402)#  _PalcD_0B - PBag: Room with blocks on top of pillars
+$4E. loc $41: #(_MAGIC0601)#  _EastA_0C - PBag: Kasuto Swamp cave
+$4F. loc $81: #(_MAGIC0901)#  _PalcE_12 - PBag: JUMP or STABUP locked on top of blocks
+$50. loc $65: #(_MAGIC0703)#  _PalcC_13 - P3 Container Piece location
+$51. loc $87: #(_HEART0701)#  _PalcE_1D - P5 Key 5
+$52. loc $8B: #(_MAGIC0801)#  _PalcF_02 - PBag: GLOVE and STABUP locked 1
+$53. loc $31: #(_PBAGV12)#  _DthMt_15 - HAMMER location
+$54. loc $21: #(_PBAGV54)#  _WestA_34 - Midoro Swamp Container Piece location
+$55. loc $08: #(_PBAGV92)#  _EastA_53 - PBag: Nabooru quest cave system 2 (above last big vertical drop)
+$56. loc $1B: #(_PBAGV8A)#  _WestA_29 - PBag: Secret tile above North Castle
+$57. loc $37: #(_PBAGV7E)#  _WestA_55 - PBag: Forest above Saria Lake
+$58. loc $3E: #(_PBAGV6B)#  _WestA_FE - PBag: N Ruto Mtn Ruins Rocky Alcove
+$59. loc $91: #(_PBAGV01)#  _PalcF_17 - PBag: Under blocks with Mau Spawner
+$5A. loc $71: #(_PBAGV25)#  _PalcD_09 - P4 Container Piece location
+$5B. loc $8A: #(_PBAGV37)#  _PalcF_01 - PBag: GLOVE locked 1
+$5C. loc $82: #(_PBAGV1F)#  _PalcE_13 - PBag: Locked by upthrust and GLOVE 2
+$5D. loc $11: #(_PBAGV8D)#  _MazIs_03 - Maze Isl Hole Container Piece location
+$5E. loc $15: #(_PBAGV72)#  _WestA_11 - Midoro Field Cave Container Piece location
+$5F. loc $70: #(_PBAGV27)#  _PalcD_10 - P4 Item location
+$60. loc $7E: #(_PBAGVA0)#  _PalcE_00 - PBag: P5 Entrance
+$61. loc $2F: #(_PBAGV67)#  _DthMt_11 - Death Mtn Maze Container Piece location (HEART)
+$62. loc $12: #(_PBAGV74)#  _EastA_3F - PBag: Secret tile in VOD
+$63. loc $28: #(_PBAGVA4)#  _WestA_45 - PBag: Island between Death Mtn and Royal Cemetery
+$64. loc $68: #(_PBAGV43)#  _PalcC_07 - PBag: Mau Spawner room
+$65. loc $58: #(_PBAGV8C)#  _PalcA_00 - P1 Container Piece location
+$66. loc $3D: #(_PBAGVA2)#  _WestA_F4 - PBag: N Ruto Mtn Ruins Plaforming Challenge
+$67. loc $9F: #(_PBAGV9D)#  _PalcG_2D - PBag: L7 room left side
+$68. loc $45: #(_PBAGV06)#  _EastA_15 - Kasuto-Lake shoals
+$69. loc $6C: #(_PBAGV69)#  _PalcC_04 - P3 Key 1
+$6A. loc $18: #(_PBAGV28)#  _WestA_20 - Saria Bay Container Piece location
+$6B. loc $1E: #(_PBAGVA1)#  _WestA_2D - North Castle Cave Container Piece location
+$6C. loc $01: #(_PBAGV35)#  _EastA_4A - PBag: Kakusu Reward Area; Cave
+$6D. loc $9C: #(_PBAGV8B)#  _PalcG_29 - PBag: Room with 1up doll
+$6E. loc $8C: #(_MAP2)#  _PalcF_06 - PBag: GLOVE locked 2
+$6F. loc $77: #(_PBAGV9E)#  _PalcD_02 - P4 Key 2
+$70. loc $5F: #(_PBAGV80)#  _PalcB_06 - P2 Item location
+$71. loc $4E: #(_PBAGV46)#  _TownA_89 - Nabooru MAP item location
+$72. loc $16: #(_PBAGVA3)#  _WestA_1A - PBag: North Castle Lake west exit
+$73. loc $1A: #(_PBAGV16)#  _WestA_29 - North Castle Field Container Piece location
+$74. loc $94: #(_PBAGV42)#  _PalcF_09 - P6 Key 2
+$75. loc $A3: #(_PBAGV1B)#  _PalcG_3C - PBag: Next to fast travel
+$76. loc $42: #(_PENDANT)#  _EastA_33 - PBag: Secret tile Kasuto Swamp
+$77. loc $2D: #(_PBAGV14)#  _WestA_60 - Under Kings Tomb location (SHIELD)
+$78. loc $A2: #(_PBAGV29)#  _PalcG_30 - PBag: Room below L7 room
+$79. loc $80: #(_PBAGV51)#  _PalcE_0C - PBag: JUMP locked above elevator
+$7A. loc $5E: #(_PBAGV81)#  _PalcB_15 - P2 Container Piece location
+$7B. loc $1D: #(_PBAGV0A)#  _WestA_2C - Tantari Desert Container Piece location
+$7C. loc $24: #(_PBAGV0B)#  _WestA_38 - Royal Cemetery Container Piece location
+$7D. loc $93: #(_PBAGV9C)#  _PalcF_01 - P6 Key 1
+$7E. loc $55: #(_PBAGV09)#  _TownA_68 - New Kasuto Quest Reward location
+$7F. loc $51: #(_PBAGV3D)#  _TownA_65 - PBag: FIRE spell room
+$80. loc $6E: #(_PBAGV75)#  _PalcC_07 - P3 Key 3
+$81. loc $8E: #(_PBAGV6A)#  _PalcF_0C - PBag: Endless pit 3
+$82. loc $49: #(_PBAGV9B)#  _EastA_A8 - PBag: MASK room, bag 1
+$83. loc $29: #(_MEAT)#  _WestA_47 - PBag: Secret tile Midoro Swamp near P2
+$84. loc $26: #(_PBAGV08)#  _WestA_3F - Parapa Shore Container Piece location
+$85. loc $0C: #(_PBAGV9F)#  _EastA_3A - PBag: Nabooru Bay secret just S of Maze Isl Bridge
+$86. loc $A1: #(_PBAGV05)#  _PalcG_2F - PBag: Location right of L7 room
+$87. loc $A0: #(_PBAGV7F)#  _PalcG_2D - PBag: Pit down room to Thunderbird path 2
+$88. loc $9B: #(_PBAGV89)#  _PalcG_29 - Great Palace 1up location (2ND QUEST PBAG)
+$89. loc $7D: #(_PBAGV82)#  _PalcE_1A - P5 Item location
+$8A. loc $44: #(_PBAGV2A)#  _EastA_34 - Seashore-Desert Container-Piece location
+$8B. loc $89: #(_SWORD)#  _PalcF_1A - PBag: P6 Bottom room of pit to boss
+$8C. loc $57: #(_PBAGV3E)#  _TownA_5C - Old Kasuto magic piece location
+$8D. loc $48: #(_PBAGV5D)#  _EastA_A8 - MASK location
+$8E. loc $9E: #(_1UP01)#  _PalcG_0B - PBag: Room with 2 Fokkeru and a pit down under block bridge
+$8F. loc $63: #(_PBAGV38)#  _PalcB_0E - P2 Key 3
+$90. loc $A4: #(_PBAGV07)#  _PalcG_42 - PBag: Dead end room below top right falling blocks room
+$91. loc $7C: #(_PBAGV39)#  _PalcE_0A - P5 Container Piece location
+$92. loc $7A: #(_PBAGV90)#  _PalcD_11 - P4 Key 5
+$93. loc $8D: #(_PBAGV1C)#  _PalcF_0A - PBag: Room with Atta
+$94. loc $0D: #(_PBAGV91)#  _EastA_6B - Pendant Isl Container Piece location
+$95. loc $50: #(_PBAGV17)#  _TownA_6F - Mido Fairy Container Piece location
+$96. loc $85: #(_PBAGV68)#  _PalcE_0F - P5 Key 3
+$97. loc $02: #(_PBAGV4D)#  _EastA_48 - Kakusu Reward Area; SWORD Location
+$98. loc $4B: #(_1UP03)#  _TownA_61 - JUMP spell room
+$99. loc $34: #(_1UP02)#  _DthMt_30 - Boulder Circle Reward location (RING)
+$9A. loc $95: #(_PBAGV0C)#  _PalcF_0B - P6 Key 3
+$9B. loc $97: #(_PBAGV47)#  _PalcF_17 - P6 Key 5
+$9C. loc $6D: #(_PBAGV4F)#  _PalcC_06 - P3 Key 2
+$9D. loc $59: #(_PBAGV8E)#  _PalcA_08 - P1 Item location
+$9E. loc $8F: #(_SHIELD)#  _PalcF_12 - P6 Container Piece location
+$9F. loc $6B: #(_PBAGV73)#  _PalcC_0D - PBag: Room left of Rebonack
+$A0. loc $43: #(_PBAGV49)#  _EastA_2C - PBag: Secret forest tile NE of P6
+$A1. loc $88: #(_RING)#  _PalcF_08 - P6 Item location
+$A2. loc $67: #(_PBAGV41)#  _PalcC_04 - PBag: P3 under blocks next to key
+$A3. loc $4A: #(_MAP1)#  _EastA_A8 - PBag: MASK room, bag 2
+loc_num $7B did NOT get used! - P4 Key 6

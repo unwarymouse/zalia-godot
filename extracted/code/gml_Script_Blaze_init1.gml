@@ -1,0 +1,15 @@
+GameObjectB_init();
+HSPD_JUMP_DEF = 16;
+HSPD_JUMP_1 = 32;
+HSPD_JUMP_2 = 48;
+hspd_jump = HSPD_JUMP_DEF;
+VSPD_JUMP_1 = 229;
+VSPD_JUMP_2 = 208;
+vspd_jump = VSPD_JUMP_1;
+vspd_MAX = 112;
+DUR_DELAY_JUMP = 128;
+ANIM_SPEED = 4;
+DUR_FADE1 = 48;
+DRAW_CUE1 = (DUR_FADE1 >> 3) * 3;
+can_leave_kid = 0;
+size = 2;

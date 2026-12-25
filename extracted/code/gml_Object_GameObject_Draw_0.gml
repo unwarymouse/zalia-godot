@@ -1,0 +1,1 @@
+GameObject_draw(state);

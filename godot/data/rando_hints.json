@@ -1,0 +1,371 @@
+{
+ "_meta": {
+  "sources": [
+   "gml_Script_init_data_dialogue.gml (seed dks + vanilla _Hint marks)",
+   "godot/data/spawns.json (census walk, both branches)"
+  ],
+  "note": "census numbering = GM's (areas in load order, rooms by number); per-room scene ordinals authored-exact (asserted vs the Rando_is_qual_hint_location switch)"
+ },
+ "seed_dks": [
+  "00_0B_",
+  "00_0C_",
+  "00_0D_",
+  "00_0E_",
+  "00_0F_",
+  "00_12_",
+  "01_01_",
+  "01_02_",
+  "01_03_",
+  "01_04_",
+  "01_05_",
+  "01_06_",
+  "01_07_",
+  "01_08_",
+  "01_09_",
+  "01_0A_",
+  "01_0B_",
+  "01_0C_",
+  "01_0D_",
+  "01_0E_",
+  "01_0F_",
+  "01_11_",
+  "01_14_",
+  "01_15_",
+  "03_00_",
+  "03_01_",
+  "03_02_",
+  "03_03_",
+  "03_04_",
+  "03_05_",
+  "03_06_",
+  "03_07_",
+  "03_08_",
+  "03_09_",
+  "03_0A_",
+  "03_0B_",
+  "03_0C_",
+  "03_0D_",
+  "03_0E_"
+ ],
+ "vanilla_hint_marks": [
+  "00_0D_A",
+  "01_02_A",
+  "01_0E_A",
+  "01_11_A",
+  "01_12_A",
+  "01_15_A",
+  "03_00_A",
+  "03_01_A",
+  "03_08_A",
+  "03_0B_A",
+  "03_0C_A",
+  "03_0D_A"
+ ],
+ "hint_count": 38,
+ "hints": [
+  {
+   "num": 1,
+   "dk": "01_0C_",
+   "rm": "_WestA_24",
+   "rm_gm": "_WestA_24",
+   "scene_num": 1,
+   "area": "_Other"
+  },
+  {
+   "num": 2,
+   "dk": "00_0E_",
+   "rm": "_WestA_37",
+   "rm_gm": "_WestA_37",
+   "scene_num": 1,
+   "area": "_Other"
+  },
+  {
+   "num": 3,
+   "dk": "00_12_",
+   "rm": "_WestA_38",
+   "rm_gm": "_WestA_38",
+   "scene_num": 1,
+   "area": "_Other"
+  },
+  {
+   "num": 4,
+   "dk": "01_0D_",
+   "rm": "_EastA_6B",
+   "rm_gm": "_EastA_6B",
+   "scene_num": 1,
+   "area": "_Other"
+  },
+  {
+   "num": 5,
+   "dk": "01_02_",
+   "rm": "_TownA_1",
+   "rm_gm": "_TownA_01",
+   "scene_num": 1,
+   "area": "_Rauru"
+  },
+  {
+   "num": 6,
+   "dk": "03_0B_",
+   "rm": "_TownA_1",
+   "rm_gm": "_TownA_01",
+   "scene_num": 2,
+   "area": "_Rauru"
+  },
+  {
+   "num": 7,
+   "dk": "03_06_",
+   "rm": "_TownA_1",
+   "rm_gm": "_TownA_01",
+   "scene_num": 3,
+   "area": "_Rauru"
+  },
+  {
+   "num": 8,
+   "dk": "01_11_",
+   "rm": "_TownA_2",
+   "rm_gm": "_TownA_02",
+   "scene_num": 1,
+   "area": "_Rauru"
+  },
+  {
+   "num": 9,
+   "dk": "01_09_",
+   "rm": "_TownA_2",
+   "rm_gm": "_TownA_02",
+   "scene_num": 2,
+   "area": "_Rauru"
+  },
+  {
+   "num": 10,
+   "dk": "01_06_",
+   "rm": "_TownA_4",
+   "rm_gm": "_TownA_04",
+   "scene_num": 1,
+   "area": "_Ruto"
+  },
+  {
+   "num": 11,
+   "dk": "03_00_",
+   "rm": "_TownA_4",
+   "rm_gm": "_TownA_04",
+   "scene_num": 2,
+   "area": "_Ruto"
+  },
+  {
+   "num": 12,
+   "dk": "03_07_",
+   "rm": "_TownA_5",
+   "rm_gm": "_TownA_05",
+   "scene_num": 1,
+   "area": "_Ruto"
+  },
+  {
+   "num": 13,
+   "dk": "03_0C_",
+   "rm": "_TownA_7",
+   "rm_gm": "_TownA_07",
+   "scene_num": 1,
+   "area": "_Saria"
+  },
+  {
+   "num": 14,
+   "dk": "01_03_",
+   "rm": "_TownA_8",
+   "rm_gm": "_TownA_08",
+   "scene_num": 1,
+   "area": "_Saria"
+  },
+  {
+   "num": 15,
+   "dk": "03_08_",
+   "rm": "_TownA_9",
+   "rm_gm": "_TownA_09",
+   "scene_num": 1,
+   "area": "_Mido"
+  },
+  {
+   "num": 16,
+   "dk": "03_01_",
+   "rm": "_TownA_A",
+   "rm_gm": "_TownA_0A",
+   "scene_num": 1,
+   "area": "_Mido"
+  },
+  {
+   "num": 17,
+   "dk": "03_0D_",
+   "rm": "_TownA_B",
+   "rm_gm": "_TownA_0B",
+   "scene_num": 1,
+   "area": "_Mido"
+  },
+  {
+   "num": 18,
+   "dk": "03_09_",
+   "rm": "_TownA_C",
+   "rm_gm": "_TownA_0C",
+   "scene_num": 1,
+   "area": "_Nabooru"
+  },
+  {
+   "num": 19,
+   "dk": "01_07_",
+   "rm": "_TownA_C",
+   "rm_gm": "_TownA_0C",
+   "scene_num": 2,
+   "area": "_Nabooru"
+  },
+  {
+   "num": 20,
+   "dk": "03_02_",
+   "rm": "_TownA_D",
+   "rm_gm": "_TownA_0D",
+   "scene_num": 1,
+   "area": "_Nabooru"
+  },
+  {
+   "num": 21,
+   "dk": "01_01_",
+   "rm": "_TownA_E",
+   "rm_gm": "_TownA_0E",
+   "scene_num": 1,
+   "area": "_Nabooru"
+  },
+  {
+   "num": 22,
+   "dk": "01_04_",
+   "rm": "_TownA_F",
+   "rm_gm": "_TownA_0F",
+   "scene_num": 1,
+   "area": "_Darunia"
+  },
+  {
+   "num": 23,
+   "dk": "03_03_",
+   "rm": "_TownA_10",
+   "rm_gm": "_TownA_10",
+   "scene_num": 1,
+   "area": "_Darunia"
+  },
+  {
+   "num": 24,
+   "dk": "03_0E_",
+   "rm": "_TownA_11",
+   "rm_gm": "_TownA_11",
+   "scene_num": 1,
+   "area": "_Darunia"
+  },
+  {
+   "num": 25,
+   "dk": "01_08_",
+   "rm": "_TownA_12",
+   "rm_gm": "_TownA_12",
+   "scene_num": 1,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 26,
+   "dk": "03_05_",
+   "rm": "_TownA_12",
+   "rm_gm": "_TownA_12",
+   "scene_num": 2,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 27,
+   "dk": "03_0A_",
+   "rm": "_TownA_13",
+   "rm_gm": "_TownA_13",
+   "scene_num": 1,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 28,
+   "dk": "03_04_",
+   "rm": "_TownA_13",
+   "rm_gm": "_TownA_13",
+   "scene_num": 2,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 29,
+   "dk": "01_14_",
+   "rm": "_TownA_41",
+   "rm_gm": "_TownA_41",
+   "scene_num": 1,
+   "area": "_Rauru"
+  },
+  {
+   "num": 30,
+   "dk": "01_0A_",
+   "rm": "_TownA_42",
+   "rm_gm": "_TownA_42",
+   "scene_num": 1,
+   "area": "_Ruto"
+  },
+  {
+   "num": 31,
+   "dk": "00_0F_",
+   "rm": "_TownA_4A",
+   "rm_gm": "_TownA_4A",
+   "scene_num": 1,
+   "area": "_Darunia"
+  },
+  {
+   "num": 32,
+   "dk": "00_0C_",
+   "rm": "_TownA_4C",
+   "rm_gm": "_TownA_4C",
+   "scene_num": 1,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 33,
+   "dk": "01_0E_",
+   "rm": "_TownA_4E",
+   "rm_gm": "_TownA_4E",
+   "scene_num": 1,
+   "area": "_Old_Kasuto"
+  },
+  {
+   "num": 34,
+   "dk": "00_0D_",
+   "rm": "_TownA_4F",
+   "rm_gm": "_TownA_4F",
+   "scene_num": 1,
+   "area": "_Old_Kasuto"
+  },
+  {
+   "num": 35,
+   "dk": "01_05_",
+   "rm": "_TownA_50",
+   "rm_gm": "_TownA_50",
+   "scene_num": 1,
+   "area": "_Rauru"
+  },
+  {
+   "num": 36,
+   "dk": "01_0B_",
+   "rm": "_TownA_58",
+   "rm_gm": "_TownA_58",
+   "scene_num": 1,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 37,
+   "dk": "01_15_",
+   "rm": "_TownA_71",
+   "rm_gm": "_TownA_71",
+   "scene_num": 1,
+   "area": "_New_Kasuto"
+  },
+  {
+   "num": 38,
+   "dk": "01_0F_",
+   "rm": "_TownA_7C",
+   "rm_gm": "_TownA_7C",
+   "scene_num": 1,
+   "area": "_Darunia"
+  }
+ ]
+}

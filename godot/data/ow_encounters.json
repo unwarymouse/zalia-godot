@@ -1,0 +1,179 @@
+{
+ "biome_tiles": {
+  "_FIELD": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "_DESER": [
+   36,
+   37,
+   38,
+   213
+  ],
+  "_BEACH": [
+   64,
+   65,
+   66,
+   67
+  ],
+  "_FORES": [
+   48,
+   49,
+   50,
+   51
+  ],
+  "_SWAMP": [
+   56,
+   57,
+   58,
+   59
+  ],
+  "_CEMET": [
+   44,
+   45,
+   46,
+   47
+  ],
+  "_VOLCA": [
+   40
+  ],
+  "_PATH_": [
+   240,
+   212
+  ]
+ },
+ "params": {
+  "_FIELD": {
+   "cooldown": 32,
+   "chances": [
+    208,
+    176,
+    96,
+    0
+   ]
+  },
+  "_DESER": {
+   "cooldown": 24,
+   "chances": [
+    240,
+    208,
+    96,
+    0
+   ]
+  },
+  "_BEACH": {
+   "cooldown": 24,
+   "chances": [
+    240,
+    208,
+    96,
+    0
+   ]
+  },
+  "_FORES": {
+   "cooldown": 24,
+   "chances": [
+    224,
+    192,
+    96,
+    0
+   ]
+  },
+  "_SWAMP": {
+   "cooldown": 32,
+   "chances": [
+    240,
+    187,
+    80,
+    0
+   ]
+  },
+  "_CEMET": {
+   "cooldown": 9,
+   "chances": [
+    248,
+    215,
+    87,
+    0
+   ]
+  },
+  "_VOLCA": {
+   "cooldown": 3,
+   "chances": [
+    255,
+    215,
+    87,
+    0
+   ]
+  },
+  "_PATH_": {}
+ },
+ "rooms": {
+  "_Rm_FIELD_WestA_01": "_WestA_22",
+  "_Rm_FIELD_WestA_02": "_WestA_23",
+  "_Rm_DESER_WestA_01": "_WestA_1D",
+  "_Rm_DESER_WestA_02": "_WestA_1E",
+  "_Rm_BEACH_WestA_01": "_WestA_46",
+  "_Rm_BEACH_WestA_02": "_WestA_46",
+  "_Rm_FORES_WestA_01": "_WestA_27",
+  "_Rm_FORES_WestA_02": "_WestA_28",
+  "_Rm_SWAMP_WestA_01": "_WestA_30",
+  "_Rm_SWAMP_WestA_02": "_WestA_30",
+  "_Rm_CEMET_WestA_01": "_WestA_35",
+  "_Rm_CEMET_WestA_02": "_WestA_35",
+  "_Rm_VOLCA_WestA_01": "_EastA_3C",
+  "_Rm_VOLCA_WestA_02": "_EastA_3C",
+  "_Rm_PATH__WestA_01": "_WestA_39",
+  "_Rm_PATH__WestA_02": "_WestA_39",
+  "_Rm_FIELD_EastA_01": "_EastA_22",
+  "_Rm_FIELD_EastA_02": "_EastA_22",
+  "_Rm_FIELD_EastA_03": "_EastA_38",
+  "_Rm_FIELD_EastA_04": "_EastA_38",
+  "_Rm_DESER_EastA_01": "_EastA_1D",
+  "_Rm_DESER_EastA_02": "_EastA_1E",
+  "_Rm_DESER_EastA_03": "_EastA_1E",
+  "_Rm_DESER_EastA_04": "_EastA_1E",
+  "_Rm_BEACH_EastA_01": "_EastA_40",
+  "_Rm_BEACH_EastA_02": "_EastA_3D",
+  "_Rm_BEACH_EastA_03": "_EastA_3D",
+  "_Rm_BEACH_EastA_04": "_EastA_3D",
+  "_Rm_FORES_EastA_01": "_EastA_27",
+  "_Rm_FORES_EastA_02": "_EastA_28",
+  "_Rm_FORES_EastA_03": "_EastA_43",
+  "_Rm_FORES_EastA_04": "_EastA_44",
+  "_Rm_SWAMP_EastA_01": "_EastA_30",
+  "_Rm_SWAMP_EastA_02": "_EastA_30",
+  "_Rm_SWAMP_EastA_03": "_EastA_32",
+  "_Rm_SWAMP_EastA_04": "_EastA_45",
+  "_Rm_CEMET_EastA_01": "_EastA_35",
+  "_Rm_CEMET_EastA_02": "_EastA_35",
+  "_Rm_CEMET_EastA_03": "_EastA_35",
+  "_Rm_CEMET_EastA_04": "_EastA_35",
+  "_Rm_VOLCA_EastA_01": "_EastA_3C",
+  "_Rm_VOLCA_EastA_02": "_EastA_3C",
+  "_Rm_VOLCA_EastA_03": "_EastA_3C",
+  "_Rm_VOLCA_EastA_04": "_EastA_3C",
+  "_Rm_PATH__EastA_01": "_EastA_39",
+  "_Rm_PATH__EastA_02": "_EastA_39",
+  "_Rm_PATH__EastA_03": "_EastA_39",
+  "_Rm_PATH__EastA_04": "_EastA_39",
+  "_Rm_FIELD_DthMt_01": "_DthMt_32",
+  "_Rm_DESER_DthMt_01": "_DthMt_1D",
+  "_Rm_FORES_DthMt_01": "_DthMt_27",
+  "_Rm_CEMET_DthMt_01": "_DthMt_34",
+  "_Rm_VOLCA_DthMt_01": "_DthMt_33",
+  "_Rm_PATH__DthMt_01": "_DthMt_39",
+  "_Rm_BEACH_DthMt_01": "_WestA_46",
+  "_Rm_SWAMP_DthMt_01": "_WestA_30",
+  "_Rm_FIELD_MazIs_01": "_EastA_22",
+  "_Rm_DESER_MazIs_01": "_EastA_22",
+  "_Rm_BEACH_MazIs_01": "_EastA_40",
+  "_Rm_FORES_MazIs_01": "_EastA_27",
+  "_Rm_SWAMP_MazIs_01": "_EastA_30",
+  "_Rm_CEMET_MazIs_01": "_EastA_35",
+  "_Rm_VOLCA_MazIs_01": "_DthMt_33",
+  "_Rm_PATH__MazIs_01": "_DthMt_39"
+ }
+}

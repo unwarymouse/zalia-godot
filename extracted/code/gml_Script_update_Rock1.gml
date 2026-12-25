@@ -1,0 +1,1 @@
+Projectile_update_3a(despawn_offscreen_hor);

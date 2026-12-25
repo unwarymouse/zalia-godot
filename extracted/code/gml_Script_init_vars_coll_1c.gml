@@ -1,0 +1,10 @@
+SwordHB_can_draw = 0;
+SwordHB_color = 16711935;
+SwordHB_collidable = 0;
+SwordHB_xoff = 0;
+SwordHB_yoff = 0;
+SwordHB_w = 0;
+SwordHB_h = 0;
+SwordHB_x = 0;
+SwordHB_y = 0;
+SwordHB_r = 0;

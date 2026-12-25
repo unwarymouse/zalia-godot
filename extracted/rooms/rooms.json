@@ -1,0 +1,250 @@
+[
+  {
+    "Name": "rmB_Start_Wide",
+    "Caption": "",
+    "Width": 480,
+    "Height": 270,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4278190080,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "obj_start",
+        "X": 8,
+        "Y": 8,
+        "InstanceID": 100000,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_Start",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "obj_start",
+        "X": 8,
+        "Y": 8,
+        "InstanceID": 100001,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_Title",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4278190080,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_Death",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "DeathScreen",
+        "X": 32,
+        "Y": 32,
+        "InstanceID": 100002,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_FileSelect",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_NextLife",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "NextLifeScreen",
+        "X": 32,
+        "Y": 32,
+        "InstanceID": 100003,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_GameOver",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "GameOverScreen",
+        "X": 32,
+        "Y": 32,
+        "InstanceID": 100004,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmB_ContinueSave",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [
+      {
+        "Object": "ContinueSaveScreen",
+        "X": 32,
+        "Y": 32,
+        "InstanceID": 100005,
+        "ScaleX": 1,
+        "ScaleY": 1,
+        "Rotation": 0,
+        "Color": 4294967295,
+        "CreationCode": null
+      }
+    ],
+    "Tiles": []
+  },
+  {
+    "Name": "rmC_Overworld_A",
+    "Caption": "",
+    "Width": 256,
+    "Height": 240,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [],
+    "Tiles": []
+  },
+  {
+    "Name": "rmA_Action",
+    "Caption": "",
+    "Width": 256,
+    "Height": 224,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4290822336,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [],
+    "Tiles": []
+  },
+  {
+    "Name": "rmA_Action_Wide",
+    "Caption": "",
+    "Width": 480,
+    "Height": 270,
+    "Speed": 30,
+    "Persistent": false,
+    "BackgroundColor": 4278190080,
+    "DrawBackgroundColor": true,
+    "CreationCode": null,
+    "Flags": "ShowColor",
+    "Backgrounds": [],
+    "Views": [],
+    "Instances": [],
+    "Tiles": []
+  }
+]

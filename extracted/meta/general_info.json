@@ -1,0 +1,38 @@
+{
+  "FileName": "ZALiA",
+  "Name": "ZALiA",
+  "DisplayName": "ZALiA",
+  "GameID": 551240515,
+  "Version": "1.0.0.9999",
+  "DefaultWindow": {
+    "W": 480,
+    "H": 270
+  },
+  "IsYYC": false,
+  "Counts": {
+    "Sprites": 727,
+    "Backgrounds": 51,
+    "Sounds": 498,
+    "Objects": 313,
+    "Scripts": 1901,
+    "Rooms": 11,
+    "Code": 2066,
+    "Fonts": 0,
+    "Shaders": 8,
+    "Extensions": 1,
+    "TexturePages": 1
+  },
+  "RoomOrder": [
+    "rmB_Start_Wide",
+    "rmB_Start",
+    "rmB_Title",
+    "rmB_Death",
+    "rmB_FileSelect",
+    "rmB_NextLife",
+    "rmB_GameOver",
+    "rmB_ContinueSave",
+    "rmC_Overworld_A",
+    "rmA_Action",
+    "rmA_Action_Wide"
+  ]
+}

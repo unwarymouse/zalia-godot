@@ -1,0 +1,11 @@
+GO_sprite_init(368);
+GO_init_palidx(global.PI_MOB_BLU);
+vspd_adj = 2;
+counter = 32;
+facing_dir_spawn = 1;
+isHighAttack = 0;
+can_draw_catch_hb = 1;
+CATCH_W = 12;
+CATCH_H = 23;
+catchX = 0;
+catchY = 0;

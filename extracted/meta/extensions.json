@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "GMSched",
+    "ClassName": "",
+    "Files": [
+      {
+        "FileName": "gmsched.dll",
+        "Kind": "Dll",
+        "InitScript": "gmsched_init",
+        "Functions": [
+          "scheduler_resolution_set",
+          "scheduler_resolution_get",
+          "scheduler_resolution_get_min",
+          "scheduler_resolution_get_max",
+          "gmsched_init"
+        ]
+      }
+    ]
+  }
+]

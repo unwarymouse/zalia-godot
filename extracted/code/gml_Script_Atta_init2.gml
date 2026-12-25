@@ -1,0 +1,11 @@
+GO_init_palidx(global.PI_MOB_RED);
+DRAW_YOFF = 0;
+ds_list_set(dl_sprites, 1, 89);
+ds_list_set(dl_sprites, 0, 88);
+GO_set_sprite(id, ds_list_find_value(dl_sprites, 0));
+projectile_OBJ = 239;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+facing_dir = 1;
+DUR_COOLDOWN = 192;

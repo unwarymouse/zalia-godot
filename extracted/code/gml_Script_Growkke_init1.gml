@@ -1,0 +1,10 @@
+GameObjectB_init();
+LoseSegmentSound_NUM = 2;
+Segment_SPR1 = 0;
+Segment_SPR2 = 0;
+SEGMENT_MIN = 4;
+SEGMENT_MAX = 16;
+SEGMENT_CNT = irandom(SEGMENT_MAX - SEGMENT_MIN) + SEGMENT_MIN;
+Segment_CanDraw_cnt = SEGMENT_CNT;
+FLIP_DELAY1 = 256;
+FLIP_DELAY2 = 63;

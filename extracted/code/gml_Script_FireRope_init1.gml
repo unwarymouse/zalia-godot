@@ -1,0 +1,14 @@
+GameObjectB_init();
+SPR_A = 364;
+HostileFire_init_1(global.PI_MOB_ORG);
+FIREBALL_COUNT = 6;
+fireball_count = FIREBALL_COUNT;
+SPIN_DIR = 1;
+spin_dir = SPIN_DIR;
+REV_DUR = 6;
+rev_dur = REV_DUR;
+SPEED1 = 1;
+speed1 = SPEED1;
+ANGLE = 0;
+angle = ANGLE;
+rotation = 0;

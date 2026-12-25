@@ -1,0 +1,1 @@
+GameObjectMgr_Create();

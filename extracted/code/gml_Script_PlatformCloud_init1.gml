@@ -1,0 +1,10 @@
+Platform_init_1();
+GO_depth_init(-177);
+GO_init_palidx(global.PI_CLOUD_1);
+CLMS_MIN = 6;
+CLMS_MAX = g.rm_clms + CLMS_MIN;
+CLMS = CLMS_MIN;
+BODY_XOFF = 4;
+BODY_W = ((CLMS << 3) - abs(BODY_XOFF)) << 1;
+BodyHB_w = BODY_W;
+Cloud_SPR1 = 0;

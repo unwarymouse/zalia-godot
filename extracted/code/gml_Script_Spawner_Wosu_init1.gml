@@ -1,0 +1,1 @@
+GameObjectB_init();

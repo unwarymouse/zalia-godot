@@ -1,0 +1,7606 @@
+[
+  {
+    "Name": "d_l0__oo__0l_b",
+    "Code": "gml_Script_d_l0__oo__0l_b"
+  },
+  {
+    "Name": "scr_temp1",
+    "Code": "gml_Script_scr_temp1"
+  },
+  {
+    "Name": "scr_temp2",
+    "Code": "gml_Script_scr_temp2"
+  },
+  {
+    "Name": "scr_temp3",
+    "Code": "gml_Script_scr_temp3"
+  },
+  {
+    "Name": "scr_temp4",
+    "Code": "gml_Script_scr_temp4"
+  },
+  {
+    "Name": "obj_start_Create",
+    "Code": "gml_Script_obj_start_Create"
+  },
+  {
+    "Name": "obj_start_Step",
+    "Code": "gml_Script_obj_start_Step"
+  },
+  {
+    "Name": "Input_Game_End",
+    "Code": "gml_Script_Input_Game_End"
+  },
+  {
+    "Name": "Input_Create",
+    "Code": "gml_Script_Input_Create"
+  },
+  {
+    "Name": "Input_Room_Start",
+    "Code": "gml_Script_Input_Room_Start"
+  },
+  {
+    "Name": "Input_System",
+    "Code": "gml_Script_Input_System"
+  },
+  {
+    "Name": "Input_update1",
+    "Code": "gml_Script_Input_update1"
+  },
+  {
+    "Name": "Input_update2",
+    "Code": "gml_Script_Input_update2"
+  },
+  {
+    "Name": "Input_update2a",
+    "Code": "gml_Script_Input_update2a"
+  },
+  {
+    "Name": "Input_update2b",
+    "Code": "gml_Script_Input_update2b"
+  },
+  {
+    "Name": "Input_update2c",
+    "Code": "gml_Script_Input_update2c"
+  },
+  {
+    "Name": "Input_update2d",
+    "Code": "gml_Script_Input_update2d"
+  },
+  {
+    "Name": "update_app_pause",
+    "Code": "gml_Script_update_app_pause"
+  },
+  {
+    "Name": "Input_GameTesting",
+    "Code": "gml_Script_Input_GameTesting"
+  },
+  {
+    "Name": "gamepad_set_default",
+    "Code": "gml_Script_gamepad_set_default"
+  },
+  {
+    "Name": "Audio_Create",
+    "Code": "gml_Script_Audio_Create"
+  },
+  {
+    "Name": "Audio_Room_Start",
+    "Code": "gml_Script_Audio_Room_Start"
+  },
+  {
+    "Name": "Audio_Game_End",
+    "Code": "gml_Script_Audio_Game_End"
+  },
+  {
+    "Name": "aud_play_combo1",
+    "Code": "gml_Script_aud_play_combo1"
+  },
+  {
+    "Name": "aud_play_fairy1",
+    "Code": "gml_Script_aud_play_fairy1"
+  },
+  {
+    "Name": "aud_play_fire",
+    "Code": "gml_Script_aud_play_fire"
+  },
+  {
+    "Name": "aud_play_AdvanceDialogue",
+    "Code": "gml_Script_aud_play_AdvanceDialogue"
+  },
+  {
+    "Name": "add_sound_data",
+    "Code": "gml_Script_add_sound_data"
+  },
+  {
+    "Name": "Audio_update",
+    "Code": "gml_Script_Audio_update"
+  },
+  {
+    "Name": "Audio_update_1",
+    "Code": "gml_Script_Audio_update_1"
+  },
+  {
+    "Name": "Audio_update_2",
+    "Code": "gml_Script_Audio_update_2"
+  },
+  {
+    "Name": "update_low_hp_sound",
+    "Code": "gml_Script_update_low_hp_sound"
+  },
+  {
+    "Name": "aud_play_sound",
+    "Code": "gml_Script_aud_play_sound"
+  },
+  {
+    "Name": "aud_toggle_mus",
+    "Code": "gml_Script_aud_toggle_mus"
+  },
+  {
+    "Name": "aud_toggle_snd",
+    "Code": "gml_Script_aud_toggle_snd"
+  },
+  {
+    "Name": "sound_is_audio_group",
+    "Code": "gml_Script_sound_is_audio_group"
+  },
+  {
+    "Name": "get_audio_theme_track",
+    "Code": "gml_Script_get_audio_theme_track"
+  },
+  {
+    "Name": "get_audio_theme_track_intro",
+    "Code": "gml_Script_get_audio_theme_track_intro"
+  },
+  {
+    "Name": "get_audio_theme_track_random",
+    "Code": "gml_Script_get_audio_theme_track_random"
+  },
+  {
+    "Name": "get_audio_set_by_theme",
+    "Code": "gml_Script_get_audio_set_by_theme"
+  },
+  {
+    "Name": "g_Create",
+    "Code": "gml_Script_g_Create"
+  },
+  {
+    "Name": "g_Room_Start",
+    "Code": "gml_Script_g_Room_Start"
+  },
+  {
+    "Name": "g_Room_Start_1",
+    "Code": "gml_Script_g_Room_Start_1"
+  },
+  {
+    "Name": "g_Room_Start_1a",
+    "Code": "gml_Script_g_Room_Start_1a"
+  },
+  {
+    "Name": "g_Room_Start_1b",
+    "Code": "gml_Script_g_Room_Start_1b"
+  },
+  {
+    "Name": "g_Room_Start_1c",
+    "Code": "gml_Script_g_Room_Start_1c"
+  },
+  {
+    "Name": "g_Room_Start_1d",
+    "Code": "gml_Script_g_Room_Start_1d"
+  },
+  {
+    "Name": "g_Room_Start_2",
+    "Code": "gml_Script_g_Room_Start_2"
+  },
+  {
+    "Name": "g_Room_End",
+    "Code": "gml_Script_g_Room_End"
+  },
+  {
+    "Name": "g_Game_End",
+    "Code": "gml_Script_g_Game_End"
+  },
+  {
+    "Name": "g_Step",
+    "Code": "gml_Script_g_Step"
+  },
+  {
+    "Name": "g_Step_A1",
+    "Code": "gml_Script_g_Step_A1"
+  },
+  {
+    "Name": "g_Step_A2",
+    "Code": "gml_Script_g_Step_A2"
+  },
+  {
+    "Name": "g_Step_B1",
+    "Code": "gml_Script_g_Step_B1"
+  },
+  {
+    "Name": "g_Draw",
+    "Code": "gml_Script_g_Draw"
+  },
+  {
+    "Name": "g_create_sprites",
+    "Code": "gml_Script_g_create_sprites"
+  },
+  {
+    "Name": "init_mod_control_props",
+    "Code": "gml_Script_init_mod_control_props"
+  },
+  {
+    "Name": "init_body_hb_data",
+    "Code": "gml_Script_init_body_hb_data"
+  },
+  {
+    "Name": "init_shield_hb_data",
+    "Code": "gml_Script_init_shield_hb_data"
+  },
+  {
+    "Name": "init_cs_points_data",
+    "Code": "gml_Script_init_cs_points_data"
+  },
+  {
+    "Name": "data_stat_damage",
+    "Code": "gml_Script_data_stat_damage"
+  },
+  {
+    "Name": "init_data_hp",
+    "Code": "gml_Script_init_data_hp"
+  },
+  {
+    "Name": "init_data_xp",
+    "Code": "gml_Script_init_data_xp"
+  },
+  {
+    "Name": "init_data_town_1a",
+    "Code": "gml_Script_init_data_town_1a"
+  },
+  {
+    "Name": "init_data_spells_1a",
+    "Code": "gml_Script_init_data_spells_1a"
+  },
+  {
+    "Name": "init_data_items",
+    "Code": "gml_Script_init_data_items"
+  },
+  {
+    "Name": "init_data_dialogue",
+    "Code": "gml_Script_init_data_dialogue"
+  },
+  {
+    "Name": "NPC_data_init",
+    "Code": "gml_Script_NPC_data_init"
+  },
+  {
+    "Name": "update_change_room",
+    "Code": "gml_Script_update_change_room"
+  },
+  {
+    "Name": "update_change_room_1a",
+    "Code": "gml_Script_update_change_room_1a"
+  },
+  {
+    "Name": "update_out_of_bounds_fail_safe",
+    "Code": "gml_Script_update_out_of_bounds_fail_safe"
+  },
+  {
+    "Name": "update_game_timers",
+    "Code": "gml_Script_update_game_timers"
+  },
+  {
+    "Name": "update_og_rand",
+    "Code": "gml_Script_update_og_rand"
+  },
+  {
+    "Name": "update_cast_spell",
+    "Code": "gml_Script_update_cast_spell"
+  },
+  {
+    "Name": "cast_spell",
+    "Code": "gml_Script_cast_spell"
+  },
+  {
+    "Name": "update_spell_effects",
+    "Code": "gml_Script_update_spell_effects"
+  },
+  {
+    "Name": "get_spell_cost",
+    "Code": "gml_Script_get_spell_cost"
+  },
+  {
+    "Name": "spell_last_used",
+    "Code": "gml_Script_spell_last_used"
+  },
+  {
+    "Name": "update_tile_anims",
+    "Code": "gml_Script_update_tile_anims"
+  },
+  {
+    "Name": "update_Platforms",
+    "Code": "gml_Script_update_Platforms"
+  },
+  {
+    "Name": "Overworld_Create",
+    "Code": "gml_Script_Overworld_Create"
+  },
+  {
+    "Name": "Overworld_Room_Start",
+    "Code": "gml_Script_Overworld_Room_Start"
+  },
+  {
+    "Name": "Overworld_Step",
+    "Code": "gml_Script_Overworld_Step"
+  },
+  {
+    "Name": "Overworld_enc_spawn_update",
+    "Code": "gml_Script_Overworld_enc_spawn_update"
+  },
+  {
+    "Name": "Overworld_enc_inst_update",
+    "Code": "gml_Script_Overworld_enc_inst_update"
+  },
+  {
+    "Name": "Overworld_udp",
+    "Code": "gml_Script_Overworld_udp"
+  },
+  {
+    "Name": "Overworld_Draw",
+    "Code": "gml_Script_Overworld_Draw"
+  },
+  {
+    "Name": "Overworld_Game_End",
+    "Code": "gml_Script_Overworld_Game_End"
+  },
+  {
+    "Name": "Overworld_init_data",
+    "Code": "gml_Script_Overworld_init_data"
+  },
+  {
+    "Name": "Overworld_init_data_1",
+    "Code": "gml_Script_Overworld_init_data_1"
+  },
+  {
+    "Name": "Overworld_init_data_1a",
+    "Code": "gml_Script_Overworld_init_data_1a"
+  },
+  {
+    "Name": "Overworld_init_data_2",
+    "Code": "gml_Script_Overworld_init_data_2"
+  },
+  {
+    "Name": "Overworld_init_data_biome",
+    "Code": "gml_Script_Overworld_init_data_biome"
+  },
+  {
+    "Name": "Overworld_init_data_encounter1",
+    "Code": "gml_Script_Overworld_init_data_encounter1"
+  },
+  {
+    "Name": "Overworld_init_data_anarkhya",
+    "Code": "gml_Script_Overworld_init_data_anarkhya"
+  },
+  {
+    "Name": "ow_pc_xy",
+    "Code": "gml_Script_ow_pc_xy"
+  },
+  {
+    "Name": "is_exiting_ow",
+    "Code": "gml_Script_is_exiting_ow"
+  },
+  {
+    "Name": "area_is_ow",
+    "Code": "gml_Script_area_is_ow"
+  },
+  {
+    "Name": "Overworld_refresh_tiles",
+    "Code": "gml_Script_Overworld_refresh_tiles"
+  },
+  {
+    "Name": "Overworld_tile_change_1a",
+    "Code": "gml_Script_Overworld_tile_change_1a"
+  },
+  {
+    "Name": "Overworld_tile_change_2a",
+    "Code": "gml_Script_Overworld_tile_change_2a"
+  },
+  {
+    "Name": "Overworld_tile_change_3",
+    "Code": "gml_Script_Overworld_tile_change_3"
+  },
+  {
+    "Name": "WaterSparkle_refresh",
+    "Code": "gml_Script_WaterSparkle_refresh"
+  },
+  {
+    "Name": "WaterSparkle_get_new_rc",
+    "Code": "gml_Script_WaterSparkle_get_new_rc"
+  },
+  {
+    "Name": "Overworld_Draw_BootsTileHint",
+    "Code": "gml_Script_Overworld_Draw_BootsTileHint"
+  },
+  {
+    "Name": "rm_data_init_West_A",
+    "Code": "gml_Script_rm_data_init_West_A"
+  },
+  {
+    "Name": "rm_data_init_East_A",
+    "Code": "gml_Script_rm_data_init_East_A"
+  },
+  {
+    "Name": "rm_data_init_DthMt_A",
+    "Code": "gml_Script_rm_data_init_DthMt_A"
+  },
+  {
+    "Name": "rm_data_init_MazIs_A",
+    "Code": "gml_Script_rm_data_init_MazIs_A"
+  },
+  {
+    "Name": "rm_data_init_MazIs_A_1",
+    "Code": "gml_Script_rm_data_init_MazIs_A_1"
+  },
+  {
+    "Name": "rm_data_init_MazIs_A_2",
+    "Code": "gml_Script_rm_data_init_MazIs_A_2"
+  },
+  {
+    "Name": "rm_data_init_Palc_A",
+    "Code": "gml_Script_rm_data_init_Palc_A"
+  },
+  {
+    "Name": "rm_data_init_Palc_B",
+    "Code": "gml_Script_rm_data_init_Palc_B"
+  },
+  {
+    "Name": "rm_data_init_Palc_C",
+    "Code": "gml_Script_rm_data_init_Palc_C"
+  },
+  {
+    "Name": "rm_data_init_Palc_D",
+    "Code": "gml_Script_rm_data_init_Palc_D"
+  },
+  {
+    "Name": "rm_data_init_Palc_E",
+    "Code": "gml_Script_rm_data_init_Palc_E"
+  },
+  {
+    "Name": "rm_data_init_Palc_F",
+    "Code": "gml_Script_rm_data_init_Palc_F"
+  },
+  {
+    "Name": "rm_data_init_Palc_G",
+    "Code": "gml_Script_rm_data_init_Palc_G"
+  },
+  {
+    "Name": "rm_data_init_Palc_H",
+    "Code": "gml_Script_rm_data_init_Palc_H"
+  },
+  {
+    "Name": "rm_data_init_Town_A",
+    "Code": "gml_Script_rm_data_init_Town_A"
+  },
+  {
+    "Name": "rm_data_init_Town_B",
+    "Code": "gml_Script_rm_data_init_Town_B"
+  },
+  {
+    "Name": "RoomData_Create",
+    "Code": "gml_Script_RoomData_Create"
+  },
+  {
+    "Name": "RoomData_Create_1a",
+    "Code": "gml_Script_RoomData_Create_1a"
+  },
+  {
+    "Name": "RoomData_Create_2a",
+    "Code": "gml_Script_RoomData_Create_2a"
+  },
+  {
+    "Name": "RoomData_Create_3",
+    "Code": "gml_Script_RoomData_Create_3"
+  },
+  {
+    "Name": "set_rm_data",
+    "Code": "gml_Script_set_rm_data"
+  },
+  {
+    "Name": "set_rm_data_1a",
+    "Code": "gml_Script_set_rm_data_1a"
+  },
+  {
+    "Name": "set_rm_data_2",
+    "Code": "gml_Script_set_rm_data_2"
+  },
+  {
+    "Name": "data_exit",
+    "Code": "gml_Script_data_exit"
+  },
+  {
+    "Name": "data_spawn",
+    "Code": "gml_Script_data_spawn"
+  },
+  {
+    "Name": "data_spawn_2a",
+    "Code": "gml_Script_data_spawn_2a"
+  },
+  {
+    "Name": "data_spawn_3a",
+    "Code": "gml_Script_data_spawn_3a"
+  },
+  {
+    "Name": "data_Elev",
+    "Code": "gml_Script_data_Elev"
+  },
+  {
+    "Name": "data_pit",
+    "Code": "gml_Script_data_pit"
+  },
+  {
+    "Name": "data_spin_trap",
+    "Code": "gml_Script_data_spin_trap"
+  },
+  {
+    "Name": "data_TogglingPathDirectionA",
+    "Code": "gml_Script_data_TogglingPathDirectionA"
+  },
+  {
+    "Name": "data_Platform",
+    "Code": "gml_Script_data_Platform"
+  },
+  {
+    "Name": "data_spawn_cutscene",
+    "Code": "gml_Script_data_spawn_cutscene"
+  },
+  {
+    "Name": "data_dungeon_2",
+    "Code": "gml_Script_data_dungeon_2"
+  },
+  {
+    "Name": "data_dungeon_2a",
+    "Code": "gml_Script_data_dungeon_2a"
+  },
+  {
+    "Name": "data_scene_rando",
+    "Code": "gml_Script_data_scene_rando"
+  },
+  {
+    "Name": "data_path_conditions",
+    "Code": "gml_Script_data_path_conditions"
+  },
+  {
+    "Name": "rm_get_file_data",
+    "Code": "gml_Script_rm_get_file_data"
+  },
+  {
+    "Name": "rm_get_wh",
+    "Code": "gml_Script_rm_get_wh"
+  },
+  {
+    "Name": "rm_is_bottom_page_locked",
+    "Code": "gml_Script_rm_is_bottom_page_locked"
+  },
+  {
+    "Name": "room_is_type",
+    "Code": "gml_Script_room_is_type"
+  },
+  {
+    "Name": "get_scene_tile_file_name",
+    "Code": "gml_Script_get_scene_tile_file_name"
+  },
+  {
+    "Name": "get_dk_dungeon_entrance",
+    "Code": "gml_Script_get_dk_dungeon_entrance"
+  },
+  {
+    "Name": "get_dungeon_num",
+    "Code": "gml_Script_get_dungeon_num"
+  },
+  {
+    "Name": "area_is_dungeon",
+    "Code": "gml_Script_area_is_dungeon"
+  },
+  {
+    "Name": "get_town_num",
+    "Code": "gml_Script_get_town_num"
+  },
+  {
+    "Name": "area_is_town",
+    "Code": "gml_Script_area_is_town"
+  },
+  {
+    "Name": "rm_get_encounter_types",
+    "Code": "gml_Script_rm_get_encounter_types"
+  },
+  {
+    "Name": "is_safe_encounter_rm",
+    "Code": "gml_Script_is_safe_encounter_rm"
+  },
+  {
+    "Name": "is_exiting_rm",
+    "Code": "gml_Script_is_exiting_rm"
+  },
+  {
+    "Name": "rm_restart",
+    "Code": "gml_Script_rm_restart"
+  },
+  {
+    "Name": "update_game_window_1a",
+    "Code": "gml_Script_update_game_window_1a"
+  },
+  {
+    "Name": "update_view_1",
+    "Code": "gml_Script_update_view_1"
+  },
+  {
+    "Name": "update_view_1a",
+    "Code": "gml_Script_update_view_1a"
+  },
+  {
+    "Name": "ViewCatchUp_init",
+    "Code": "gml_Script_ViewCatchUp_init"
+  },
+  {
+    "Name": "rm_set_cam_1a",
+    "Code": "gml_Script_rm_set_cam_1a"
+  },
+  {
+    "Name": "room_set_view_",
+    "Code": "gml_Script_room_set_view_"
+  },
+  {
+    "Name": "set_camera_xy",
+    "Code": "gml_Script_set_camera_xy"
+  },
+  {
+    "Name": "set_view_xy_on_pc",
+    "Code": "gml_Script_set_view_xy_on_pc"
+  },
+  {
+    "Name": "update_view_og",
+    "Code": "gml_Script_update_view_og"
+  },
+  {
+    "Name": "viewXL",
+    "Code": "gml_Script_viewXL"
+  },
+  {
+    "Name": "viewXR",
+    "Code": "gml_Script_viewXR"
+  },
+  {
+    "Name": "viewXC",
+    "Code": "gml_Script_viewXC"
+  },
+  {
+    "Name": "viewYT",
+    "Code": "gml_Script_viewYT"
+  },
+  {
+    "Name": "viewYB",
+    "Code": "gml_Script_viewYB"
+  },
+  {
+    "Name": "viewYC",
+    "Code": "gml_Script_viewYC"
+  },
+  {
+    "Name": "viewW",
+    "Code": "gml_Script_viewW"
+  },
+  {
+    "Name": "viewH",
+    "Code": "gml_Script_viewH"
+  },
+  {
+    "Name": "viewW_",
+    "Code": "gml_Script_viewW_"
+  },
+  {
+    "Name": "viewH_",
+    "Code": "gml_Script_viewH_"
+  },
+  {
+    "Name": "cam_xl_min",
+    "Code": "gml_Script_cam_xl_min"
+  },
+  {
+    "Name": "cam_xl_max",
+    "Code": "gml_Script_cam_xl_max"
+  },
+  {
+    "Name": "cam_xr_min",
+    "Code": "gml_Script_cam_xr_min"
+  },
+  {
+    "Name": "cam_xr_max",
+    "Code": "gml_Script_cam_xr_max"
+  },
+  {
+    "Name": "cam_xl_range",
+    "Code": "gml_Script_cam_xl_range"
+  },
+  {
+    "Name": "cam_x_range",
+    "Code": "gml_Script_cam_x_range"
+  },
+  {
+    "Name": "cam_yt_min",
+    "Code": "gml_Script_cam_yt_min"
+  },
+  {
+    "Name": "cam_yt_max",
+    "Code": "gml_Script_cam_yt_max"
+  },
+  {
+    "Name": "cam_yb_min",
+    "Code": "gml_Script_cam_yb_min"
+  },
+  {
+    "Name": "cam_yb_max",
+    "Code": "gml_Script_cam_yb_max"
+  },
+  {
+    "Name": "cam_yt_range",
+    "Code": "gml_Script_cam_yt_range"
+  },
+  {
+    "Name": "cam_y_range",
+    "Code": "gml_Script_cam_y_range"
+  },
+  {
+    "Name": "window_set_position_",
+    "Code": "gml_Script_window_set_position_"
+  },
+  {
+    "Name": "window_set_scale",
+    "Code": "gml_Script_window_set_scale"
+  },
+  {
+    "Name": "window_get_scale",
+    "Code": "gml_Script_window_get_scale"
+  },
+  {
+    "Name": "draw_view_og_outline",
+    "Code": "gml_Script_draw_view_og_outline"
+  },
+  {
+    "Name": "CamZoom_test1",
+    "Code": "gml_Script_CamZoom_test1"
+  },
+  {
+    "Name": "scene_enter_add_tiles",
+    "Code": "gml_Script_scene_enter_add_tiles"
+  },
+  {
+    "Name": "tile_data_init",
+    "Code": "gml_Script_tile_data_init"
+  },
+  {
+    "Name": "tile_data_init_1",
+    "Code": "gml_Script_tile_data_init_1"
+  },
+  {
+    "Name": "init_tile_layer_data",
+    "Code": "gml_Script_init_tile_layer_data"
+  },
+  {
+    "Name": "tile_add_",
+    "Code": "gml_Script_tile_add_"
+  },
+  {
+    "Name": "tile_add_2a",
+    "Code": "gml_Script_tile_add_2a"
+  },
+  {
+    "Name": "tile_delete_",
+    "Code": "gml_Script_tile_delete_"
+  },
+  {
+    "Name": "tile_layer_delete_",
+    "Code": "gml_Script_tile_layer_delete_"
+  },
+  {
+    "Name": "tile_layer_get_tsrc",
+    "Code": "gml_Script_tile_layer_get_tsrc"
+  },
+  {
+    "Name": "tile_find_depth_by_tsrc",
+    "Code": "gml_Script_tile_find_depth_by_tsrc"
+  },
+  {
+    "Name": "tile_change_1a",
+    "Code": "gml_Script_tile_change_1a"
+  },
+  {
+    "Name": "tile_change_2a",
+    "Code": "gml_Script_tile_change_2a"
+  },
+  {
+    "Name": "tile_change_3a",
+    "Code": "gml_Script_tile_change_3a"
+  },
+  {
+    "Name": "tile_anims_upadate_1a",
+    "Code": "gml_Script_tile_anims_upadate_1a"
+  },
+  {
+    "Name": "tile_anim_change_frame",
+    "Code": "gml_Script_tile_anim_change_frame"
+  },
+  {
+    "Name": "tile_hidden_update_1a",
+    "Code": "gml_Script_tile_hidden_update_1a"
+  },
+  {
+    "Name": "tile_hidden_update_1b",
+    "Code": "gml_Script_tile_hidden_update_1b"
+  },
+  {
+    "Name": "tile_hidden_update_2a",
+    "Code": "gml_Script_tile_hidden_update_2a"
+  },
+  {
+    "Name": "tile_visibility",
+    "Code": "gml_Script_tile_visibility"
+  },
+  {
+    "Name": "tile_delete_all",
+    "Code": "gml_Script_tile_delete_all"
+  },
+  {
+    "Name": "break_block",
+    "Code": "gml_Script_break_block"
+  },
+  {
+    "Name": "get_scene_ts_data",
+    "Code": "gml_Script_get_scene_ts_data"
+  },
+  {
+    "Name": "update_non_empty_tiles_data",
+    "Code": "gml_Script_update_non_empty_tiles_data"
+  },
+  {
+    "Name": "spr_x_at_x",
+    "Code": "gml_Script_spr_x_at_x"
+  },
+  {
+    "Name": "spr_y_at_y",
+    "Code": "gml_Script_spr_y_at_y"
+  },
+  {
+    "Name": "set_background_color",
+    "Code": "gml_Script_set_background_color"
+  },
+  {
+    "Name": "sprite_create_with_tiles",
+    "Code": "gml_Script_sprite_create_with_tiles"
+  },
+  {
+    "Name": "can_blink_container_piece",
+    "Code": "gml_Script_can_blink_container_piece"
+  },
+  {
+    "Name": "get_fairy_yoff",
+    "Code": "gml_Script_get_fairy_yoff"
+  },
+  {
+    "Name": "get_hover_y_adj",
+    "Code": "gml_Script_get_hover_y_adj"
+  },
+  {
+    "Name": "draw_skull_1a",
+    "Code": "gml_Script_draw_skull_1a"
+  },
+  {
+    "Name": "update_shaders_surf_resize",
+    "Code": "gml_Script_update_shaders_surf_resize"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_Create",
+    "Code": "gml_Script_GraphicsEffectsEditor_Create"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_Create_1",
+    "Code": "gml_Script_GraphicsEffectsEditor_Create_1"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_Game_End",
+    "Code": "gml_Script_GraphicsEffectsEditor_Game_End"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_Step",
+    "Code": "gml_Script_GraphicsEffectsEditor_Step"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Main",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Main"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Brightness",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Brightness"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Saturation",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Saturation"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Scanlines",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Scanlines"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Bloom",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Bloom"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_Blur",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_Blur"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_update_backout",
+    "Code": "gml_Script_GraphicsEffectsEditor_update_backout"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_reset_cursors",
+    "Code": "gml_Script_GraphicsEffectsEditor_reset_cursors"
+  },
+  {
+    "Name": "GraphicsEffectsEditor_Draw_GUI",
+    "Code": "gml_Script_GraphicsEffectsEditor_Draw_GUI"
+  },
+  {
+    "Name": "Exit_construct",
+    "Code": "gml_Script_Exit_construct"
+  },
+  {
+    "Name": "Exit_Create",
+    "Code": "gml_Script_Exit_Create"
+  },
+  {
+    "Name": "Exit_Draw",
+    "Code": "gml_Script_Exit_Draw"
+  },
+  {
+    "Name": "is_exit_type",
+    "Code": "gml_Script_is_exit_type"
+  },
+  {
+    "Name": "get_exit_rm_name",
+    "Code": "gml_Script_get_exit_rm_name"
+  },
+  {
+    "Name": "GameObjectData_Create",
+    "Code": "gml_Script_GameObjectData_Create"
+  },
+  {
+    "Name": "data_go_scr",
+    "Code": "gml_Script_data_go_scr"
+  },
+  {
+    "Name": "data_go_prop1",
+    "Code": "gml_Script_data_go_prop1"
+  },
+  {
+    "Name": "data_go_prop2",
+    "Code": "gml_Script_data_go_prop2"
+  },
+  {
+    "Name": "data_go_prop3",
+    "Code": "gml_Script_data_go_prop3"
+  },
+  {
+    "Name": "data_REFLECT_vuln",
+    "Code": "gml_Script_data_REFLECT_vuln"
+  },
+  {
+    "Name": "go_data_raw_1a",
+    "Code": "gml_Script_go_data_raw_1a"
+  },
+  {
+    "Name": "init_vars_draw_1a",
+    "Code": "gml_Script_init_vars_draw_1a"
+  },
+  {
+    "Name": "init_vars_phys_1a",
+    "Code": "gml_Script_init_vars_phys_1a"
+  },
+  {
+    "Name": "init_vars_coll_1a",
+    "Code": "gml_Script_init_vars_coll_1a"
+  },
+  {
+    "Name": "init_vars_coll_1b",
+    "Code": "gml_Script_init_vars_coll_1b"
+  },
+  {
+    "Name": "init_vars_coll_1c",
+    "Code": "gml_Script_init_vars_coll_1c"
+  },
+  {
+    "Name": "init_vars_coll_2a",
+    "Code": "gml_Script_init_vars_coll_2a"
+  },
+  {
+    "Name": "init_vars_go_1a",
+    "Code": "gml_Script_init_vars_go_1a"
+  },
+  {
+    "Name": "init_vars_go_2a",
+    "Code": "gml_Script_init_vars_go_2a"
+  },
+  {
+    "Name": "init_vars_go_3a",
+    "Code": "gml_Script_init_vars_go_3a"
+  },
+  {
+    "Name": "init_vars_go_4a",
+    "Code": "gml_Script_init_vars_go_4a"
+  },
+  {
+    "Name": "init_vars_go_A",
+    "Code": "gml_Script_init_vars_go_A"
+  },
+  {
+    "Name": "init_vars_go_B",
+    "Code": "gml_Script_init_vars_go_B"
+  },
+  {
+    "Name": "init_vars_gob_1a",
+    "Code": "gml_Script_init_vars_gob_1a"
+  },
+  {
+    "Name": "init_vars_goc_1a",
+    "Code": "gml_Script_init_vars_goc_1a"
+  },
+  {
+    "Name": "init_vars_NPC",
+    "Code": "gml_Script_init_vars_NPC"
+  },
+  {
+    "Name": "init_vars_Item",
+    "Code": "gml_Script_init_vars_Item"
+  },
+  {
+    "Name": "init_vars_Bot",
+    "Code": "gml_Script_init_vars_Bot"
+  },
+  {
+    "Name": "init_vars_Switch",
+    "Code": "gml_Script_init_vars_Switch"
+  },
+  {
+    "Name": "init_vars_cucco",
+    "Code": "gml_Script_init_vars_cucco"
+  },
+  {
+    "Name": "GO_instance_end",
+    "Code": "gml_Script_GO_instance_end"
+  },
+  {
+    "Name": "GO_destroy_1a",
+    "Code": "gml_Script_GO_destroy_1a"
+  },
+  {
+    "Name": "GameObject_create",
+    "Code": "gml_Script_GameObject_create"
+  },
+  {
+    "Name": "GameObject_create_1a",
+    "Code": "gml_Script_GameObject_create_1a"
+  },
+  {
+    "Name": "GameObject_create_2a",
+    "Code": "gml_Script_GameObject_create_2a"
+  },
+  {
+    "Name": "GameObject_create_3a",
+    "Code": "gml_Script_GameObject_create_3a"
+  },
+  {
+    "Name": "GO_set_prop_values",
+    "Code": "gml_Script_GO_set_prop_values"
+  },
+  {
+    "Name": "GameObject_draw",
+    "Code": "gml_Script_GameObject_draw"
+  },
+  {
+    "Name": "GameObject_draw_1a",
+    "Code": "gml_Script_GameObject_draw_1a"
+  },
+  {
+    "Name": "GO_draw_sprite",
+    "Code": "gml_Script_GO_draw_sprite"
+  },
+  {
+    "Name": "set_go_can_draw_self",
+    "Code": "gml_Script_set_go_can_draw_self"
+  },
+  {
+    "Name": "GO_sprite_init",
+    "Code": "gml_Script_GO_sprite_init"
+  },
+  {
+    "Name": "GO_set_sprite_index",
+    "Code": "gml_Script_GO_set_sprite_index"
+  },
+  {
+    "Name": "GO_change_sprite_index",
+    "Code": "gml_Script_GO_change_sprite_index"
+  },
+  {
+    "Name": "GO_set_sprite",
+    "Code": "gml_Script_GO_set_sprite"
+  },
+  {
+    "Name": "GO_depth_init",
+    "Code": "gml_Script_GO_depth_init"
+  },
+  {
+    "Name": "GO_init_palidx",
+    "Code": "gml_Script_GO_init_palidx"
+  },
+  {
+    "Name": "state_EXPLODE_step",
+    "Code": "gml_Script_state_EXPLODE_step"
+  },
+  {
+    "Name": "state_DROP_step",
+    "Code": "gml_Script_state_DROP_step"
+  },
+  {
+    "Name": "GO_udp_1",
+    "Code": "gml_Script_GO_udp_1"
+  },
+  {
+    "Name": "update_draw_xy",
+    "Code": "gml_Script_update_draw_xy"
+  },
+  {
+    "Name": "GO_add_palidx_set",
+    "Code": "gml_Script_GO_add_palidx_set"
+  },
+  {
+    "Name": "GO_update_pal_flash",
+    "Code": "gml_Script_GO_update_pal_flash"
+  },
+  {
+    "Name": "GO_pal_qual_lit",
+    "Code": "gml_Script_GO_pal_qual_lit"
+  },
+  {
+    "Name": "is_ver",
+    "Code": "gml_Script_is_ver"
+  },
+  {
+    "Name": "set_xlyt",
+    "Code": "gml_Script_set_xlyt"
+  },
+  {
+    "Name": "set_xy",
+    "Code": "gml_Script_set_xy"
+  },
+  {
+    "Name": "set_xy_len_ang",
+    "Code": "gml_Script_set_xy_len_ang"
+  },
+  {
+    "Name": "updateX",
+    "Code": "gml_Script_updateX"
+  },
+  {
+    "Name": "updateY",
+    "Code": "gml_Script_updateY"
+  },
+  {
+    "Name": "updateY2",
+    "Code": "gml_Script_updateY2"
+  },
+  {
+    "Name": "pushback_pc",
+    "Code": "gml_Script_pushback_pc"
+  },
+  {
+    "Name": "pushback_pc_and_go",
+    "Code": "gml_Script_pushback_pc_and_go"
+  },
+  {
+    "Name": "set_go_hspd_pushbback",
+    "Code": "gml_Script_set_go_hspd_pushbback"
+  },
+  {
+    "Name": "update_go_xy_on_moving_platform",
+    "Code": "gml_Script_update_go_xy_on_moving_platform"
+  },
+  {
+    "Name": "solid_clip_correction",
+    "Code": "gml_Script_solid_clip_correction"
+  },
+  {
+    "Name": "GO_vspd_update1",
+    "Code": "gml_Script_GO_vspd_update1"
+  },
+  {
+    "Name": "GO_update_cam_vars",
+    "Code": "gml_Script_GO_update_cam_vars"
+  },
+  {
+    "Name": "DC91_carry",
+    "Code": "gml_Script_DC91_carry"
+  },
+  {
+    "Name": "dir_to_pc",
+    "Code": "gml_Script_dir_to_pc"
+  },
+  {
+    "Name": "dir_to_pc_",
+    "Code": "gml_Script_dir_to_pc_"
+  },
+  {
+    "Name": "dir_to_pc_1",
+    "Code": "gml_Script_dir_to_pc_1"
+  },
+  {
+    "Name": "is_facing_pc",
+    "Code": "gml_Script_is_facing_pc"
+  },
+  {
+    "Name": "is_facing_pc_",
+    "Code": "gml_Script_is_facing_pc_"
+  },
+  {
+    "Name": "set_hspd_dir",
+    "Code": "gml_Script_set_hspd_dir"
+  },
+  {
+    "Name": "set_vspd_dir",
+    "Code": "gml_Script_set_vspd_dir"
+  },
+  {
+    "Name": "prevent_spawn_in_pc",
+    "Code": "gml_Script_prevent_spawn_in_pc"
+  },
+  {
+    "Name": "add_to_solid_inst_list",
+    "Code": "gml_Script_add_to_solid_inst_list"
+  },
+  {
+    "Name": "in_despawn_dist",
+    "Code": "gml_Script_in_despawn_dist"
+  },
+  {
+    "Name": "from_spawner_count",
+    "Code": "gml_Script_from_spawner_count"
+  },
+  {
+    "Name": "PC_end",
+    "Code": "gml_Script_PC_end"
+  },
+  {
+    "Name": "PC_create",
+    "Code": "gml_Script_PC_create"
+  },
+  {
+    "Name": "PC_init",
+    "Code": "gml_Script_PC_init"
+  },
+  {
+    "Name": "PC_add_skin",
+    "Code": "gml_Script_PC_add_skin"
+  },
+  {
+    "Name": "PC_init_add_spritesheet",
+    "Code": "gml_Script_PC_init_add_spritesheet"
+  },
+  {
+    "Name": "PC_Room_Start",
+    "Code": "gml_Script_PC_Room_Start"
+  },
+  {
+    "Name": "PC_spawn",
+    "Code": "gml_Script_PC_spawn"
+  },
+  {
+    "Name": "set_pc_spawn_xy",
+    "Code": "gml_Script_set_pc_spawn_xy"
+  },
+  {
+    "Name": "PC_update_1",
+    "Code": "gml_Script_PC_update_1"
+  },
+  {
+    "Name": "PC_update_1a",
+    "Code": "gml_Script_PC_update_1a"
+  },
+  {
+    "Name": "PC_update_1b",
+    "Code": "gml_Script_PC_update_1b"
+  },
+  {
+    "Name": "PC_update_1c",
+    "Code": "gml_Script_PC_update_1c"
+  },
+  {
+    "Name": "PC_update_1d",
+    "Code": "gml_Script_PC_update_1d"
+  },
+  {
+    "Name": "PC_update_1e",
+    "Code": "gml_Script_PC_update_1e"
+  },
+  {
+    "Name": "PC_update_2",
+    "Code": "gml_Script_PC_update_2"
+  },
+  {
+    "Name": "PC_update_2a",
+    "Code": "gml_Script_PC_update_2a"
+  },
+  {
+    "Name": "PC_update_2b",
+    "Code": "gml_Script_PC_update_2b"
+  },
+  {
+    "Name": "PC_udp",
+    "Code": "gml_Script_PC_udp"
+  },
+  {
+    "Name": "PC_udp_cucco",
+    "Code": "gml_Script_PC_udp_cucco"
+  },
+  {
+    "Name": "PC_draw",
+    "Code": "gml_Script_PC_draw"
+  },
+  {
+    "Name": "PC_draw_get_cucco_rot",
+    "Code": "gml_Script_PC_draw_get_cucco_rot"
+  },
+  {
+    "Name": "draw_pc_skin",
+    "Code": "gml_Script_draw_pc_skin"
+  },
+  {
+    "Name": "PC_update_horizontal",
+    "Code": "gml_Script_PC_update_horizontal"
+  },
+  {
+    "Name": "PC_update_vertical",
+    "Code": "gml_Script_PC_update_vertical"
+  },
+  {
+    "Name": "PC_set_jump",
+    "Code": "gml_Script_PC_set_jump"
+  },
+  {
+    "Name": "PC_update_walk",
+    "Code": "gml_Script_PC_update_walk"
+  },
+  {
+    "Name": "PC_update_attack_1",
+    "Code": "gml_Script_PC_update_attack_1"
+  },
+  {
+    "Name": "PC_update_attack_2",
+    "Code": "gml_Script_PC_update_attack_2"
+  },
+  {
+    "Name": "PC_update_stab_frenzy_1",
+    "Code": "gml_Script_PC_update_stab_frenzy_1"
+  },
+  {
+    "Name": "PC_update_SwordHB_xy",
+    "Code": "gml_Script_PC_update_SwordHB_xy"
+  },
+  {
+    "Name": "PC_cucco_fury_update",
+    "Code": "gml_Script_PC_cucco_fury_update"
+  },
+  {
+    "Name": "PC_update_hold_item",
+    "Code": "gml_Script_PC_update_hold_item"
+  },
+  {
+    "Name": "PC_take_damage",
+    "Code": "gml_Script_PC_take_damage"
+  },
+  {
+    "Name": "PC_update_death",
+    "Code": "gml_Script_PC_update_death"
+  },
+  {
+    "Name": "PC_set_bounce",
+    "Code": "gml_Script_PC_set_bounce"
+  },
+  {
+    "Name": "PC_reset_to_spawn",
+    "Code": "gml_Script_PC_reset_to_spawn"
+  },
+  {
+    "Name": "pc_is_fairy",
+    "Code": "gml_Script_pc_is_fairy"
+  },
+  {
+    "Name": "pc_is_cucco",
+    "Code": "gml_Script_pc_is_cucco"
+  },
+  {
+    "Name": "PC_set_behavior",
+    "Code": "gml_Script_PC_set_behavior"
+  },
+  {
+    "Name": "walk_pc_to_x",
+    "Code": "gml_Script_walk_pc_to_x"
+  },
+  {
+    "Name": "get_pc_attack_damage",
+    "Code": "gml_Script_get_pc_attack_damage"
+  },
+  {
+    "Name": "GameObjectB_init",
+    "Code": "gml_Script_GameObjectB_init"
+  },
+  {
+    "Name": "GameObjectB_step",
+    "Code": "gml_Script_GameObjectB_step"
+  },
+  {
+    "Name": "GameObjectB_step2",
+    "Code": "gml_Script_GameObjectB_step2"
+  },
+  {
+    "Name": "GOB_udp_1",
+    "Code": "gml_Script_GOB_udp_1"
+  },
+  {
+    "Name": "GameObjectB_Draw",
+    "Code": "gml_Script_GameObjectB_Draw"
+  },
+  {
+    "Name": "GameObjectB_draw_1",
+    "Code": "gml_Script_GameObjectB_draw_1"
+  },
+  {
+    "Name": "GameObjectB_draw_2",
+    "Code": "gml_Script_GameObjectB_draw_2"
+  },
+  {
+    "Name": "GOB_draw_rising_xp",
+    "Code": "gml_Script_GOB_draw_rising_xp"
+  },
+  {
+    "Name": "GOB_draw_death_explosions",
+    "Code": "gml_Script_GOB_draw_death_explosions"
+  },
+  {
+    "Name": "GOB_despawn",
+    "Code": "gml_Script_GOB_despawn"
+  },
+  {
+    "Name": "GOB_rm_end_clean_up_1",
+    "Code": "gml_Script_GOB_rm_end_clean_up_1"
+  },
+  {
+    "Name": "add_to_update_list_b1",
+    "Code": "gml_Script_add_to_update_list_b1"
+  },
+  {
+    "Name": "available_update_idx_gob",
+    "Code": "gml_Script_available_update_idx_gob"
+  },
+  {
+    "Name": "GOB_is_out_of_bounds_y",
+    "Code": "gml_Script_GOB_is_out_of_bounds_y"
+  },
+  {
+    "Name": "GOB_update_data_defeated",
+    "Code": "gml_Script_GOB_update_data_defeated"
+  },
+  {
+    "Name": "get_defeated_dk",
+    "Code": "gml_Script_get_defeated_dk"
+  },
+  {
+    "Name": "rand",
+    "Code": "gml_Script_rand"
+  },
+  {
+    "Name": "goDist1",
+    "Code": "gml_Script_goDist1"
+  },
+  {
+    "Name": "GOB_update_1",
+    "Code": "gml_Script_GOB_update_1"
+  },
+  {
+    "Name": "GOB_update_2",
+    "Code": "gml_Script_GOB_update_2"
+  },
+  {
+    "Name": "GOB_update_2a",
+    "Code": "gml_Script_GOB_update_2a"
+  },
+  {
+    "Name": "GOB_update_2b",
+    "Code": "gml_Script_GOB_update_2b"
+  },
+  {
+    "Name": "damage_gob",
+    "Code": "gml_Script_damage_gob"
+  },
+  {
+    "Name": "update_EF11",
+    "Code": "gml_Script_update_EF11"
+  },
+  {
+    "Name": "pc_sword_colliding_solid_body",
+    "Code": "gml_Script_pc_sword_colliding_solid_body"
+  },
+  {
+    "Name": "update_kill_count",
+    "Code": "gml_Script_update_kill_count"
+  },
+  {
+    "Name": "Boss_end",
+    "Code": "gml_Script_Boss_end"
+  },
+  {
+    "Name": "Boss_init_1",
+    "Code": "gml_Script_Boss_init_1"
+  },
+  {
+    "Name": "Boss_init_2",
+    "Code": "gml_Script_Boss_init_2"
+  },
+  {
+    "Name": "Boss_init_2a",
+    "Code": "gml_Script_Boss_init_2a"
+  },
+  {
+    "Name": "Boss_init_2b",
+    "Code": "gml_Script_Boss_init_2b"
+  },
+  {
+    "Name": "Boss_set_MusicBattle_props",
+    "Code": "gml_Script_Boss_set_MusicBattle_props"
+  },
+  {
+    "Name": "Boss_Draw",
+    "Code": "gml_Script_Boss_Draw"
+  },
+  {
+    "Name": "Boss_HPBar_udp",
+    "Code": "gml_Script_Boss_HPBar_udp"
+  },
+  {
+    "Name": "Boss_HPBar_draw",
+    "Code": "gml_Script_Boss_HPBar_draw"
+  },
+  {
+    "Name": "Boss_update_start",
+    "Code": "gml_Script_Boss_update_start"
+  },
+  {
+    "Name": "Boss_update_end",
+    "Code": "gml_Script_Boss_update_end"
+  },
+  {
+    "Name": "Boss_update_1",
+    "Code": "gml_Script_Boss_update_1"
+  },
+  {
+    "Name": "Boss_update_2",
+    "Code": "gml_Script_Boss_update_2"
+  },
+  {
+    "Name": "Boss_update_3",
+    "Code": "gml_Script_Boss_update_3"
+  },
+  {
+    "Name": "Boss_update_3a",
+    "Code": "gml_Script_Boss_update_3a"
+  },
+  {
+    "Name": "Boss_update_3b",
+    "Code": "gml_Script_Boss_update_3b"
+  },
+  {
+    "Name": "Boss_update_4",
+    "Code": "gml_Script_Boss_update_4"
+  },
+  {
+    "Name": "Boss_update_5",
+    "Code": "gml_Script_Boss_update_5"
+  },
+  {
+    "Name": "Boss_play_battle_music",
+    "Code": "gml_Script_Boss_play_battle_music"
+  },
+  {
+    "Name": "Boss_Roar_update",
+    "Code": "gml_Script_Boss_Roar_update"
+  },
+  {
+    "Name": "Horsehead_end",
+    "Code": "gml_Script_Horsehead_end"
+  },
+  {
+    "Name": "Horsehead_init1",
+    "Code": "gml_Script_Horsehead_init1"
+  },
+  {
+    "Name": "Horsehead_init2",
+    "Code": "gml_Script_Horsehead_init2"
+  },
+  {
+    "Name": "Horsehead_update",
+    "Code": "gml_Script_Horsehead_update"
+  },
+  {
+    "Name": "Horsehead_udp",
+    "Code": "gml_Script_Horsehead_udp"
+  },
+  {
+    "Name": "Horsehead_draw",
+    "Code": "gml_Script_Horsehead_draw"
+  },
+  {
+    "Name": "Helmethead_end",
+    "Code": "gml_Script_Helmethead_end"
+  },
+  {
+    "Name": "Helmethead_init1",
+    "Code": "gml_Script_Helmethead_init1"
+  },
+  {
+    "Name": "Helmethead_init2",
+    "Code": "gml_Script_Helmethead_init2"
+  },
+  {
+    "Name": "Helmethead_update",
+    "Code": "gml_Script_Helmethead_update"
+  },
+  {
+    "Name": "Helmethead_udp",
+    "Code": "gml_Script_Helmethead_udp"
+  },
+  {
+    "Name": "Helmethead_draw",
+    "Code": "gml_Script_Helmethead_draw"
+  },
+  {
+    "Name": "RebonackA_init1",
+    "Code": "gml_Script_RebonackA_init1"
+  },
+  {
+    "Name": "RebonackA_init2",
+    "Code": "gml_Script_RebonackA_init2"
+  },
+  {
+    "Name": "RebonackA_update",
+    "Code": "gml_Script_RebonackA_update"
+  },
+  {
+    "Name": "RebonackA_update_hover",
+    "Code": "gml_Script_RebonackA_update_hover"
+  },
+  {
+    "Name": "RebonackA_update_sway",
+    "Code": "gml_Script_RebonackA_update_sway"
+  },
+  {
+    "Name": "RebonackA_udp",
+    "Code": "gml_Script_RebonackA_udp"
+  },
+  {
+    "Name": "RebonackA_draw",
+    "Code": "gml_Script_RebonackA_draw"
+  },
+  {
+    "Name": "RebonackB_init2",
+    "Code": "gml_Script_RebonackB_init2"
+  },
+  {
+    "Name": "RebonackB_update",
+    "Code": "gml_Script_RebonackB_update"
+  },
+  {
+    "Name": "RebonackB_udp",
+    "Code": "gml_Script_RebonackB_udp"
+  },
+  {
+    "Name": "Carock_end",
+    "Code": "gml_Script_Carock_end"
+  },
+  {
+    "Name": "Carock_init2",
+    "Code": "gml_Script_Carock_init2"
+  },
+  {
+    "Name": "Carock_update",
+    "Code": "gml_Script_Carock_update"
+  },
+  {
+    "Name": "Carock_update_1",
+    "Code": "gml_Script_Carock_update_1"
+  },
+  {
+    "Name": "Carock_update_2",
+    "Code": "gml_Script_Carock_update_2"
+  },
+  {
+    "Name": "Carock_set_Attack2x",
+    "Code": "gml_Script_Carock_set_Attack2x"
+  },
+  {
+    "Name": "Carock_udp",
+    "Code": "gml_Script_Carock_udp"
+  },
+  {
+    "Name": "Carock_draw",
+    "Code": "gml_Script_Carock_draw"
+  },
+  {
+    "Name": "Gooma_init2",
+    "Code": "gml_Script_Gooma_init2"
+  },
+  {
+    "Name": "Gooma_update",
+    "Code": "gml_Script_Gooma_update"
+  },
+  {
+    "Name": "Gooma_update_Old1",
+    "Code": "gml_Script_Gooma_update_Old1"
+  },
+  {
+    "Name": "Gooma_udp",
+    "Code": "gml_Script_Gooma_udp"
+  },
+  {
+    "Name": "Gooma_draw",
+    "Code": "gml_Script_Gooma_draw"
+  },
+  {
+    "Name": "Barba_end",
+    "Code": "gml_Script_Barba_end"
+  },
+  {
+    "Name": "Barba_init2",
+    "Code": "gml_Script_Barba_init2"
+  },
+  {
+    "Name": "Barba_update",
+    "Code": "gml_Script_Barba_update"
+  },
+  {
+    "Name": "Barba_update_Old1",
+    "Code": "gml_Script_Barba_update_Old1"
+  },
+  {
+    "Name": "Barba_refresh_Attack1_tokens",
+    "Code": "gml_Script_Barba_refresh_Attack1_tokens"
+  },
+  {
+    "Name": "Barba_udp",
+    "Code": "gml_Script_Barba_udp"
+  },
+  {
+    "Name": "Barba_draw",
+    "Code": "gml_Script_Barba_draw"
+  },
+  {
+    "Name": "Thunderbird_init2",
+    "Code": "gml_Script_Thunderbird_init2"
+  },
+  {
+    "Name": "Thunderbird_update",
+    "Code": "gml_Script_Thunderbird_update"
+  },
+  {
+    "Name": "Thunderbird_udp",
+    "Code": "gml_Script_Thunderbird_udp"
+  },
+  {
+    "Name": "Thunderbird_draw",
+    "Code": "gml_Script_Thunderbird_draw"
+  },
+  {
+    "Name": "ShadowBoss_init2",
+    "Code": "gml_Script_ShadowBoss_init2"
+  },
+  {
+    "Name": "ShadowBoss_update",
+    "Code": "gml_Script_ShadowBoss_update"
+  },
+  {
+    "Name": "ShadowBoss_update_1",
+    "Code": "gml_Script_ShadowBoss_update_1"
+  },
+  {
+    "Name": "ShadowBoss_update_1a",
+    "Code": "gml_Script_ShadowBoss_update_1a"
+  },
+  {
+    "Name": "ShadowBoss_update_2",
+    "Code": "gml_Script_ShadowBoss_update_2"
+  },
+  {
+    "Name": "ShadowBoss_udp",
+    "Code": "gml_Script_ShadowBoss_udp"
+  },
+  {
+    "Name": "ShadowBoss_draw",
+    "Code": "gml_Script_ShadowBoss_draw"
+  },
+  {
+    "Name": "Ganon_init_1",
+    "Code": "gml_Script_Ganon_init_1"
+  },
+  {
+    "Name": "Ganon_update_xy",
+    "Code": "gml_Script_Ganon_update_xy"
+  },
+  {
+    "Name": "Ganon1_end",
+    "Code": "gml_Script_Ganon1_end"
+  },
+  {
+    "Name": "Ganon1_init1",
+    "Code": "gml_Script_Ganon1_init1"
+  },
+  {
+    "Name": "Ganon1_init2",
+    "Code": "gml_Script_Ganon1_init2"
+  },
+  {
+    "Name": "Ganon1_update",
+    "Code": "gml_Script_Ganon1_update"
+  },
+  {
+    "Name": "Ganon1_update_battle",
+    "Code": "gml_Script_Ganon1_update_battle"
+  },
+  {
+    "Name": "Ganon1_update_battle_1",
+    "Code": "gml_Script_Ganon1_update_battle_1"
+  },
+  {
+    "Name": "Ganon1_update_battle_2",
+    "Code": "gml_Script_Ganon1_update_battle_2"
+  },
+  {
+    "Name": "Ganon1_update_battle_2a",
+    "Code": "gml_Script_Ganon1_update_battle_2a"
+  },
+  {
+    "Name": "Ganon1_update_battle_3",
+    "Code": "gml_Script_Ganon1_update_battle_3"
+  },
+  {
+    "Name": "Ganon1_cs4",
+    "Code": "gml_Script_Ganon1_cs4"
+  },
+  {
+    "Name": "Ganon1_udp",
+    "Code": "gml_Script_Ganon1_udp"
+  },
+  {
+    "Name": "Ganon1_draw",
+    "Code": "gml_Script_Ganon1_draw"
+  },
+  {
+    "Name": "Ganon2_end",
+    "Code": "gml_Script_Ganon2_end"
+  },
+  {
+    "Name": "Ganon2_init1",
+    "Code": "gml_Script_Ganon2_init1"
+  },
+  {
+    "Name": "Ganon2_init2",
+    "Code": "gml_Script_Ganon2_init2"
+  },
+  {
+    "Name": "Ganon2_update",
+    "Code": "gml_Script_Ganon2_update"
+  },
+  {
+    "Name": "Ganon2_update_1",
+    "Code": "gml_Script_Ganon2_update_1"
+  },
+  {
+    "Name": "Ganon2_update_2",
+    "Code": "gml_Script_Ganon2_update_2"
+  },
+  {
+    "Name": "Ganon2_update_3",
+    "Code": "gml_Script_Ganon2_update_3"
+  },
+  {
+    "Name": "Ganon2_update_4",
+    "Code": "gml_Script_Ganon2_update_4"
+  },
+  {
+    "Name": "Ganon2_update_5",
+    "Code": "gml_Script_Ganon2_update_5"
+  },
+  {
+    "Name": "Ganon2_update_6",
+    "Code": "gml_Script_Ganon2_update_6"
+  },
+  {
+    "Name": "Ganon2_update_6a",
+    "Code": "gml_Script_Ganon2_update_6a"
+  },
+  {
+    "Name": "Ganon2_update_battle",
+    "Code": "gml_Script_Ganon2_update_battle"
+  },
+  {
+    "Name": "Ganon2_udp",
+    "Code": "gml_Script_Ganon2_udp"
+  },
+  {
+    "Name": "Ganon2_draw",
+    "Code": "gml_Script_Ganon2_draw"
+  },
+  {
+    "Name": "Ganon3_end",
+    "Code": "gml_Script_Ganon3_end"
+  },
+  {
+    "Name": "Ganon3_init1",
+    "Code": "gml_Script_Ganon3_init1"
+  },
+  {
+    "Name": "Ganon3_init2",
+    "Code": "gml_Script_Ganon3_init2"
+  },
+  {
+    "Name": "Ganon3_update",
+    "Code": "gml_Script_Ganon3_update"
+  },
+  {
+    "Name": "Ganon3_update_battle",
+    "Code": "gml_Script_Ganon3_update_battle"
+  },
+  {
+    "Name": "Ganon3_update_battle_1a",
+    "Code": "gml_Script_Ganon3_update_battle_1a"
+  },
+  {
+    "Name": "Ganon3_update_battle_1b",
+    "Code": "gml_Script_Ganon3_update_battle_1b"
+  },
+  {
+    "Name": "Ganon3_update_battle_1c",
+    "Code": "gml_Script_Ganon3_update_battle_1c"
+  },
+  {
+    "Name": "Ganon3_update_battle_2a",
+    "Code": "gml_Script_Ganon3_update_battle_2a"
+  },
+  {
+    "Name": "Ganon3_update_battle_3a",
+    "Code": "gml_Script_Ganon3_update_battle_3a"
+  },
+  {
+    "Name": "Ganon3_Fire_update_1a",
+    "Code": "gml_Script_Ganon3_Fire_update_1a"
+  },
+  {
+    "Name": "Ganon3_skull_update_1a",
+    "Code": "gml_Script_Ganon3_skull_update_1a"
+  },
+  {
+    "Name": "Ganon3_skull_update_2a",
+    "Code": "gml_Script_Ganon3_skull_update_2a"
+  },
+  {
+    "Name": "Ganon3_skull_update_3a",
+    "Code": "gml_Script_Ganon3_skull_update_3a"
+  },
+  {
+    "Name": "Ganon3_update_skull_hb",
+    "Code": "gml_Script_Ganon3_update_skull_hb"
+  },
+  {
+    "Name": "Ganon3_SlimeSpawn_update",
+    "Code": "gml_Script_Ganon3_SlimeSpawn_update"
+  },
+  {
+    "Name": "Ganon3_Fire_update",
+    "Code": "gml_Script_Ganon3_Fire_update"
+  },
+  {
+    "Name": "Ganon3_ProjRain_update",
+    "Code": "gml_Script_Ganon3_ProjRain_update"
+  },
+  {
+    "Name": "Ganon3_ProjRain_update_1a",
+    "Code": "gml_Script_Ganon3_ProjRain_update_1a"
+  },
+  {
+    "Name": "Ganon3_udp",
+    "Code": "gml_Script_Ganon3_udp"
+  },
+  {
+    "Name": "Ganon3_draw",
+    "Code": "gml_Script_Ganon3_draw"
+  },
+  {
+    "Name": "GameObjectB1_init",
+    "Code": "gml_Script_GameObjectB1_init"
+  },
+  {
+    "Name": "Enemy_update_1",
+    "Code": "gml_Script_Enemy_update_1"
+  },
+  {
+    "Name": "Enemy_update_2",
+    "Code": "gml_Script_Enemy_update_2"
+  },
+  {
+    "Name": "Enemy_update_3",
+    "Code": "gml_Script_Enemy_update_3"
+  },
+  {
+    "Name": "Ache_init2",
+    "Code": "gml_Script_Ache_init2"
+  },
+  {
+    "Name": "Ache_update",
+    "Code": "gml_Script_Ache_update"
+  },
+  {
+    "Name": "Ache_update_Old1",
+    "Code": "gml_Script_Ache_update_Old1"
+  },
+  {
+    "Name": "Ache_udp",
+    "Code": "gml_Script_Ache_udp"
+  },
+  {
+    "Name": "Aneru_init2",
+    "Code": "gml_Script_Aneru_init2"
+  },
+  {
+    "Name": "Aneru_update",
+    "Code": "gml_Script_Aneru_update"
+  },
+  {
+    "Name": "Aneru_udp",
+    "Code": "gml_Script_Aneru_udp"
+  },
+  {
+    "Name": "Aruroda_init2",
+    "Code": "gml_Script_Aruroda_init2"
+  },
+  {
+    "Name": "Aruroda_update",
+    "Code": "gml_Script_Aruroda_update"
+  },
+  {
+    "Name": "Aruroda_udp",
+    "Code": "gml_Script_Aruroda_udp"
+  },
+  {
+    "Name": "Aruroda_draw",
+    "Code": "gml_Script_Aruroda_draw"
+  },
+  {
+    "Name": "Atta_init2",
+    "Code": "gml_Script_Atta_init2"
+  },
+  {
+    "Name": "Atta_update",
+    "Code": "gml_Script_Atta_update"
+  },
+  {
+    "Name": "Atta_udp",
+    "Code": "gml_Script_Atta_udp"
+  },
+  {
+    "Name": "Backwall_init1",
+    "Code": "gml_Script_Backwall_init1"
+  },
+  {
+    "Name": "Backwall_init2",
+    "Code": "gml_Script_Backwall_init2"
+  },
+  {
+    "Name": "Backwall_update",
+    "Code": "gml_Script_Backwall_update"
+  },
+  {
+    "Name": "Backwall_udp",
+    "Code": "gml_Script_Backwall_udp"
+  },
+  {
+    "Name": "Backwall_draw",
+    "Code": "gml_Script_Backwall_draw"
+  },
+  {
+    "Name": "Bagin_init2",
+    "Code": "gml_Script_Bagin_init2"
+  },
+  {
+    "Name": "Bagin_update",
+    "Code": "gml_Script_Bagin_update"
+  },
+  {
+    "Name": "Bagin_update_1",
+    "Code": "gml_Script_Bagin_update_1"
+  },
+  {
+    "Name": "Bagin_udp",
+    "Code": "gml_Script_Bagin_udp"
+  },
+  {
+    "Name": "Bago_init2",
+    "Code": "gml_Script_Bago_init2"
+  },
+  {
+    "Name": "Bago_update",
+    "Code": "gml_Script_Bago_update"
+  },
+  {
+    "Name": "Bago_udp",
+    "Code": "gml_Script_Bago_udp"
+  },
+  {
+    "Name": "Balshot_init1",
+    "Code": "gml_Script_Balshot_init1"
+  },
+  {
+    "Name": "Balshot_init2",
+    "Code": "gml_Script_Balshot_init2"
+  },
+  {
+    "Name": "Balshot_update",
+    "Code": "gml_Script_Balshot_update"
+  },
+  {
+    "Name": "Balshot_udp",
+    "Code": "gml_Script_Balshot_udp"
+  },
+  {
+    "Name": "Blaze_end",
+    "Code": "gml_Script_Blaze_end"
+  },
+  {
+    "Name": "Blaze_init1",
+    "Code": "gml_Script_Blaze_init1"
+  },
+  {
+    "Name": "Blaze_init2",
+    "Code": "gml_Script_Blaze_init2"
+  },
+  {
+    "Name": "Blaze_update",
+    "Code": "gml_Script_Blaze_update"
+  },
+  {
+    "Name": "Blaze_udp",
+    "Code": "gml_Script_Blaze_udp"
+  },
+  {
+    "Name": "Blaze_draw",
+    "Code": "gml_Script_Blaze_draw"
+  },
+  {
+    "Name": "Boggnipp_init1",
+    "Code": "gml_Script_Boggnipp_init1"
+  },
+  {
+    "Name": "Boggnipp_init2",
+    "Code": "gml_Script_Boggnipp_init2"
+  },
+  {
+    "Name": "Boggnipp_update",
+    "Code": "gml_Script_Boggnipp_update"
+  },
+  {
+    "Name": "Boggnipp_udp",
+    "Code": "gml_Script_Boggnipp_udp"
+  },
+  {
+    "Name": "Boon_init2",
+    "Code": "gml_Script_Boon_init2"
+  },
+  {
+    "Name": "Boon_update",
+    "Code": "gml_Script_Boon_update"
+  },
+  {
+    "Name": "Boon_udp",
+    "Code": "gml_Script_Boon_udp"
+  },
+  {
+    "Name": "Boon_draw",
+    "Code": "gml_Script_Boon_draw"
+  },
+  {
+    "Name": "Bot_end",
+    "Code": "gml_Script_Bot_end"
+  },
+  {
+    "Name": "Bot_init2",
+    "Code": "gml_Script_Bot_init2"
+  },
+  {
+    "Name": "Bot_update",
+    "Code": "gml_Script_Bot_update"
+  },
+  {
+    "Name": "Bot_update_Old1",
+    "Code": "gml_Script_Bot_update_Old1"
+  },
+  {
+    "Name": "Bot_udp",
+    "Code": "gml_Script_Bot_udp"
+  },
+  {
+    "Name": "Bot_draw",
+    "Code": "gml_Script_Bot_draw"
+  },
+  {
+    "Name": "Bot_draw_cover",
+    "Code": "gml_Script_Bot_draw_cover"
+  },
+  {
+    "Name": "BossBot_init2",
+    "Code": "gml_Script_BossBot_init2"
+  },
+  {
+    "Name": "BossBot_update",
+    "Code": "gml_Script_BossBot_update"
+  },
+  {
+    "Name": "BossBot_update_1",
+    "Code": "gml_Script_BossBot_update_1"
+  },
+  {
+    "Name": "BossBot_update_2",
+    "Code": "gml_Script_BossBot_update_2"
+  },
+  {
+    "Name": "BossBot_udp",
+    "Code": "gml_Script_BossBot_udp"
+  },
+  {
+    "Name": "Bubble_end",
+    "Code": "gml_Script_Bubble_end"
+  },
+  {
+    "Name": "Bubble_init2",
+    "Code": "gml_Script_Bubble_init2"
+  },
+  {
+    "Name": "Bubble_cling_init",
+    "Code": "gml_Script_Bubble_cling_init"
+  },
+  {
+    "Name": "Bubble_update",
+    "Code": "gml_Script_Bubble_update"
+  },
+  {
+    "Name": "Bubble_cling_update_1a",
+    "Code": "gml_Script_Bubble_cling_update_1a"
+  },
+  {
+    "Name": "Bubble_cling_update_2a",
+    "Code": "gml_Script_Bubble_cling_update_2a"
+  },
+  {
+    "Name": "Bubble_cling_update_3a",
+    "Code": "gml_Script_Bubble_cling_update_3a"
+  },
+  {
+    "Name": "Bubble_cling_update_4a",
+    "Code": "gml_Script_Bubble_cling_update_4a"
+  },
+  {
+    "Name": "Bubble_udp",
+    "Code": "gml_Script_Bubble_udp"
+  },
+  {
+    "Name": "Bubble_draw",
+    "Code": "gml_Script_Bubble_draw"
+  },
+  {
+    "Name": "Capper_init",
+    "Code": "gml_Script_Capper_init"
+  },
+  {
+    "Name": "Capper_update",
+    "Code": "gml_Script_Capper_update"
+  },
+  {
+    "Name": "Capper_udp",
+    "Code": "gml_Script_Capper_udp"
+  },
+  {
+    "Name": "Capper_draw",
+    "Code": "gml_Script_Capper_draw"
+  },
+  {
+    "Name": "Daira_init2",
+    "Code": "gml_Script_Daira_init2"
+  },
+  {
+    "Name": "Daira_update",
+    "Code": "gml_Script_Daira_update"
+  },
+  {
+    "Name": "Daira_udp",
+    "Code": "gml_Script_Daira_udp"
+  },
+  {
+    "Name": "Daira_draw",
+    "Code": "gml_Script_Daira_draw"
+  },
+  {
+    "Name": "Deeler_end",
+    "Code": "gml_Script_Deeler_end"
+  },
+  {
+    "Name": "Deeler_init2",
+    "Code": "gml_Script_Deeler_init2"
+  },
+  {
+    "Name": "Deeler_update",
+    "Code": "gml_Script_Deeler_update"
+  },
+  {
+    "Name": "Deeler_update_OG",
+    "Code": "gml_Script_Deeler_update_OG"
+  },
+  {
+    "Name": "Deeler_udp",
+    "Code": "gml_Script_Deeler_udp"
+  },
+  {
+    "Name": "Deeler_draw",
+    "Code": "gml_Script_Deeler_draw"
+  },
+  {
+    "Name": "Doomknocker_init2",
+    "Code": "gml_Script_Doomknocker_init2"
+  },
+  {
+    "Name": "Doomknocker_update",
+    "Code": "gml_Script_Doomknocker_update"
+  },
+  {
+    "Name": "Doomknocker_udp",
+    "Code": "gml_Script_Doomknocker_udp"
+  },
+  {
+    "Name": "Doomknocker_draw",
+    "Code": "gml_Script_Doomknocker_draw"
+  },
+  {
+    "Name": "Fenser_init1",
+    "Code": "gml_Script_Fenser_init1"
+  },
+  {
+    "Name": "Fenser_init2",
+    "Code": "gml_Script_Fenser_init2"
+  },
+  {
+    "Name": "Fenser_update",
+    "Code": "gml_Script_Fenser_update"
+  },
+  {
+    "Name": "Fenser_update_OG",
+    "Code": "gml_Script_Fenser_update_OG"
+  },
+  {
+    "Name": "Fokka_end",
+    "Code": "gml_Script_Fokka_end"
+  },
+  {
+    "Name": "Fokka_init2",
+    "Code": "gml_Script_Fokka_init2"
+  },
+  {
+    "Name": "Fokka_update",
+    "Code": "gml_Script_Fokka_update"
+  },
+  {
+    "Name": "Fokka_udp",
+    "Code": "gml_Script_Fokka_udp"
+  },
+  {
+    "Name": "Fokka_draw",
+    "Code": "gml_Script_Fokka_draw"
+  },
+  {
+    "Name": "Fokkeru_init2",
+    "Code": "gml_Script_Fokkeru_init2"
+  },
+  {
+    "Name": "Fokkeru_update",
+    "Code": "gml_Script_Fokkeru_update"
+  },
+  {
+    "Name": "Fokkeru_udp",
+    "Code": "gml_Script_Fokkeru_udp"
+  },
+  {
+    "Name": "Fokkeru_draw",
+    "Code": "gml_Script_Fokkeru_draw"
+  },
+  {
+    "Name": "Geldarm_init2",
+    "Code": "gml_Script_Geldarm_init2"
+  },
+  {
+    "Name": "Geldarm_update",
+    "Code": "gml_Script_Geldarm_update"
+  },
+  {
+    "Name": "Geldarm_update_scrunchHB",
+    "Code": "gml_Script_Geldarm_update_scrunchHB"
+  },
+  {
+    "Name": "Geldarm_udp",
+    "Code": "gml_Script_Geldarm_udp"
+  },
+  {
+    "Name": "Geldarm_draw",
+    "Code": "gml_Script_Geldarm_draw"
+  },
+  {
+    "Name": "Gellzem_end",
+    "Code": "gml_Script_Gellzem_end"
+  },
+  {
+    "Name": "Gellzem_init2",
+    "Code": "gml_Script_Gellzem_init2"
+  },
+  {
+    "Name": "Gellzem_update",
+    "Code": "gml_Script_Gellzem_update"
+  },
+  {
+    "Name": "Gellzem_udp",
+    "Code": "gml_Script_Gellzem_udp"
+  },
+  {
+    "Name": "Gellzem_draw",
+    "Code": "gml_Script_Gellzem_draw"
+  },
+  {
+    "Name": "Geru_init2",
+    "Code": "gml_Script_Geru_init2"
+  },
+  {
+    "Name": "Geru_update",
+    "Code": "gml_Script_Geru_update"
+  },
+  {
+    "Name": "Geru_udp",
+    "Code": "gml_Script_Geru_udp"
+  },
+  {
+    "Name": "Geru_draw",
+    "Code": "gml_Script_Geru_draw"
+  },
+  {
+    "Name": "RockGeru_init2",
+    "Code": "gml_Script_RockGeru_init2"
+  },
+  {
+    "Name": "RockGeru_update",
+    "Code": "gml_Script_RockGeru_update"
+  },
+  {
+    "Name": "RockGeru_udp",
+    "Code": "gml_Script_RockGeru_udp"
+  },
+  {
+    "Name": "RockGeru_draw",
+    "Code": "gml_Script_RockGeru_draw"
+  },
+  {
+    "Name": "Girubokku_init2",
+    "Code": "gml_Script_Girubokku_init2"
+  },
+  {
+    "Name": "Girubokku_update",
+    "Code": "gml_Script_Girubokku_update"
+  },
+  {
+    "Name": "Girubokku_udp",
+    "Code": "gml_Script_Girubokku_udp"
+  },
+  {
+    "Name": "Goriya_init2",
+    "Code": "gml_Script_Goriya_init2"
+  },
+  {
+    "Name": "Goriya_update",
+    "Code": "gml_Script_Goriya_update"
+  },
+  {
+    "Name": "Goriya_udp",
+    "Code": "gml_Script_Goriya_udp"
+  },
+  {
+    "Name": "Goriya_draw",
+    "Code": "gml_Script_Goriya_draw"
+  },
+  {
+    "Name": "Growkke_end",
+    "Code": "gml_Script_Growkke_end"
+  },
+  {
+    "Name": "Growkke_init1",
+    "Code": "gml_Script_Growkke_init1"
+  },
+  {
+    "Name": "Growkke_init2",
+    "Code": "gml_Script_Growkke_init2"
+  },
+  {
+    "Name": "Growkke_update",
+    "Code": "gml_Script_Growkke_update"
+  },
+  {
+    "Name": "Growkke_udp",
+    "Code": "gml_Script_Growkke_udp"
+  },
+  {
+    "Name": "Growkke_draw",
+    "Code": "gml_Script_Growkke_draw"
+  },
+  {
+    "Name": "Grunt_init2",
+    "Code": "gml_Script_Grunt_init2"
+  },
+  {
+    "Name": "Grunt_update",
+    "Code": "gml_Script_Grunt_update"
+  },
+  {
+    "Name": "Grunt_udp",
+    "Code": "gml_Script_Grunt_udp"
+  },
+  {
+    "Name": "Grunt_draw",
+    "Code": "gml_Script_Grunt_draw"
+  },
+  {
+    "Name": "Guma_init2",
+    "Code": "gml_Script_Guma_init2"
+  },
+  {
+    "Name": "Guma_update",
+    "Code": "gml_Script_Guma_update"
+  },
+  {
+    "Name": "Guma_udp",
+    "Code": "gml_Script_Guma_udp"
+  },
+  {
+    "Name": "Guma_draw",
+    "Code": "gml_Script_Guma_draw"
+  },
+  {
+    "Name": "IronKnuckle_end",
+    "Code": "gml_Script_IronKnuckle_end"
+  },
+  {
+    "Name": "IronKnuckle_init2",
+    "Code": "gml_Script_IronKnuckle_init2"
+  },
+  {
+    "Name": "IronKnuckle_update",
+    "Code": "gml_Script_IronKnuckle_update"
+  },
+  {
+    "Name": "IronKnuckle_update_ShieldHB_idx",
+    "Code": "gml_Script_IronKnuckle_update_ShieldHB_idx"
+  },
+  {
+    "Name": "IronKnuckle_udp",
+    "Code": "gml_Script_IronKnuckle_udp"
+  },
+  {
+    "Name": "IronKnuckle_draw",
+    "Code": "gml_Script_IronKnuckle_draw"
+  },
+  {
+    "Name": "Leever_init2",
+    "Code": "gml_Script_Leever_init2"
+  },
+  {
+    "Name": "Leever_update",
+    "Code": "gml_Script_Leever_update"
+  },
+  {
+    "Name": "Leever_udp",
+    "Code": "gml_Script_Leever_udp"
+  },
+  {
+    "Name": "Leever_in_ground_y",
+    "Code": "gml_Script_Leever_in_ground_y"
+  },
+  {
+    "Name": "Lowder_init2",
+    "Code": "gml_Script_Lowder_init2"
+  },
+  {
+    "Name": "Lowder_update",
+    "Code": "gml_Script_Lowder_update"
+  },
+  {
+    "Name": "Lowder_update_OG",
+    "Code": "gml_Script_Lowder_update_OG"
+  },
+  {
+    "Name": "Lowder_udp",
+    "Code": "gml_Script_Lowder_udp"
+  },
+  {
+    "Name": "Magnot_init2",
+    "Code": "gml_Script_Magnot_init2"
+  },
+  {
+    "Name": "Magnot_update",
+    "Code": "gml_Script_Magnot_update"
+  },
+  {
+    "Name": "Magnot_udp",
+    "Code": "gml_Script_Magnot_udp"
+  },
+  {
+    "Name": "Magnot_draw",
+    "Code": "gml_Script_Magnot_draw"
+  },
+  {
+    "Name": "Mago_init2",
+    "Code": "gml_Script_Mago_init2"
+  },
+  {
+    "Name": "Mago_update",
+    "Code": "gml_Script_Mago_update"
+  },
+  {
+    "Name": "Mago_udp",
+    "Code": "gml_Script_Mago_udp"
+  },
+  {
+    "Name": "Mau_init2",
+    "Code": "gml_Script_Mau_init2"
+  },
+  {
+    "Name": "Mau_update",
+    "Code": "gml_Script_Mau_update"
+  },
+  {
+    "Name": "Mau_udp",
+    "Code": "gml_Script_Mau_udp"
+  },
+  {
+    "Name": "Megmat_init2",
+    "Code": "gml_Script_Megmat_init2"
+  },
+  {
+    "Name": "Megmat_update",
+    "Code": "gml_Script_Megmat_update"
+  },
+  {
+    "Name": "Megmat_udp",
+    "Code": "gml_Script_Megmat_udp"
+  },
+  {
+    "Name": "Moa_init2",
+    "Code": "gml_Script_Moa_init2"
+  },
+  {
+    "Name": "Moa_update",
+    "Code": "gml_Script_Moa_update"
+  },
+  {
+    "Name": "Moa_udp",
+    "Code": "gml_Script_Moa_udp"
+  },
+  {
+    "Name": "Moa_draw",
+    "Code": "gml_Script_Moa_draw"
+  },
+  {
+    "Name": "FieryMoa_init2",
+    "Code": "gml_Script_FieryMoa_init2"
+  },
+  {
+    "Name": "FieryMoa_update",
+    "Code": "gml_Script_FieryMoa_update"
+  },
+  {
+    "Name": "Moblin_init2",
+    "Code": "gml_Script_Moblin_init2"
+  },
+  {
+    "Name": "Moblin_update",
+    "Code": "gml_Script_Moblin_update"
+  },
+  {
+    "Name": "Moblin_udp",
+    "Code": "gml_Script_Moblin_udp"
+  },
+  {
+    "Name": "Moblin_draw",
+    "Code": "gml_Script_Moblin_draw"
+  },
+  {
+    "Name": "Moby_init2",
+    "Code": "gml_Script_Moby_init2"
+  },
+  {
+    "Name": "Moby_update",
+    "Code": "gml_Script_Moby_update"
+  },
+  {
+    "Name": "Moby_udp",
+    "Code": "gml_Script_Moby_udp"
+  },
+  {
+    "Name": "Myu_init2",
+    "Code": "gml_Script_Myu_init2"
+  },
+  {
+    "Name": "Myu_update",
+    "Code": "gml_Script_Myu_update"
+  },
+  {
+    "Name": "Myu_udp",
+    "Code": "gml_Script_Myu_udp"
+  },
+  {
+    "Name": "Octorok_init2",
+    "Code": "gml_Script_Octorok_init2"
+  },
+  {
+    "Name": "Octorok_update",
+    "Code": "gml_Script_Octorok_update"
+  },
+  {
+    "Name": "Octorok_udp",
+    "Code": "gml_Script_Octorok_udp"
+  },
+  {
+    "Name": "Ra_init2",
+    "Code": "gml_Script_Ra_init2"
+  },
+  {
+    "Name": "Ra_update",
+    "Code": "gml_Script_Ra_update"
+  },
+  {
+    "Name": "Ra_update_1a",
+    "Code": "gml_Script_Ra_update_1a"
+  },
+  {
+    "Name": "Slog_udp",
+    "Code": "gml_Script_Slog_udp"
+  },
+  {
+    "Name": "Snaraa_end",
+    "Code": "gml_Script_Snaraa_end"
+  },
+  {
+    "Name": "Snaraa_init1",
+    "Code": "gml_Script_Snaraa_init1"
+  },
+  {
+    "Name": "Snaraa_init2",
+    "Code": "gml_Script_Snaraa_init2"
+  },
+  {
+    "Name": "Snaraa_update",
+    "Code": "gml_Script_Snaraa_update"
+  },
+  {
+    "Name": "Snaraa_update_1",
+    "Code": "gml_Script_Snaraa_update_1"
+  },
+  {
+    "Name": "Snaraa_update_2",
+    "Code": "gml_Script_Snaraa_update_2"
+  },
+  {
+    "Name": "Snaraa_update_3",
+    "Code": "gml_Script_Snaraa_update_3"
+  },
+  {
+    "Name": "Snaraa_update_4",
+    "Code": "gml_Script_Snaraa_update_4"
+  },
+  {
+    "Name": "Snaraa_udp",
+    "Code": "gml_Script_Snaraa_udp"
+  },
+  {
+    "Name": "Snaraa_draw",
+    "Code": "gml_Script_Snaraa_draw"
+  },
+  {
+    "Name": "Stalfoon_init2",
+    "Code": "gml_Script_Stalfoon_init2"
+  },
+  {
+    "Name": "Stalfoon_update",
+    "Code": "gml_Script_Stalfoon_update"
+  },
+  {
+    "Name": "Stalfoon_update_Old1",
+    "Code": "gml_Script_Stalfoon_update_Old1"
+  },
+  {
+    "Name": "Stalfoon_udp",
+    "Code": "gml_Script_Stalfoon_udp"
+  },
+  {
+    "Name": "Stalfoon_draw",
+    "Code": "gml_Script_Stalfoon_draw"
+  },
+  {
+    "Name": "Stalfos_end",
+    "Code": "gml_Script_Stalfos_end"
+  },
+  {
+    "Name": "Stalfos_init2",
+    "Code": "gml_Script_Stalfos_init2"
+  },
+  {
+    "Name": "Stalfos_update",
+    "Code": "gml_Script_Stalfos_update"
+  },
+  {
+    "Name": "Stalfos_udp",
+    "Code": "gml_Script_Stalfos_udp"
+  },
+  {
+    "Name": "Stalfos_draw",
+    "Code": "gml_Script_Stalfos_draw"
+  },
+  {
+    "Name": "Stallakk_init1",
+    "Code": "gml_Script_Stallakk_init1"
+  },
+  {
+    "Name": "Stallakk_init2",
+    "Code": "gml_Script_Stallakk_init2"
+  },
+  {
+    "Name": "Stallakk_update",
+    "Code": "gml_Script_Stallakk_update"
+  },
+  {
+    "Name": "Stallakk_udp",
+    "Code": "gml_Script_Stallakk_udp"
+  },
+  {
+    "Name": "Stallakk_draw",
+    "Code": "gml_Script_Stallakk_draw"
+  },
+  {
+    "Name": "Tektite_init2",
+    "Code": "gml_Script_Tektite_init2"
+  },
+  {
+    "Name": "Tektite_update",
+    "Code": "gml_Script_Tektite_update"
+  },
+  {
+    "Name": "Tektite_udp",
+    "Code": "gml_Script_Tektite_udp"
+  },
+  {
+    "Name": "Tektite_draw",
+    "Code": "gml_Script_Tektite_draw"
+  },
+  {
+    "Name": "TonnA_end",
+    "Code": "gml_Script_TonnA_end"
+  },
+  {
+    "Name": "TonnA_init1",
+    "Code": "gml_Script_TonnA_init1"
+  },
+  {
+    "Name": "TonnA_init2",
+    "Code": "gml_Script_TonnA_init2"
+  },
+  {
+    "Name": "TonnA_update",
+    "Code": "gml_Script_TonnA_update"
+  },
+  {
+    "Name": "TonnA_udp",
+    "Code": "gml_Script_TonnA_udp"
+  },
+  {
+    "Name": "TonnA_draw",
+    "Code": "gml_Script_TonnA_draw"
+  },
+  {
+    "Name": "TyellManager_end",
+    "Code": "gml_Script_TyellManager_end"
+  },
+  {
+    "Name": "TyellManager_init1",
+    "Code": "gml_Script_TyellManager_init1"
+  },
+  {
+    "Name": "TyellManager_init2",
+    "Code": "gml_Script_TyellManager_init2"
+  },
+  {
+    "Name": "TyellManager_update",
+    "Code": "gml_Script_TyellManager_update"
+  },
+  {
+    "Name": "Tyell_end",
+    "Code": "gml_Script_Tyell_end"
+  },
+  {
+    "Name": "Tyell_init1",
+    "Code": "gml_Script_Tyell_init1"
+  },
+  {
+    "Name": "Tyell_init2",
+    "Code": "gml_Script_Tyell_init2"
+  },
+  {
+    "Name": "Tyell_update",
+    "Code": "gml_Script_Tyell_update"
+  },
+  {
+    "Name": "Tyell_update_1",
+    "Code": "gml_Script_Tyell_update_1"
+  },
+  {
+    "Name": "Tyell_udp",
+    "Code": "gml_Script_Tyell_udp"
+  },
+  {
+    "Name": "Tyell_draw",
+    "Code": "gml_Script_Tyell_draw"
+  },
+  {
+    "Name": "Wheep_init1",
+    "Code": "gml_Script_Wheep_init1"
+  },
+  {
+    "Name": "Wheep_init2",
+    "Code": "gml_Script_Wheep_init2"
+  },
+  {
+    "Name": "Wheep_update",
+    "Code": "gml_Script_Wheep_update"
+  },
+  {
+    "Name": "Wheep_udp",
+    "Code": "gml_Script_Wheep_udp"
+  },
+  {
+    "Name": "Wheep_draw",
+    "Code": "gml_Script_Wheep_draw"
+  },
+  {
+    "Name": "Wizard_init2",
+    "Code": "gml_Script_Wizard_init2"
+  },
+  {
+    "Name": "Wizard_update",
+    "Code": "gml_Script_Wizard_update"
+  },
+  {
+    "Name": "Wizard_udp",
+    "Code": "gml_Script_Wizard_udp"
+  },
+  {
+    "Name": "Wosu_init2",
+    "Code": "gml_Script_Wosu_init2"
+  },
+  {
+    "Name": "Wosu_update",
+    "Code": "gml_Script_Wosu_update"
+  },
+  {
+    "Name": "Wosu_udp",
+    "Code": "gml_Script_Wosu_udp"
+  },
+  {
+    "Name": "Zora_init2",
+    "Code": "gml_Script_Zora_init2"
+  },
+  {
+    "Name": "Zora_update",
+    "Code": "gml_Script_Zora_update"
+  },
+  {
+    "Name": "Zora_udp",
+    "Code": "gml_Script_Zora_udp"
+  },
+  {
+    "Name": "Zora_draw",
+    "Code": "gml_Script_Zora_draw"
+  },
+  {
+    "Name": "enemy_spawn_1",
+    "Code": "gml_Script_enemy_spawn_1"
+  },
+  {
+    "Name": "enemy_spawn_2",
+    "Code": "gml_Script_enemy_spawn_2"
+  },
+  {
+    "Name": "Spawner_Bago_init1",
+    "Code": "gml_Script_Spawner_Bago_init1"
+  },
+  {
+    "Name": "Spawner_Bago_init2",
+    "Code": "gml_Script_Spawner_Bago_init2"
+  },
+  {
+    "Name": "Spawner_Bago_update",
+    "Code": "gml_Script_Spawner_Bago_update"
+  },
+  {
+    "Name": "Spawner_Boggnipp_init1",
+    "Code": "gml_Script_Spawner_Boggnipp_init1"
+  },
+  {
+    "Name": "Spawner_Boggnipp_init2",
+    "Code": "gml_Script_Spawner_Boggnipp_init2"
+  },
+  {
+    "Name": "Spawner_Boggnipp_update",
+    "Code": "gml_Script_Spawner_Boggnipp_update"
+  },
+  {
+    "Name": "Spawner_PoisonBubble_init2",
+    "Code": "gml_Script_Spawner_PoisonBubble_init2"
+  },
+  {
+    "Name": "Spawner_PoisonBubble_update",
+    "Code": "gml_Script_Spawner_PoisonBubble_update"
+  },
+  {
+    "Name": "Spawner_Bullet_init2",
+    "Code": "gml_Script_Spawner_Bullet_init2"
+  },
+  {
+    "Name": "Spawner_Bullet_update",
+    "Code": "gml_Script_Spawner_Bullet_update"
+  },
+  {
+    "Name": "Spawner_Bullet_end",
+    "Code": "gml_Script_Spawner_Bullet_end"
+  },
+  {
+    "Name": "Spawner_Drop_end",
+    "Code": "gml_Script_Spawner_Drop_end"
+  },
+  {
+    "Name": "Spawner_Drop_init2",
+    "Code": "gml_Script_Spawner_Drop_init2"
+  },
+  {
+    "Name": "Spawner_Drop_update",
+    "Code": "gml_Script_Spawner_Drop_update"
+  },
+  {
+    "Name": "Spawner_Drop_udp",
+    "Code": "gml_Script_Spawner_Drop_udp"
+  },
+  {
+    "Name": "Spawner_Drop_draw",
+    "Code": "gml_Script_Spawner_Drop_draw"
+  },
+  {
+    "Name": "Spawner_Grunt_init2",
+    "Code": "gml_Script_Spawner_Grunt_init2"
+  },
+  {
+    "Name": "Spawner_Grunt_update",
+    "Code": "gml_Script_Spawner_Grunt_update"
+  },
+  {
+    "Name": "Spawner_Mau_init2",
+    "Code": "gml_Script_Spawner_Mau_init2"
+  },
+  {
+    "Name": "Spawner_Mau_update",
+    "Code": "gml_Script_Spawner_Mau_update"
+  },
+  {
+    "Name": "Spawner_Moby_init2",
+    "Code": "gml_Script_Spawner_Moby_init2"
+  },
+  {
+    "Name": "Spawner_Moby_update",
+    "Code": "gml_Script_Spawner_Moby_update"
+  },
+  {
+    "Name": "Spawner_Rock_end",
+    "Code": "gml_Script_Spawner_Rock_end"
+  },
+  {
+    "Name": "Spawner_Rock_init2",
+    "Code": "gml_Script_Spawner_Rock_init2"
+  },
+  {
+    "Name": "Spawner_Rock_update",
+    "Code": "gml_Script_Spawner_Rock_update"
+  },
+  {
+    "Name": "Spawner_Wosu_init1",
+    "Code": "gml_Script_Spawner_Wosu_init1"
+  },
+  {
+    "Name": "Spawner_Wosu_init2",
+    "Code": "gml_Script_Spawner_Wosu_init2"
+  },
+  {
+    "Name": "Spawner_Wosu_update",
+    "Code": "gml_Script_Spawner_Wosu_update"
+  },
+  {
+    "Name": "SpikeTrap_out_of_bounds",
+    "Code": "gml_Script_SpikeTrap_out_of_bounds"
+  },
+  {
+    "Name": "SpikeTrapA_init2",
+    "Code": "gml_Script_SpikeTrapA_init2"
+  },
+  {
+    "Name": "SpikeTrapA_update",
+    "Code": "gml_Script_SpikeTrapA_update"
+  },
+  {
+    "Name": "SpikeTrapA_udp",
+    "Code": "gml_Script_SpikeTrapA_udp"
+  },
+  {
+    "Name": "SpikeTrapA_draw",
+    "Code": "gml_Script_SpikeTrapA_draw"
+  },
+  {
+    "Name": "SpikeTrapB_init2",
+    "Code": "gml_Script_SpikeTrapB_init2"
+  },
+  {
+    "Name": "SpikeTrapB_update",
+    "Code": "gml_Script_SpikeTrapB_update"
+  },
+  {
+    "Name": "SpikeTrapB_udp",
+    "Code": "gml_Script_SpikeTrapB_udp"
+  },
+  {
+    "Name": "SpikeTrapC_end",
+    "Code": "gml_Script_SpikeTrapC_end"
+  },
+  {
+    "Name": "SpikeTrapC_init1",
+    "Code": "gml_Script_SpikeTrapC_init1"
+  },
+  {
+    "Name": "SpikeTrapC_init2",
+    "Code": "gml_Script_SpikeTrapC_init2"
+  },
+  {
+    "Name": "SpikeTrapC_update",
+    "Code": "gml_Script_SpikeTrapC_update"
+  },
+  {
+    "Name": "SpikeTrapC_udp",
+    "Code": "gml_Script_SpikeTrapC_udp"
+  },
+  {
+    "Name": "SpikeTrapC_draw",
+    "Code": "gml_Script_SpikeTrapC_draw"
+  },
+  {
+    "Name": "SpikeTrapD_end",
+    "Code": "gml_Script_SpikeTrapD_end"
+  },
+  {
+    "Name": "SpikeTrapD_init1",
+    "Code": "gml_Script_SpikeTrapD_init1"
+  },
+  {
+    "Name": "SpikeTrapD_init2",
+    "Code": "gml_Script_SpikeTrapD_init2"
+  },
+  {
+    "Name": "SpikeTrapD_update",
+    "Code": "gml_Script_SpikeTrapD_update"
+  },
+  {
+    "Name": "SpikeTrapD_udp",
+    "Code": "gml_Script_SpikeTrapD_udp"
+  },
+  {
+    "Name": "SpikeTrapD_draw",
+    "Code": "gml_Script_SpikeTrapD_draw"
+  },
+  {
+    "Name": "FireRope_init1",
+    "Code": "gml_Script_FireRope_init1"
+  },
+  {
+    "Name": "FireRope_init2",
+    "Code": "gml_Script_FireRope_init2"
+  },
+  {
+    "Name": "FireRope_update",
+    "Code": "gml_Script_FireRope_update"
+  },
+  {
+    "Name": "FireRope_udp",
+    "Code": "gml_Script_FireRope_udp"
+  },
+  {
+    "Name": "FireRope_draw",
+    "Code": "gml_Script_FireRope_draw"
+  },
+  {
+    "Name": "colliding_FireRope",
+    "Code": "gml_Script_colliding_FireRope"
+  },
+  {
+    "Name": "Kakusu_end",
+    "Code": "gml_Script_Kakusu_end"
+  },
+  {
+    "Name": "Kakusu_init",
+    "Code": "gml_Script_Kakusu_init"
+  },
+  {
+    "Name": "Kakusu_init2",
+    "Code": "gml_Script_Kakusu_init2"
+  },
+  {
+    "Name": "Kakusu_step",
+    "Code": "gml_Script_Kakusu_step"
+  },
+  {
+    "Name": "Kakusu_update",
+    "Code": "gml_Script_Kakusu_update"
+  },
+  {
+    "Name": "Kakusu_update_defeated",
+    "Code": "gml_Script_Kakusu_update_defeated"
+  },
+  {
+    "Name": "Kakusu_udp",
+    "Code": "gml_Script_Kakusu_udp"
+  },
+  {
+    "Name": "Kakusu_draw",
+    "Code": "gml_Script_Kakusu_draw"
+  },
+  {
+    "Name": "Kakusu001_end",
+    "Code": "gml_Script_Kakusu001_end"
+  },
+  {
+    "Name": "Kakusu001_init2",
+    "Code": "gml_Script_Kakusu001_init2"
+  },
+  {
+    "Name": "Kakusu001_update",
+    "Code": "gml_Script_Kakusu001_update"
+  },
+  {
+    "Name": "Kakusu001_draw",
+    "Code": "gml_Script_Kakusu001_draw"
+  },
+  {
+    "Name": "Kakusu001_draw_1",
+    "Code": "gml_Script_Kakusu001_draw_1"
+  },
+  {
+    "Name": "Kakusu002_init2",
+    "Code": "gml_Script_Kakusu002_init2"
+  },
+  {
+    "Name": "Kakusu003_init2",
+    "Code": "gml_Script_Kakusu003_init2"
+  },
+  {
+    "Name": "Kakusu004_init2",
+    "Code": "gml_Script_Kakusu004_init2"
+  },
+  {
+    "Name": "Kakusu005_init2",
+    "Code": "gml_Script_Kakusu005_init2"
+  },
+  {
+    "Name": "Kakusu005_update",
+    "Code": "gml_Script_Kakusu005_update"
+  },
+  {
+    "Name": "Kakusu006_init1",
+    "Code": "gml_Script_Kakusu006_init1"
+  },
+  {
+    "Name": "Kakusu006_init2",
+    "Code": "gml_Script_Kakusu006_init2"
+  },
+  {
+    "Name": "Kakusu006_update",
+    "Code": "gml_Script_Kakusu006_update"
+  },
+  {
+    "Name": "Kakusu007_init2",
+    "Code": "gml_Script_Kakusu007_init2"
+  },
+  {
+    "Name": "Kakusu008_init2",
+    "Code": "gml_Script_Kakusu008_init2"
+  },
+  {
+    "Name": "Kakusu009_init2",
+    "Code": "gml_Script_Kakusu009_init2"
+  },
+  {
+    "Name": "Kakusu010_init2",
+    "Code": "gml_Script_Kakusu010_init2"
+  },
+  {
+    "Name": "Kakusu011_init2",
+    "Code": "gml_Script_Kakusu011_init2"
+  },
+  {
+    "Name": "Kakusu011_update",
+    "Code": "gml_Script_Kakusu011_update"
+  },
+  {
+    "Name": "Kakusu012_init2",
+    "Code": "gml_Script_Kakusu012_init2"
+  },
+  {
+    "Name": "Kakusu013_init2",
+    "Code": "gml_Script_Kakusu013_init2"
+  },
+  {
+    "Name": "Kakusu013_update",
+    "Code": "gml_Script_Kakusu013_update"
+  },
+  {
+    "Name": "Kakusu014_init2",
+    "Code": "gml_Script_Kakusu014_init2"
+  },
+  {
+    "Name": "Kakusu014_update",
+    "Code": "gml_Script_Kakusu014_update"
+  },
+  {
+    "Name": "Kakusu014_udp",
+    "Code": "gml_Script_Kakusu014_udp"
+  },
+  {
+    "Name": "SmasherTrapManager_end",
+    "Code": "gml_Script_SmasherTrapManager_end"
+  },
+  {
+    "Name": "SmasherTrapManager_init1",
+    "Code": "gml_Script_SmasherTrapManager_init1"
+  },
+  {
+    "Name": "SmasherTrapManager_init2",
+    "Code": "gml_Script_SmasherTrapManager_init2"
+  },
+  {
+    "Name": "SmasherTrapManager_update",
+    "Code": "gml_Script_SmasherTrapManager_update"
+  },
+  {
+    "Name": "SmasherTrapManager_udp",
+    "Code": "gml_Script_SmasherTrapManager_udp"
+  },
+  {
+    "Name": "SmasherTrapManager_draw",
+    "Code": "gml_Script_SmasherTrapManager_draw"
+  },
+  {
+    "Name": "SmasherTrap01_end",
+    "Code": "gml_Script_SmasherTrap01_end"
+  },
+  {
+    "Name": "SmasherTrap01_init1",
+    "Code": "gml_Script_SmasherTrap01_init1"
+  },
+  {
+    "Name": "SmasherTrap01_init2",
+    "Code": "gml_Script_SmasherTrap01_init2"
+  },
+  {
+    "Name": "SmasherTrap01_init3",
+    "Code": "gml_Script_SmasherTrap01_init3"
+  },
+  {
+    "Name": "SmasherTrap01_update",
+    "Code": "gml_Script_SmasherTrap01_update"
+  },
+  {
+    "Name": "SmasherTrap01_update_ATTACK",
+    "Code": "gml_Script_SmasherTrap01_update_ATTACK"
+  },
+  {
+    "Name": "SmasherTrap01_udp",
+    "Code": "gml_Script_SmasherTrap01_udp"
+  },
+  {
+    "Name": "SmasherTrap01_draw",
+    "Code": "gml_Script_SmasherTrap01_draw"
+  },
+  {
+    "Name": "NPC_init1",
+    "Code": "gml_Script_NPC_init1"
+  },
+  {
+    "Name": "NPC_init2",
+    "Code": "gml_Script_NPC_init2"
+  },
+  {
+    "Name": "NPC_udp_1",
+    "Code": "gml_Script_NPC_udp_1"
+  },
+  {
+    "Name": "NPC_udp_2",
+    "Code": "gml_Script_NPC_udp_2"
+  },
+  {
+    "Name": "NPC_udp_Girubokku",
+    "Code": "gml_Script_NPC_udp_Girubokku"
+  },
+  {
+    "Name": "NPC_draw",
+    "Code": "gml_Script_NPC_draw"
+  },
+  {
+    "Name": "NPC_0_update",
+    "Code": "gml_Script_NPC_0_update"
+  },
+  {
+    "Name": "NPC_1_update",
+    "Code": "gml_Script_NPC_1_update"
+  },
+  {
+    "Name": "NPC_1_udp",
+    "Code": "gml_Script_NPC_1_udp"
+  },
+  {
+    "Name": "NPC_3_update",
+    "Code": "gml_Script_NPC_3_update"
+  },
+  {
+    "Name": "NPC_4_update",
+    "Code": "gml_Script_NPC_4_update"
+  },
+  {
+    "Name": "NPC_4_udp",
+    "Code": "gml_Script_NPC_4_udp"
+  },
+  {
+    "Name": "NPC_7_update",
+    "Code": "gml_Script_NPC_7_update"
+  },
+  {
+    "Name": "NPC_7_udp",
+    "Code": "gml_Script_NPC_7_udp"
+  },
+  {
+    "Name": "NPC_8_update",
+    "Code": "gml_Script_NPC_8_update"
+  },
+  {
+    "Name": "NPC_8_udp",
+    "Code": "gml_Script_NPC_8_udp"
+  },
+  {
+    "Name": "NPC_9_update",
+    "Code": "gml_Script_NPC_9_update"
+  },
+  {
+    "Name": "NPC_9_udp",
+    "Code": "gml_Script_NPC_9_udp"
+  },
+  {
+    "Name": "NPC_A_update",
+    "Code": "gml_Script_NPC_A_update"
+  },
+  {
+    "Name": "NPC_A_udp",
+    "Code": "gml_Script_NPC_A_udp"
+  },
+  {
+    "Name": "NPC_A_draw",
+    "Code": "gml_Script_NPC_A_draw"
+  },
+  {
+    "Name": "NPC_B_end",
+    "Code": "gml_Script_NPC_B_end"
+  },
+  {
+    "Name": "NPC_B_init",
+    "Code": "gml_Script_NPC_B_init"
+  },
+  {
+    "Name": "NPC_B_update",
+    "Code": "gml_Script_NPC_B_update"
+  },
+  {
+    "Name": "NPC_B_update_1",
+    "Code": "gml_Script_NPC_B_update_1"
+  },
+  {
+    "Name": "NPC_B_draw",
+    "Code": "gml_Script_NPC_B_draw"
+  },
+  {
+    "Name": "NPC_C_update",
+    "Code": "gml_Script_NPC_C_update"
+  },
+  {
+    "Name": "NPC_C_udp",
+    "Code": "gml_Script_NPC_C_udp"
+  },
+  {
+    "Name": "NPC_C_draw",
+    "Code": "gml_Script_NPC_C_draw"
+  },
+  {
+    "Name": "NPC_D_init2",
+    "Code": "gml_Script_NPC_D_init2"
+  },
+  {
+    "Name": "NPC_D_update",
+    "Code": "gml_Script_NPC_D_update"
+  },
+  {
+    "Name": "NPC_D_udp",
+    "Code": "gml_Script_NPC_D_udp"
+  },
+  {
+    "Name": "Zelda_init2",
+    "Code": "gml_Script_Zelda_init2"
+  },
+  {
+    "Name": "Zelda_update",
+    "Code": "gml_Script_Zelda_update"
+  },
+  {
+    "Name": "Zelda_update_talk_sound",
+    "Code": "gml_Script_Zelda_update_talk_sound"
+  },
+  {
+    "Name": "Zelda_udp",
+    "Code": "gml_Script_Zelda_udp"
+  },
+  {
+    "Name": "Zelda_draw",
+    "Code": "gml_Script_Zelda_draw"
+  },
+  {
+    "Name": "NPC_update_1",
+    "Code": "gml_Script_NPC_update_1"
+  },
+  {
+    "Name": "NPC_update_2",
+    "Code": "gml_Script_NPC_update_2"
+  },
+  {
+    "Name": "NPC_update_3",
+    "Code": "gml_Script_NPC_update_3"
+  },
+  {
+    "Name": "Merchant_update_1",
+    "Code": "gml_Script_Merchant_update_1"
+  },
+  {
+    "Name": "NPC_get_sub_sprite_idx",
+    "Code": "gml_Script_NPC_get_sub_sprite_idx"
+  },
+  {
+    "Name": "NPC_get_init_sprite",
+    "Code": "gml_Script_NPC_get_init_sprite"
+  },
+  {
+    "Name": "NPC_catch_item",
+    "Code": "gml_Script_NPC_catch_item"
+  },
+  {
+    "Name": "NPC_draw_door",
+    "Code": "gml_Script_NPC_draw_door"
+  },
+  {
+    "Name": "NPC_activate_dialogue",
+    "Code": "gml_Script_NPC_activate_dialogue"
+  },
+  {
+    "Name": "Spawner_NPC_init2",
+    "Code": "gml_Script_Spawner_NPC_init2"
+  },
+  {
+    "Name": "Spawner_NPC_update",
+    "Code": "gml_Script_Spawner_NPC_update"
+  },
+  {
+    "Name": "Item_init",
+    "Code": "gml_Script_Item_init"
+  },
+  {
+    "Name": "Item_init_2",
+    "Code": "gml_Script_Item_init_2"
+  },
+  {
+    "Name": "Item_update",
+    "Code": "gml_Script_Item_update"
+  },
+  {
+    "Name": "Item_update_1",
+    "Code": "gml_Script_Item_update_1"
+  },
+  {
+    "Name": "Item_update_vertical",
+    "Code": "gml_Script_Item_update_vertical"
+  },
+  {
+    "Name": "Item_udp",
+    "Code": "gml_Script_Item_udp"
+  },
+  {
+    "Name": "Item_draw",
+    "Code": "gml_Script_Item_draw"
+  },
+  {
+    "Name": "item_acquired",
+    "Code": "gml_Script_item_acquired"
+  },
+  {
+    "Name": "spawn_boss_key",
+    "Code": "gml_Script_spawn_boss_key"
+  },
+  {
+    "Name": "get_bottle_bubbling_frame",
+    "Code": "gml_Script_get_bottle_bubbling_frame"
+  },
+  {
+    "Name": "FlowerItemAnim_get_spr",
+    "Code": "gml_Script_FlowerItemAnim_get_spr"
+  },
+  {
+    "Name": "SpawnByStab_init2",
+    "Code": "gml_Script_SpawnByStab_init2"
+  },
+  {
+    "Name": "SpawnByStab_update",
+    "Code": "gml_Script_SpawnByStab_update"
+  },
+  {
+    "Name": "Elevator_end",
+    "Code": "gml_Script_Elevator_end"
+  },
+  {
+    "Name": "ElevatorA_init1",
+    "Code": "gml_Script_ElevatorA_init1"
+  },
+  {
+    "Name": "Elevator_init2",
+    "Code": "gml_Script_Elevator_init2"
+  },
+  {
+    "Name": "ElevatorA_init_1",
+    "Code": "gml_Script_ElevatorA_init_1"
+  },
+  {
+    "Name": "Elevator_update",
+    "Code": "gml_Script_Elevator_update"
+  },
+  {
+    "Name": "Elevator_update_1",
+    "Code": "gml_Script_Elevator_update_1"
+  },
+  {
+    "Name": "Elevator_update_Old2",
+    "Code": "gml_Script_Elevator_update_Old2"
+  },
+  {
+    "Name": "Elevator_update_Old1",
+    "Code": "gml_Script_Elevator_update_Old1"
+  },
+  {
+    "Name": "Elevator_udp",
+    "Code": "gml_Script_Elevator_udp"
+  },
+  {
+    "Name": "Elevator_draw",
+    "Code": "gml_Script_Elevator_draw"
+  },
+  {
+    "Name": "ElevatorB_init1",
+    "Code": "gml_Script_ElevatorB_init1"
+  },
+  {
+    "Name": "ElevatorB_init2",
+    "Code": "gml_Script_ElevatorB_init2"
+  },
+  {
+    "Name": "ElevatorB_update",
+    "Code": "gml_Script_ElevatorB_update"
+  },
+  {
+    "Name": "ElevatorB_udp",
+    "Code": "gml_Script_ElevatorB_udp"
+  },
+  {
+    "Name": "ElevatorB_draw",
+    "Code": "gml_Script_ElevatorB_draw"
+  },
+  {
+    "Name": "LockedDoor_init2",
+    "Code": "gml_Script_LockedDoor_init2"
+  },
+  {
+    "Name": "LockedDoor_update",
+    "Code": "gml_Script_LockedDoor_update"
+  },
+  {
+    "Name": "LockedDoor_update_OG",
+    "Code": "gml_Script_LockedDoor_update_OG"
+  },
+  {
+    "Name": "LockedDoor_udp",
+    "Code": "gml_Script_LockedDoor_udp"
+  },
+  {
+    "Name": "LockedDoor_draw",
+    "Code": "gml_Script_LockedDoor_draw"
+  },
+  {
+    "Name": "RestoreFairy_init2",
+    "Code": "gml_Script_RestoreFairy_init2"
+  },
+  {
+    "Name": "RestoreFairy_update",
+    "Code": "gml_Script_RestoreFairy_update"
+  },
+  {
+    "Name": "RestoreFairy_udp",
+    "Code": "gml_Script_RestoreFairy_udp"
+  },
+  {
+    "Name": "CrystalHolder_end",
+    "Code": "gml_Script_CrystalHolder_end"
+  },
+  {
+    "Name": "CrystalHolder_init2",
+    "Code": "gml_Script_CrystalHolder_init2"
+  },
+  {
+    "Name": "CrystalHolder_update",
+    "Code": "gml_Script_CrystalHolder_update"
+  },
+  {
+    "Name": "CrystalHolder_udp",
+    "Code": "gml_Script_CrystalHolder_udp"
+  },
+  {
+    "Name": "crystal_is_placed",
+    "Code": "gml_Script_crystal_is_placed"
+  },
+  {
+    "Name": "Barrier_end",
+    "Code": "gml_Script_Barrier_end"
+  },
+  {
+    "Name": "Barrier_init2",
+    "Code": "gml_Script_Barrier_init2"
+  },
+  {
+    "Name": "Barrier_update",
+    "Code": "gml_Script_Barrier_update"
+  },
+  {
+    "Name": "Barrier_update_1",
+    "Code": "gml_Script_Barrier_update_1"
+  },
+  {
+    "Name": "Barrier_update_2",
+    "Code": "gml_Script_Barrier_update_2"
+  },
+  {
+    "Name": "Barrier_update_2a",
+    "Code": "gml_Script_Barrier_update_2a"
+  },
+  {
+    "Name": "Barrier_udp",
+    "Code": "gml_Script_Barrier_udp"
+  },
+  {
+    "Name": "Barrier_draw",
+    "Code": "gml_Script_Barrier_draw"
+  },
+  {
+    "Name": "Barrier2_end",
+    "Code": "gml_Script_Barrier2_end"
+  },
+  {
+    "Name": "Barrier2_init1",
+    "Code": "gml_Script_Barrier2_init1"
+  },
+  {
+    "Name": "Barrier2_init2",
+    "Code": "gml_Script_Barrier2_init2"
+  },
+  {
+    "Name": "Barrier2_update",
+    "Code": "gml_Script_Barrier2_update"
+  },
+  {
+    "Name": "Barrier2_udp",
+    "Code": "gml_Script_Barrier2_udp"
+  },
+  {
+    "Name": "Barrier2_draw",
+    "Code": "gml_Script_Barrier2_draw"
+  },
+  {
+    "Name": "FallingBlock_init2",
+    "Code": "gml_Script_FallingBlock_init2"
+  },
+  {
+    "Name": "FallingBlock_update",
+    "Code": "gml_Script_FallingBlock_update"
+  },
+  {
+    "Name": "FallingBlock_udp",
+    "Code": "gml_Script_FallingBlock_udp"
+  },
+  {
+    "Name": "BlockB_end",
+    "Code": "gml_Script_BlockB_end"
+  },
+  {
+    "Name": "BlockB_init2",
+    "Code": "gml_Script_BlockB_init2"
+  },
+  {
+    "Name": "BlockB_update",
+    "Code": "gml_Script_BlockB_update"
+  },
+  {
+    "Name": "BlockB_udp",
+    "Code": "gml_Script_BlockB_udp"
+  },
+  {
+    "Name": "BlockB_draw",
+    "Code": "gml_Script_BlockB_draw"
+  },
+  {
+    "Name": "Spawner_FallingBlock_init2",
+    "Code": "gml_Script_Spawner_FallingBlock_init2"
+  },
+  {
+    "Name": "Spawner_FallingBlock_update",
+    "Code": "gml_Script_Spawner_FallingBlock_update"
+  },
+  {
+    "Name": "Burnable1_end",
+    "Code": "gml_Script_Burnable1_end"
+  },
+  {
+    "Name": "Burnable1_init1",
+    "Code": "gml_Script_Burnable1_init1"
+  },
+  {
+    "Name": "Burnable1_init2",
+    "Code": "gml_Script_Burnable1_init2"
+  },
+  {
+    "Name": "Burnable1_update",
+    "Code": "gml_Script_Burnable1_update"
+  },
+  {
+    "Name": "Burnable1_udp",
+    "Code": "gml_Script_Burnable1_udp"
+  },
+  {
+    "Name": "Burnable1_draw",
+    "Code": "gml_Script_Burnable1_draw"
+  },
+  {
+    "Name": "Switch_init",
+    "Code": "gml_Script_Switch_init"
+  },
+  {
+    "Name": "SwitchA_init2",
+    "Code": "gml_Script_SwitchA_init2"
+  },
+  {
+    "Name": "SwitchA_update",
+    "Code": "gml_Script_SwitchA_update"
+  },
+  {
+    "Name": "SwitchA_udp",
+    "Code": "gml_Script_SwitchA_udp"
+  },
+  {
+    "Name": "SwitchA_draw",
+    "Code": "gml_Script_SwitchA_draw"
+  },
+  {
+    "Name": "SwitchB_init",
+    "Code": "gml_Script_SwitchB_init"
+  },
+  {
+    "Name": "SwitchB_update",
+    "Code": "gml_Script_SwitchB_update"
+  },
+  {
+    "Name": "SwitchB_udp",
+    "Code": "gml_Script_SwitchB_udp"
+  },
+  {
+    "Name": "Pushable_end",
+    "Code": "gml_Script_Pushable_end"
+  },
+  {
+    "Name": "Pushable_init2",
+    "Code": "gml_Script_Pushable_init2"
+  },
+  {
+    "Name": "Pushable_update",
+    "Code": "gml_Script_Pushable_update"
+  },
+  {
+    "Name": "destroy_Pushable",
+    "Code": "gml_Script_destroy_Pushable"
+  },
+  {
+    "Name": "PushableRefresher_init1",
+    "Code": "gml_Script_PushableRefresher_init1"
+  },
+  {
+    "Name": "PushableRefresher_init2",
+    "Code": "gml_Script_PushableRefresher_init2"
+  },
+  {
+    "Name": "PushableRefresher_update",
+    "Code": "gml_Script_PushableRefresher_update"
+  },
+  {
+    "Name": "PushableRefresher_udp",
+    "Code": "gml_Script_PushableRefresher_udp"
+  },
+  {
+    "Name": "PushableRefresher_draw",
+    "Code": "gml_Script_PushableRefresher_draw"
+  },
+  {
+    "Name": "Target_init",
+    "Code": "gml_Script_Target_init"
+  },
+  {
+    "Name": "TargetA_init2",
+    "Code": "gml_Script_TargetA_init2"
+  },
+  {
+    "Name": "TargetA_update",
+    "Code": "gml_Script_TargetA_update"
+  },
+  {
+    "Name": "TargetA_udp",
+    "Code": "gml_Script_TargetA_udp"
+  },
+  {
+    "Name": "Torch_ignite",
+    "Code": "gml_Script_Torch_ignite"
+  },
+  {
+    "Name": "TorchA_init1",
+    "Code": "gml_Script_TorchA_init1"
+  },
+  {
+    "Name": "TorchA_init2",
+    "Code": "gml_Script_TorchA_init2"
+  },
+  {
+    "Name": "TorchA_update",
+    "Code": "gml_Script_TorchA_update"
+  },
+  {
+    "Name": "TorchA_udp",
+    "Code": "gml_Script_TorchA_udp"
+  },
+  {
+    "Name": "TorchA_draw",
+    "Code": "gml_Script_TorchA_draw"
+  },
+  {
+    "Name": "ArenaGateA_init1",
+    "Code": "gml_Script_ArenaGateA_init1"
+  },
+  {
+    "Name": "ArenaGateA_init2",
+    "Code": "gml_Script_ArenaGateA_init2"
+  },
+  {
+    "Name": "ArenaGateA_step",
+    "Code": "gml_Script_ArenaGateA_step"
+  },
+  {
+    "Name": "ArenaGateA_update",
+    "Code": "gml_Script_ArenaGateA_update"
+  },
+  {
+    "Name": "ArenaGateA_udp",
+    "Code": "gml_Script_ArenaGateA_udp"
+  },
+  {
+    "Name": "ArenaGateA_draw",
+    "Code": "gml_Script_ArenaGateA_draw"
+  },
+  {
+    "Name": "Cucco_init",
+    "Code": "gml_Script_Cucco_init"
+  },
+  {
+    "Name": "Cucco_init2",
+    "Code": "gml_Script_Cucco_init2"
+  },
+  {
+    "Name": "Cucco_update",
+    "Code": "gml_Script_Cucco_update"
+  },
+  {
+    "Name": "Cucco_update_1",
+    "Code": "gml_Script_Cucco_update_1"
+  },
+  {
+    "Name": "Cucco_udp",
+    "Code": "gml_Script_Cucco_udp"
+  },
+  {
+    "Name": "Cucco_draw",
+    "Code": "gml_Script_Cucco_draw"
+  },
+  {
+    "Name": "Blooby_init1",
+    "Code": "gml_Script_Blooby_init1"
+  },
+  {
+    "Name": "Blooby_init2",
+    "Code": "gml_Script_Blooby_init2"
+  },
+  {
+    "Name": "Blooby_update",
+    "Code": "gml_Script_Blooby_update"
+  },
+  {
+    "Name": "Blooby_udp",
+    "Code": "gml_Script_Blooby_udp"
+  },
+  {
+    "Name": "Blooby_draw",
+    "Code": "gml_Script_Blooby_draw"
+  },
+  {
+    "Name": "Eyenocc_end",
+    "Code": "gml_Script_Eyenocc_end"
+  },
+  {
+    "Name": "Eyenocc_init1",
+    "Code": "gml_Script_Eyenocc_init1"
+  },
+  {
+    "Name": "Eyenocc_init2",
+    "Code": "gml_Script_Eyenocc_init2"
+  },
+  {
+    "Name": "Eyenocc_update",
+    "Code": "gml_Script_Eyenocc_update"
+  },
+  {
+    "Name": "Eyenocc_udp",
+    "Code": "gml_Script_Eyenocc_udp"
+  },
+  {
+    "Name": "Eyenocc_draw",
+    "Code": "gml_Script_Eyenocc_draw"
+  },
+  {
+    "Name": "GameObjectC_create",
+    "Code": "gml_Script_GameObjectC_create"
+  },
+  {
+    "Name": "Projectile_init",
+    "Code": "gml_Script_Projectile_init"
+  },
+  {
+    "Name": "GOC1_create",
+    "Code": "gml_Script_GOC1_create"
+  },
+  {
+    "Name": "Projectile_step",
+    "Code": "gml_Script_Projectile_step"
+  },
+  {
+    "Name": "Projectile_update_1a",
+    "Code": "gml_Script_Projectile_update_1a"
+  },
+  {
+    "Name": "Projectile_update_2a",
+    "Code": "gml_Script_Projectile_update_2a"
+  },
+  {
+    "Name": "Projectile_update_3a",
+    "Code": "gml_Script_Projectile_update_3a"
+  },
+  {
+    "Name": "Projectile_udd",
+    "Code": "gml_Script_Projectile_udd"
+  },
+  {
+    "Name": "Projectile_udd_1a",
+    "Code": "gml_Script_Projectile_udd_1a"
+  },
+  {
+    "Name": "GameObjectC_draw",
+    "Code": "gml_Script_GameObjectC_draw"
+  },
+  {
+    "Name": "GOC_draw_goc_id",
+    "Code": "gml_Script_GOC_draw_goc_id"
+  },
+  {
+    "Name": "addToProjectileList",
+    "Code": "gml_Script_addToProjectileList"
+  },
+  {
+    "Name": "avail_uidx_goc",
+    "Code": "gml_Script_avail_uidx_goc"
+  },
+  {
+    "Name": "HostileFire_init_1",
+    "Code": "gml_Script_HostileFire_init_1"
+  },
+  {
+    "Name": "HostileFire_udp_1",
+    "Code": "gml_Script_HostileFire_udp_1"
+  },
+  {
+    "Name": "despawn_all_goc",
+    "Code": "gml_Script_despawn_all_goc"
+  },
+  {
+    "Name": "Proj_solid_clip_adj_1a",
+    "Code": "gml_Script_Proj_solid_clip_adj_1a"
+  },
+  {
+    "Name": "Proj_solid_clip_adj_2a",
+    "Code": "gml_Script_Proj_solid_clip_adj_2a"
+  },
+  {
+    "Name": "collisionProjCS",
+    "Code": "gml_Script_collisionProjCS"
+  },
+  {
+    "Name": "Projectile_collision_1a",
+    "Code": "gml_Script_Projectile_collision_1a"
+  },
+  {
+    "Name": "Projectile_collision_1a_Old1",
+    "Code": "gml_Script_Projectile_collision_1a_Old1"
+  },
+  {
+    "Name": "Projectile_collision_2a",
+    "Code": "gml_Script_Projectile_collision_2a"
+  },
+  {
+    "Name": "isProjSprAdjFrame",
+    "Code": "gml_Script_isProjSprAdjFrame"
+  },
+  {
+    "Name": "Projectile_updatePalIdx",
+    "Code": "gml_Script_Projectile_updatePalIdx"
+  },
+  {
+    "Name": "init_Axe",
+    "Code": "gml_Script_init_Axe"
+  },
+  {
+    "Name": "update_Axe",
+    "Code": "gml_Script_update_Axe"
+  },
+  {
+    "Name": "usd_Axe",
+    "Code": "gml_Script_usd_Axe"
+  },
+  {
+    "Name": "init_Bolo",
+    "Code": "gml_Script_init_Bolo"
+  },
+  {
+    "Name": "update_Bolo",
+    "Code": "gml_Script_update_Bolo"
+  },
+  {
+    "Name": "usd_Bolo",
+    "Code": "gml_Script_usd_Bolo"
+  },
+  {
+    "Name": "init_Boomerang",
+    "Code": "gml_Script_init_Boomerang"
+  },
+  {
+    "Name": "update_Boomerang",
+    "Code": "gml_Script_update_Boomerang"
+  },
+  {
+    "Name": "usd_Boomerang",
+    "Code": "gml_Script_usd_Boomerang"
+  },
+  {
+    "Name": "draw_Boomerang",
+    "Code": "gml_Script_draw_Boomerang"
+  },
+  {
+    "Name": "init_Bullet1",
+    "Code": "gml_Script_init_Bullet1"
+  },
+  {
+    "Name": "init_Bullet2",
+    "Code": "gml_Script_init_Bullet2"
+  },
+  {
+    "Name": "update_Bullet1",
+    "Code": "gml_Script_update_Bullet1"
+  },
+  {
+    "Name": "update_Bullet2",
+    "Code": "gml_Script_update_Bullet2"
+  },
+  {
+    "Name": "usd_Bullet1",
+    "Code": "gml_Script_usd_Bullet1"
+  },
+  {
+    "Name": "init_Drop",
+    "Code": "gml_Script_init_Drop"
+  },
+  {
+    "Name": "update_Drop",
+    "Code": "gml_Script_update_Drop"
+  },
+  {
+    "Name": "usd_Drop",
+    "Code": "gml_Script_usd_Drop"
+  },
+  {
+    "Name": "init_Fireball1",
+    "Code": "gml_Script_init_Fireball1"
+  },
+  {
+    "Name": "init_Fireball2",
+    "Code": "gml_Script_init_Fireball2"
+  },
+  {
+    "Name": "update_Fireball1",
+    "Code": "gml_Script_update_Fireball1"
+  },
+  {
+    "Name": "update_Fireball2",
+    "Code": "gml_Script_update_Fireball2"
+  },
+  {
+    "Name": "Fireball_udp",
+    "Code": "gml_Script_Fireball_udp"
+  },
+  {
+    "Name": "usd_Fireball1",
+    "Code": "gml_Script_usd_Fireball1"
+  },
+  {
+    "Name": "usd_Fireball2",
+    "Code": "gml_Script_usd_Fireball2"
+  },
+  {
+    "Name": "init_Flame1",
+    "Code": "gml_Script_init_Flame1"
+  },
+  {
+    "Name": "init_Flame2",
+    "Code": "gml_Script_init_Flame2"
+  },
+  {
+    "Name": "update_Flame1",
+    "Code": "gml_Script_update_Flame1"
+  },
+  {
+    "Name": "update_Flame2",
+    "Code": "gml_Script_update_Flame2"
+  },
+  {
+    "Name": "usd_Flame1",
+    "Code": "gml_Script_usd_Flame1"
+  },
+  {
+    "Name": "usd_Flame2",
+    "Code": "gml_Script_usd_Flame2"
+  },
+  {
+    "Name": "init_Mace1",
+    "Code": "gml_Script_init_Mace1"
+  },
+  {
+    "Name": "init_Mace2",
+    "Code": "gml_Script_init_Mace2"
+  },
+  {
+    "Name": "update_Mace1",
+    "Code": "gml_Script_update_Mace1"
+  },
+  {
+    "Name": "update_Mace2",
+    "Code": "gml_Script_update_Mace2"
+  },
+  {
+    "Name": "usd_Mace1",
+    "Code": "gml_Script_usd_Mace1"
+  },
+  {
+    "Name": "usd_Mace2",
+    "Code": "gml_Script_usd_Mace2"
+  },
+  {
+    "Name": "init_RisingBubble",
+    "Code": "gml_Script_init_RisingBubble"
+  },
+  {
+    "Name": "update_RisingBubble",
+    "Code": "gml_Script_update_RisingBubble"
+  },
+  {
+    "Name": "usd_RisingBubble",
+    "Code": "gml_Script_usd_RisingBubble"
+  },
+  {
+    "Name": "init_Rock1",
+    "Code": "gml_Script_init_Rock1"
+  },
+  {
+    "Name": "init_Rock2",
+    "Code": "gml_Script_init_Rock2"
+  },
+  {
+    "Name": "init_Rock3",
+    "Code": "gml_Script_init_Rock3"
+  },
+  {
+    "Name": "update_Rock1",
+    "Code": "gml_Script_update_Rock1"
+  },
+  {
+    "Name": "update_Rock2",
+    "Code": "gml_Script_update_Rock2"
+  },
+  {
+    "Name": "update_Rock3",
+    "Code": "gml_Script_update_Rock3"
+  },
+  {
+    "Name": "usd_Rock",
+    "Code": "gml_Script_usd_Rock"
+  },
+  {
+    "Name": "init_SoundWave",
+    "Code": "gml_Script_init_SoundWave"
+  },
+  {
+    "Name": "update_SoundWave",
+    "Code": "gml_Script_update_SoundWave"
+  },
+  {
+    "Name": "usd_SoundWave",
+    "Code": "gml_Script_usd_SoundWave"
+  },
+  {
+    "Name": "init_Spear",
+    "Code": "gml_Script_init_Spear"
+  },
+  {
+    "Name": "update_Spear",
+    "Code": "gml_Script_update_Spear"
+  },
+  {
+    "Name": "usd_Spear",
+    "Code": "gml_Script_usd_Spear"
+  },
+  {
+    "Name": "draw_Spear",
+    "Code": "gml_Script_draw_Spear"
+  },
+  {
+    "Name": "init_SwordBeam",
+    "Code": "gml_Script_init_SwordBeam"
+  },
+  {
+    "Name": "update_SwordBeam",
+    "Code": "gml_Script_update_SwordBeam"
+  },
+  {
+    "Name": "usd_SwordBeam",
+    "Code": "gml_Script_usd_SwordBeam"
+  },
+  {
+    "Name": "init_BossExplosion",
+    "Code": "gml_Script_init_BossExplosion"
+  },
+  {
+    "Name": "update_BossExplosion",
+    "Code": "gml_Script_update_BossExplosion"
+  },
+  {
+    "Name": "usd_BossExplosion",
+    "Code": "gml_Script_usd_BossExplosion"
+  },
+  {
+    "Name": "draw_BossExplosion",
+    "Code": "gml_Script_draw_BossExplosion"
+  },
+  {
+    "Name": "SpikeBall1_init_1",
+    "Code": "gml_Script_SpikeBall1_init_1"
+  },
+  {
+    "Name": "SpikeBall1_init_2",
+    "Code": "gml_Script_SpikeBall1_init_2"
+  },
+  {
+    "Name": "SpikeBall1_init3",
+    "Code": "gml_Script_SpikeBall1_init3"
+  },
+  {
+    "Name": "SpikeBall1_update",
+    "Code": "gml_Script_SpikeBall1_update"
+  },
+  {
+    "Name": "SpikeBall1_udp",
+    "Code": "gml_Script_SpikeBall1_udp"
+  },
+  {
+    "Name": "PCProj_init_vars",
+    "Code": "gml_Script_PCProj_init_vars"
+  },
+  {
+    "Name": "PCProj_init",
+    "Code": "gml_Script_PCProj_init"
+  },
+  {
+    "Name": "spawn_pc_proj",
+    "Code": "gml_Script_spawn_pc_proj"
+  },
+  {
+    "Name": "spawn_pc_proj_2a",
+    "Code": "gml_Script_spawn_pc_proj_2a"
+  },
+  {
+    "Name": "update_pc_proj",
+    "Code": "gml_Script_update_pc_proj"
+  },
+  {
+    "Name": "update_pc_proj_1a",
+    "Code": "gml_Script_update_pc_proj_1a"
+  },
+  {
+    "Name": "update_pc_proj_1b",
+    "Code": "gml_Script_update_pc_proj_1b"
+  },
+  {
+    "Name": "update_pc_proj_2a",
+    "Code": "gml_Script_update_pc_proj_2a"
+  },
+  {
+    "Name": "usd_pc_proj_1a",
+    "Code": "gml_Script_usd_pc_proj_1a"
+  },
+  {
+    "Name": "usd_pc_proj_1b",
+    "Code": "gml_Script_usd_pc_proj_1b"
+  },
+  {
+    "Name": "PCProj_draw",
+    "Code": "gml_Script_PCProj_draw"
+  },
+  {
+    "Name": "Platform_init_1",
+    "Code": "gml_Script_Platform_init_1"
+  },
+  {
+    "Name": "Platform_update_1a",
+    "Code": "gml_Script_Platform_update_1a"
+  },
+  {
+    "Name": "PlatformA_end",
+    "Code": "gml_Script_PlatformA_end"
+  },
+  {
+    "Name": "PlatformA_init_1",
+    "Code": "gml_Script_PlatformA_init_1"
+  },
+  {
+    "Name": "PlatformA_init_2",
+    "Code": "gml_Script_PlatformA_init_2"
+  },
+  {
+    "Name": "PlatformA_init3",
+    "Code": "gml_Script_PlatformA_init3"
+  },
+  {
+    "Name": "PlatformA_update",
+    "Code": "gml_Script_PlatformA_update"
+  },
+  {
+    "Name": "PlatformA_udp",
+    "Code": "gml_Script_PlatformA_udp"
+  },
+  {
+    "Name": "PlatformA_draw",
+    "Code": "gml_Script_PlatformA_draw"
+  },
+  {
+    "Name": "PlatformB_init_1",
+    "Code": "gml_Script_PlatformB_init_1"
+  },
+  {
+    "Name": "PlatformB_init_2",
+    "Code": "gml_Script_PlatformB_init_2"
+  },
+  {
+    "Name": "PlatformB_update",
+    "Code": "gml_Script_PlatformB_update"
+  },
+  {
+    "Name": "PlatformB_udp",
+    "Code": "gml_Script_PlatformB_udp"
+  },
+  {
+    "Name": "PlatformB_draw",
+    "Code": "gml_Script_PlatformB_draw"
+  },
+  {
+    "Name": "PlatformCloud_end",
+    "Code": "gml_Script_PlatformCloud_end"
+  },
+  {
+    "Name": "PlatformCloud_init1",
+    "Code": "gml_Script_PlatformCloud_init1"
+  },
+  {
+    "Name": "PlatformCloud_init2",
+    "Code": "gml_Script_PlatformCloud_init2"
+  },
+  {
+    "Name": "PlatformCloud_update",
+    "Code": "gml_Script_PlatformCloud_update"
+  },
+  {
+    "Name": "PlatformCloud_udp",
+    "Code": "gml_Script_PlatformCloud_udp"
+  },
+  {
+    "Name": "PlatformCloud_draw",
+    "Code": "gml_Script_PlatformCloud_draw"
+  },
+  {
+    "Name": "PlatformCloud_draw_1a",
+    "Code": "gml_Script_PlatformCloud_draw_1a"
+  },
+  {
+    "Name": "PlatformRaft_end",
+    "Code": "gml_Script_PlatformRaft_end"
+  },
+  {
+    "Name": "PlatformRaft_init_1",
+    "Code": "gml_Script_PlatformRaft_init_1"
+  },
+  {
+    "Name": "PlatformRaft_init_2",
+    "Code": "gml_Script_PlatformRaft_init_2"
+  },
+  {
+    "Name": "PlatformRaft_update",
+    "Code": "gml_Script_PlatformRaft_update"
+  },
+  {
+    "Name": "PlatformRaft_udp",
+    "Code": "gml_Script_PlatformRaft_udp"
+  },
+  {
+    "Name": "PlatformRaft_draw",
+    "Code": "gml_Script_PlatformRaft_draw"
+  },
+  {
+    "Name": "Current_init",
+    "Code": "gml_Script_Current_init"
+  },
+  {
+    "Name": "BurnableMgr_Create",
+    "Code": "gml_Script_BurnableMgr_Create"
+  },
+  {
+    "Name": "BurnableMgr_Game_End",
+    "Code": "gml_Script_BurnableMgr_Game_End"
+  },
+  {
+    "Name": "BurnableMgr_Room_Start",
+    "Code": "gml_Script_BurnableMgr_Room_Start"
+  },
+  {
+    "Name": "BurnableMgr_update",
+    "Code": "gml_Script_BurnableMgr_update"
+  },
+  {
+    "Name": "BurnableMgr_update_1a",
+    "Code": "gml_Script_BurnableMgr_update_1a"
+  },
+  {
+    "Name": "BurnableMgr_Draw",
+    "Code": "gml_Script_BurnableMgr_Draw"
+  },
+  {
+    "Name": "init_vars_Challenge_1a",
+    "Code": "gml_Script_init_vars_Challenge_1a"
+  },
+  {
+    "Name": "init_vars_Challenge_2a",
+    "Code": "gml_Script_init_vars_Challenge_2a"
+  },
+  {
+    "Name": "Challenge_init",
+    "Code": "gml_Script_Challenge_init"
+  },
+  {
+    "Name": "Challenge_create",
+    "Code": "gml_Script_Challenge_create"
+  },
+  {
+    "Name": "Challenge_BlockConfiguration_end",
+    "Code": "gml_Script_Challenge_BlockConfiguration_end"
+  },
+  {
+    "Name": "Challenge_BlockConfiguration_init",
+    "Code": "gml_Script_Challenge_BlockConfiguration_init"
+  },
+  {
+    "Name": "Challenge_BlockConfiguration_update",
+    "Code": "gml_Script_Challenge_BlockConfiguration_update"
+  },
+  {
+    "Name": "Challenge_IntermittentPlatformSequence_end",
+    "Code": "gml_Script_Challenge_IntermittentPlatformSequence_end"
+  },
+  {
+    "Name": "Challenge_IntermittentPlatformSequence_init",
+    "Code": "gml_Script_Challenge_IntermittentPlatformSequence_init"
+  },
+  {
+    "Name": "Challenge_IntermittentPlatformSequence_update",
+    "Code": "gml_Script_Challenge_IntermittentPlatformSequence_update"
+  },
+  {
+    "Name": "Challenge_IntermittentPlatformSequence_draw",
+    "Code": "gml_Script_Challenge_IntermittentPlatformSequence_draw"
+  },
+  {
+    "Name": "Challenge_SwitchA_end",
+    "Code": "gml_Script_Challenge_SwitchA_end"
+  },
+  {
+    "Name": "Challenge_SwitchA_init",
+    "Code": "gml_Script_Challenge_SwitchA_init"
+  },
+  {
+    "Name": "Challenge_SwitchA_update",
+    "Code": "gml_Script_Challenge_SwitchA_update"
+  },
+  {
+    "Name": "Challenge_SwitchB_end",
+    "Code": "gml_Script_Challenge_SwitchB_end"
+  },
+  {
+    "Name": "Challenge_SwitchB_init",
+    "Code": "gml_Script_Challenge_SwitchB_init"
+  },
+  {
+    "Name": "Challenge_SwitchB_update",
+    "Code": "gml_Script_Challenge_SwitchB_update"
+  },
+  {
+    "Name": "Challenge_SwitchB_update_1a",
+    "Code": "gml_Script_Challenge_SwitchB_update_1a"
+  },
+  {
+    "Name": "Challenge_SwitchB_draw",
+    "Code": "gml_Script_Challenge_SwitchB_draw"
+  },
+  {
+    "Name": "Challenge_SwitchC_end",
+    "Code": "gml_Script_Challenge_SwitchC_end"
+  },
+  {
+    "Name": "Challenge_SwitchC_init",
+    "Code": "gml_Script_Challenge_SwitchC_init"
+  },
+  {
+    "Name": "Challenge_SwitchC_update",
+    "Code": "gml_Script_Challenge_SwitchC_update"
+  },
+  {
+    "Name": "Challenge_SwitchC_draw",
+    "Code": "gml_Script_Challenge_SwitchC_draw"
+  },
+  {
+    "Name": "init_vars_MiniGame",
+    "Code": "gml_Script_init_vars_MiniGame"
+  },
+  {
+    "Name": "MiniGame_end",
+    "Code": "gml_Script_MiniGame_end"
+  },
+  {
+    "Name": "init_MiniGame",
+    "Code": "gml_Script_init_MiniGame"
+  },
+  {
+    "Name": "MiniGameA_init",
+    "Code": "gml_Script_MiniGameA_init"
+  },
+  {
+    "Name": "MiniGameA_update",
+    "Code": "gml_Script_MiniGameA_update"
+  },
+  {
+    "Name": "MiniGameA_draw",
+    "Code": "gml_Script_MiniGameA_draw"
+  },
+  {
+    "Name": "MiniGameB_init",
+    "Code": "gml_Script_MiniGameB_init"
+  },
+  {
+    "Name": "MiniGameB_update",
+    "Code": "gml_Script_MiniGameB_update"
+  },
+  {
+    "Name": "MiniGameB_draw",
+    "Code": "gml_Script_MiniGameB_draw"
+  },
+  {
+    "Name": "TogglingPathDirectionA_end",
+    "Code": "gml_Script_TogglingPathDirectionA_end"
+  },
+  {
+    "Name": "TogglingPathDirectionA_init1",
+    "Code": "gml_Script_TogglingPathDirectionA_init1"
+  },
+  {
+    "Name": "TogglingPathDirectionA_init2",
+    "Code": "gml_Script_TogglingPathDirectionA_init2"
+  },
+  {
+    "Name": "TogglingPathDirectionA_update",
+    "Code": "gml_Script_TogglingPathDirectionA_update"
+  },
+  {
+    "Name": "TogglingPathDirectionA_udp",
+    "Code": "gml_Script_TogglingPathDirectionA_udp"
+  },
+  {
+    "Name": "TogglingPathDirectionA_draw",
+    "Code": "gml_Script_TogglingPathDirectionA_draw"
+  },
+  {
+    "Name": "TogglingPathDirectionB_end",
+    "Code": "gml_Script_TogglingPathDirectionB_end"
+  },
+  {
+    "Name": "TogglingPathDirectionB_init1",
+    "Code": "gml_Script_TogglingPathDirectionB_init1"
+  },
+  {
+    "Name": "TogglingPathDirectionB_init2",
+    "Code": "gml_Script_TogglingPathDirectionB_init2"
+  },
+  {
+    "Name": "TogglingPathDirectionB_update",
+    "Code": "gml_Script_TogglingPathDirectionB_update"
+  },
+  {
+    "Name": "TogglingPathDirectionB_update_Old2",
+    "Code": "gml_Script_TogglingPathDirectionB_update_Old2"
+  },
+  {
+    "Name": "TogglingPathDirectionB_update_Old1",
+    "Code": "gml_Script_TogglingPathDirectionB_update_Old1"
+  },
+  {
+    "Name": "TogglingPathDirectionB_udp",
+    "Code": "gml_Script_TogglingPathDirectionB_udp"
+  },
+  {
+    "Name": "TogglingPathDirectionB_draw",
+    "Code": "gml_Script_TogglingPathDirectionB_draw"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_end",
+    "Code": "gml_Script_Challenge_DefeatAllA_end"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_init_1",
+    "Code": "gml_Script_Challenge_DefeatAllA_init_1"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_init_2",
+    "Code": "gml_Script_Challenge_DefeatAllA_init_2"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_init_2_Old1",
+    "Code": "gml_Script_Challenge_DefeatAllA_init_2_Old1"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_update",
+    "Code": "gml_Script_Challenge_DefeatAllA_update"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_update_Old1",
+    "Code": "gml_Script_Challenge_DefeatAllA_update_Old1"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_udp",
+    "Code": "gml_Script_Challenge_DefeatAllA_udp"
+  },
+  {
+    "Name": "Challenge_DefeatAllA_draw",
+    "Code": "gml_Script_Challenge_DefeatAllA_draw"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_end",
+    "Code": "gml_Script_Challenge_LightTorchesA_end"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_init_1",
+    "Code": "gml_Script_Challenge_LightTorchesA_init_1"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_init_2",
+    "Code": "gml_Script_Challenge_LightTorchesA_init_2"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_update",
+    "Code": "gml_Script_Challenge_LightTorchesA_update"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_udp",
+    "Code": "gml_Script_Challenge_LightTorchesA_udp"
+  },
+  {
+    "Name": "Challenge_LightTorchesA_draw",
+    "Code": "gml_Script_Challenge_LightTorchesA_draw"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_end",
+    "Code": "gml_Script_Challenge_SpellSequenceA_end"
+  },
+  {
+    "Name": "Challenge_SpellSequence_init",
+    "Code": "gml_Script_Challenge_SpellSequence_init"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_init_1",
+    "Code": "gml_Script_Challenge_SpellSequenceA_init_1"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_init_2",
+    "Code": "gml_Script_Challenge_SpellSequenceA_init_2"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_update",
+    "Code": "gml_Script_Challenge_SpellSequenceA_update"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_update_1a",
+    "Code": "gml_Script_Challenge_SpellSequenceA_update_1a"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_udp",
+    "Code": "gml_Script_Challenge_SpellSequenceA_udp"
+  },
+  {
+    "Name": "Challenge_SpellSequenceA_draw",
+    "Code": "gml_Script_Challenge_SpellSequenceA_draw"
+  },
+  {
+    "Name": "Challenge_PushableMatching1_end",
+    "Code": "gml_Script_Challenge_PushableMatching1_end"
+  },
+  {
+    "Name": "Challenge_PushableMatching1_init_1",
+    "Code": "gml_Script_Challenge_PushableMatching1_init_1"
+  },
+  {
+    "Name": "Challenge_PushableMatching1_init_2",
+    "Code": "gml_Script_Challenge_PushableMatching1_init_2"
+  },
+  {
+    "Name": "Challenge_PushableMatching1_update",
+    "Code": "gml_Script_Challenge_PushableMatching1_update"
+  },
+  {
+    "Name": "Challenge_PushableMatching1_draw",
+    "Code": "gml_Script_Challenge_PushableMatching1_draw"
+  },
+  {
+    "Name": "Challenge_Secret01_end",
+    "Code": "gml_Script_Challenge_Secret01_end"
+  },
+  {
+    "Name": "Challenge_Secret01_init_1",
+    "Code": "gml_Script_Challenge_Secret01_init_1"
+  },
+  {
+    "Name": "Challenge_Secret01_init_2",
+    "Code": "gml_Script_Challenge_Secret01_init_2"
+  },
+  {
+    "Name": "Challenge_Secret01_update",
+    "Code": "gml_Script_Challenge_Secret01_update"
+  },
+  {
+    "Name": "Challenge_Secret01_udp",
+    "Code": "gml_Script_Challenge_Secret01_udp"
+  },
+  {
+    "Name": "Challenge_Secret01_draw",
+    "Code": "gml_Script_Challenge_Secret01_draw"
+  },
+  {
+    "Name": "Cutscene_construct",
+    "Code": "gml_Script_Cutscene_construct"
+  },
+  {
+    "Name": "Cutscene_init_vars",
+    "Code": "gml_Script_Cutscene_init_vars"
+  },
+  {
+    "Name": "Cutscene_init",
+    "Code": "gml_Script_Cutscene_init"
+  },
+  {
+    "Name": "cutscene_update",
+    "Code": "gml_Script_cutscene_update"
+  },
+  {
+    "Name": "FallScene_update",
+    "Code": "gml_Script_FallScene_update"
+  },
+  {
+    "Name": "cutscene_build_bridge_1",
+    "Code": "gml_Script_cutscene_build_bridge_1"
+  },
+  {
+    "Name": "Cutscene_SariaBridge_init",
+    "Code": "gml_Script_Cutscene_SariaBridge_init"
+  },
+  {
+    "Name": "Cutscene_SariaBridge_update",
+    "Code": "gml_Script_Cutscene_SariaBridge_update"
+  },
+  {
+    "Name": "cutscene_build_house_1",
+    "Code": "gml_Script_cutscene_build_house_1"
+  },
+  {
+    "Name": "Cutscene_MagicalKeyHouse_init",
+    "Code": "gml_Script_Cutscene_MagicalKeyHouse_init"
+  },
+  {
+    "Name": "Cutscene_MagicalKeyHouse_update",
+    "Code": "gml_Script_Cutscene_MagicalKeyHouse_update"
+  },
+  {
+    "Name": "Cutscene_EnterFromChimney_init_2",
+    "Code": "gml_Script_Cutscene_EnterFromChimney_init_2"
+  },
+  {
+    "Name": "Cutscene_EnterFromChimney_update",
+    "Code": "gml_Script_Cutscene_EnterFromChimney_update"
+  },
+  {
+    "Name": "Cutscene_EnterFromChimney_update_1a",
+    "Code": "gml_Script_Cutscene_EnterFromChimney_update_1a"
+  },
+  {
+    "Name": "Cutscene_DaruniaChimney_init",
+    "Code": "gml_Script_Cutscene_DaruniaChimney_init"
+  },
+  {
+    "Name": "Cutscene_DaruniaChimney_update",
+    "Code": "gml_Script_Cutscene_DaruniaChimney_update"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_init",
+    "Code": "gml_Script_Cutscene_ShadowBoss_init"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_1_init",
+    "Code": "gml_Script_Cutscene_ShadowBoss_1_init"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_1_update",
+    "Code": "gml_Script_Cutscene_ShadowBoss_1_update"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_update_1a",
+    "Code": "gml_Script_Cutscene_ShadowBoss_update_1a"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_2_init",
+    "Code": "gml_Script_Cutscene_ShadowBoss_2_init"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_2_update",
+    "Code": "gml_Script_Cutscene_ShadowBoss_2_update"
+  },
+  {
+    "Name": "Cutscene_ShadowBoss_2_draw",
+    "Code": "gml_Script_Cutscene_ShadowBoss_2_draw"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1A_end",
+    "Code": "gml_Script_Cutscene_GameEnd_1A_end"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1A_init",
+    "Code": "gml_Script_Cutscene_GameEnd_1A_init"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1A_update",
+    "Code": "gml_Script_Cutscene_GameEnd_1A_update"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1A_draw",
+    "Code": "gml_Script_Cutscene_GameEnd_1A_draw"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B_end",
+    "Code": "gml_Script_Cutscene_GameEnd_1B_end"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B_init",
+    "Code": "gml_Script_Cutscene_GameEnd_1B_init"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B_update",
+    "Code": "gml_Script_Cutscene_GameEnd_1B_update"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B_update_1a",
+    "Code": "gml_Script_Cutscene_GameEnd_1B_update_1a"
+  },
+  {
+    "Name": "Cutscene_GameEnd_1B_draw",
+    "Code": "gml_Script_Cutscene_GameEnd_1B_draw"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_end",
+    "Code": "gml_Script_Cutscene_GameEnd2_end"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_init1",
+    "Code": "gml_Script_Cutscene_GameEnd2_init1"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_init2",
+    "Code": "gml_Script_Cutscene_GameEnd2_init2"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_update",
+    "Code": "gml_Script_Cutscene_GameEnd2_update"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_udp",
+    "Code": "gml_Script_Cutscene_GameEnd2_udp"
+  },
+  {
+    "Name": "Cutscene_GameEnd2_draw",
+    "Code": "gml_Script_Cutscene_GameEnd2_draw"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1_end",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_1_end"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_init_1",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_init_1"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1_init_2",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_1_init_2"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1_update",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_1_update"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1_udp",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_1_udp"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth_1_draw",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth_1_draw"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth2_init_2",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth2_init_2"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth2_update",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth2_update"
+  },
+  {
+    "Name": "Cutscene_MoaiOpenMouth2_draw",
+    "Code": "gml_Script_Cutscene_MoaiOpenMouth2_draw"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_end",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_end"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_init_1",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_init_1"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_init_2",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_init_2"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_update",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_update"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_update_1a",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_update_1a"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_udp",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_udp"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_draw",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_draw"
+  },
+  {
+    "Name": "Cutscene_CreateWaterfall_draw_1a",
+    "Code": "gml_Script_Cutscene_CreateWaterfall_draw_1a"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_init_1",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_init_1"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_init_2",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_init_2"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_update",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_update"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_update_1a",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_update_1a"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_draw",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_draw"
+  },
+  {
+    "Name": "Cutscene_FloorTrap_1_end",
+    "Code": "gml_Script_Cutscene_FloorTrap_1_end"
+  },
+  {
+    "Name": "GameObjectMgr_Create",
+    "Code": "gml_Script_GameObjectMgr_Create"
+  },
+  {
+    "Name": "GameObjectMgr_Room_Start",
+    "Code": "gml_Script_GameObjectMgr_Room_Start"
+  },
+  {
+    "Name": "GameObjectMgr_Game_End",
+    "Code": "gml_Script_GameObjectMgr_Game_End"
+  },
+  {
+    "Name": "update_GameObjectMgr",
+    "Code": "gml_Script_update_GameObjectMgr"
+  },
+  {
+    "Name": "spawn_data_set_default",
+    "Code": "gml_Script_spawn_data_set_default"
+  },
+  {
+    "Name": "go_spawn_enter_room",
+    "Code": "gml_Script_go_spawn_enter_room"
+  },
+  {
+    "Name": "go_spawn_priorities",
+    "Code": "gml_Script_go_spawn_priorities"
+  },
+  {
+    "Name": "update_go_spawn_1b",
+    "Code": "gml_Script_update_go_spawn_1b"
+  },
+  {
+    "Name": "update_go_spawn_1d",
+    "Code": "gml_Script_update_go_spawn_1d"
+  },
+  {
+    "Name": "get_spawn_datakey",
+    "Code": "gml_Script_get_spawn_datakey"
+  },
+  {
+    "Name": "qual_spawn_3a",
+    "Code": "gml_Script_qual_spawn_3a"
+  },
+  {
+    "Name": "data_NIAO_1a",
+    "Code": "gml_Script_data_NIAO_1a"
+  },
+  {
+    "Name": "NIAO_create",
+    "Code": "gml_Script_NIAO_create"
+  },
+  {
+    "Name": "NIAO_create2",
+    "Code": "gml_Script_NIAO_create2"
+  },
+  {
+    "Name": "NIAO_init",
+    "Code": "gml_Script_NIAO_init"
+  },
+  {
+    "Name": "NIAO_Room_Start",
+    "Code": "gml_Script_NIAO_Room_Start"
+  },
+  {
+    "Name": "NIAO_Room_End",
+    "Code": "gml_Script_NIAO_Room_End"
+  },
+  {
+    "Name": "update_NIAO",
+    "Code": "gml_Script_update_NIAO"
+  },
+  {
+    "Name": "Cloud_1_end",
+    "Code": "gml_Script_Cloud_1_end"
+  },
+  {
+    "Name": "Cloud_1_init",
+    "Code": "gml_Script_Cloud_1_init"
+  },
+  {
+    "Name": "Cloud_1_Step",
+    "Code": "gml_Script_Cloud_1_Step"
+  },
+  {
+    "Name": "Cloud_1_Draw",
+    "Code": "gml_Script_Cloud_1_Draw"
+  },
+  {
+    "Name": "db_Cloud1_1a",
+    "Code": "gml_Script_db_Cloud1_1a"
+  },
+  {
+    "Name": "CloudCover1_end",
+    "Code": "gml_Script_CloudCover1_end"
+  },
+  {
+    "Name": "CloudCover1_init",
+    "Code": "gml_Script_CloudCover1_init"
+  },
+  {
+    "Name": "CloudCover1_update",
+    "Code": "gml_Script_CloudCover1_update"
+  },
+  {
+    "Name": "CloudCover1_draw",
+    "Code": "gml_Script_CloudCover1_draw"
+  },
+  {
+    "Name": "Torch_1_init",
+    "Code": "gml_Script_Torch_1_init"
+  },
+  {
+    "Name": "Torch_1_udd",
+    "Code": "gml_Script_Torch_1_udd"
+  },
+  {
+    "Name": "Torch_1_draw",
+    "Code": "gml_Script_Torch_1_draw"
+  },
+  {
+    "Name": "StarSky_1_end",
+    "Code": "gml_Script_StarSky_1_end"
+  },
+  {
+    "Name": "StarSky_1_init",
+    "Code": "gml_Script_StarSky_1_init"
+  },
+  {
+    "Name": "StarSky_1_update",
+    "Code": "gml_Script_StarSky_1_update"
+  },
+  {
+    "Name": "StarSky_1_Draw",
+    "Code": "gml_Script_StarSky_1_Draw"
+  },
+  {
+    "Name": "XPReward_init",
+    "Code": "gml_Script_XPReward_init"
+  },
+  {
+    "Name": "Fountain_1_init",
+    "Code": "gml_Script_Fountain_1_init"
+  },
+  {
+    "Name": "Fountain_1_draw",
+    "Code": "gml_Script_Fountain_1_draw"
+  },
+  {
+    "Name": "Fire1_init",
+    "Code": "gml_Script_Fire1_init"
+  },
+  {
+    "Name": "Fire1_draw",
+    "Code": "gml_Script_Fire1_draw"
+  },
+  {
+    "Name": "Jackolantern1_init",
+    "Code": "gml_Script_Jackolantern1_init"
+  },
+  {
+    "Name": "Jackolantern1_draw",
+    "Code": "gml_Script_Jackolantern1_draw"
+  },
+  {
+    "Name": "Moon1_init",
+    "Code": "gml_Script_Moon1_init"
+  },
+  {
+    "Name": "Moon1_update",
+    "Code": "gml_Script_Moon1_update"
+  },
+  {
+    "Name": "Moon1_draw",
+    "Code": "gml_Script_Moon1_draw"
+  },
+  {
+    "Name": "AdditionalBGGraphics_end",
+    "Code": "gml_Script_AdditionalBGGraphics_end"
+  },
+  {
+    "Name": "AdditionalBGGraphics_init",
+    "Code": "gml_Script_AdditionalBGGraphics_init"
+  },
+  {
+    "Name": "AdditionalBGGraphics_draw",
+    "Code": "gml_Script_AdditionalBGGraphics_draw"
+  },
+  {
+    "Name": "Skull1_init",
+    "Code": "gml_Script_Skull1_init"
+  },
+  {
+    "Name": "Skull1_draw",
+    "Code": "gml_Script_Skull1_draw"
+  },
+  {
+    "Name": "HUD_Create",
+    "Code": "gml_Script_HUD_Create"
+  },
+  {
+    "Name": "HUD_Step",
+    "Code": "gml_Script_HUD_Step"
+  },
+  {
+    "Name": "HUD_Draw",
+    "Code": "gml_Script_HUD_Draw"
+  },
+  {
+    "Name": "PauseMenu_Create",
+    "Code": "gml_Script_PauseMenu_Create"
+  },
+  {
+    "Name": "PauseMenu_update",
+    "Code": "gml_Script_PauseMenu_update"
+  },
+  {
+    "Name": "PauseMenu_update_1a",
+    "Code": "gml_Script_PauseMenu_update_1a"
+  },
+  {
+    "Name": "PauseMenu_update_2a",
+    "Code": "gml_Script_PauseMenu_update_2a"
+  },
+  {
+    "Name": "PauseMenu_udp",
+    "Code": "gml_Script_PauseMenu_udp"
+  },
+  {
+    "Name": "PauseMenu_Draw",
+    "Code": "gml_Script_PauseMenu_Draw"
+  },
+  {
+    "Name": "PauseMenu_Draw_1",
+    "Code": "gml_Script_PauseMenu_Draw_1"
+  },
+  {
+    "Name": "PauseMenu_draw_spell_menu",
+    "Code": "gml_Script_PauseMenu_draw_spell_menu"
+  },
+  {
+    "Name": "PauseMenu_draw_spell",
+    "Code": "gml_Script_PauseMenu_draw_spell"
+  },
+  {
+    "Name": "PauseMenu_draw_inventory",
+    "Code": "gml_Script_PauseMenu_draw_inventory"
+  },
+  {
+    "Name": "PauseMenu_draw_map",
+    "Code": "gml_Script_PauseMenu_draw_map"
+  },
+  {
+    "Name": "PauseMenu_Draw_map_Overworld8x8",
+    "Code": "gml_Script_PauseMenu_Draw_map_Overworld8x8"
+  },
+  {
+    "Name": "PauseMenu_Draw_map_Overworld16x16",
+    "Code": "gml_Script_PauseMenu_Draw_map_Overworld16x16"
+  },
+  {
+    "Name": "PauseMenu_draw_map_dungeon",
+    "Code": "gml_Script_PauseMenu_draw_map_dungeon"
+  },
+  {
+    "Name": "PauseMenu_map_set_pcrc",
+    "Code": "gml_Script_PauseMenu_map_set_pcrc"
+  },
+  {
+    "Name": "PauseMenu_GameEnd",
+    "Code": "gml_Script_PauseMenu_GameEnd"
+  },
+  {
+    "Name": "update_explored_data",
+    "Code": "gml_Script_update_explored_data"
+  },
+  {
+    "Name": "update_dngn_vis_rc",
+    "Code": "gml_Script_update_dngn_vis_rc"
+  },
+  {
+    "Name": "DungeonMapVisible_refresh",
+    "Code": "gml_Script_DungeonMapVisible_refresh"
+  },
+  {
+    "Name": "LevelUpMenu_Game_End",
+    "Code": "gml_Script_LevelUpMenu_Game_End"
+  },
+  {
+    "Name": "LevelUpMenu_Create",
+    "Code": "gml_Script_LevelUpMenu_Create"
+  },
+  {
+    "Name": "update_LevelUp",
+    "Code": "gml_Script_update_LevelUp"
+  },
+  {
+    "Name": "usd_LevelUpMenu",
+    "Code": "gml_Script_usd_LevelUpMenu"
+  },
+  {
+    "Name": "LevelUpMenu_Draw",
+    "Code": "gml_Script_LevelUpMenu_Draw"
+  },
+  {
+    "Name": "update_LevelUp_1a",
+    "Code": "gml_Script_update_LevelUp_1a"
+  },
+  {
+    "Name": "update_LevelUp_1b",
+    "Code": "gml_Script_update_LevelUp_1b"
+  },
+  {
+    "Name": "DialogueWindow_Game_End",
+    "Code": "gml_Script_DialogueWindow_Game_End"
+  },
+  {
+    "Name": "DialogueWindow_Create",
+    "Code": "gml_Script_DialogueWindow_Create"
+  },
+  {
+    "Name": "update_Dialogue",
+    "Code": "gml_Script_update_Dialogue"
+  },
+  {
+    "Name": "update_Dialogue_1a",
+    "Code": "gml_Script_update_Dialogue_1a"
+  },
+  {
+    "Name": "DialogueWindow_Draw",
+    "Code": "gml_Script_DialogueWindow_Draw"
+  },
+  {
+    "Name": "OptionsMenu_Create",
+    "Code": "gml_Script_OptionsMenu_Create"
+  },
+  {
+    "Name": "OptionsMenu_Create_1",
+    "Code": "gml_Script_OptionsMenu_Create_1"
+  },
+  {
+    "Name": "OptionsMenu_Draw",
+    "Code": "gml_Script_OptionsMenu_Draw"
+  },
+  {
+    "Name": "OptionsMenu_Draw_Main",
+    "Code": "gml_Script_OptionsMenu_Draw_Main"
+  },
+  {
+    "Name": "OptionsMenu_Draw_AudioCustom",
+    "Code": "gml_Script_OptionsMenu_Draw_AudioCustom"
+  },
+  {
+    "Name": "OptionsMenu_Draw_InputConfig",
+    "Code": "gml_Script_OptionsMenu_Draw_InputConfig"
+  },
+  {
+    "Name": "OptionsMenu_Draw_DevTools",
+    "Code": "gml_Script_OptionsMenu_Draw_DevTools"
+  },
+  {
+    "Name": "OptionsMenu_Draw_RandoOptions",
+    "Code": "gml_Script_OptionsMenu_Draw_RandoOptions"
+  },
+  {
+    "Name": "OptionsMenu_Draw_Other",
+    "Code": "gml_Script_OptionsMenu_Draw_Other"
+  },
+  {
+    "Name": "OptionsMenu_Game_End",
+    "Code": "gml_Script_OptionsMenu_Game_End"
+  },
+  {
+    "Name": "update_OptionsMenu",
+    "Code": "gml_Script_update_OptionsMenu"
+  },
+  {
+    "Name": "OptionsMenu_Main_update",
+    "Code": "gml_Script_OptionsMenu_Main_update"
+  },
+  {
+    "Name": "OptionsMenu_AudioCustom_update",
+    "Code": "gml_Script_OptionsMenu_AudioCustom_update"
+  },
+  {
+    "Name": "OptionsMenu_InputConfig_update",
+    "Code": "gml_Script_OptionsMenu_InputConfig_update"
+  },
+  {
+    "Name": "OptionsMenu_DevTools_update",
+    "Code": "gml_Script_OptionsMenu_DevTools_update"
+  },
+  {
+    "Name": "OptionsMenu_RandoOptions_update",
+    "Code": "gml_Script_OptionsMenu_RandoOptions_update"
+  },
+  {
+    "Name": "OptionsMenu_Other_update",
+    "Code": "gml_Script_OptionsMenu_Other_update"
+  },
+  {
+    "Name": "udp_OptionsMenu",
+    "Code": "gml_Script_udp_OptionsMenu"
+  },
+  {
+    "Name": "OptionsMenu_option_is_avail",
+    "Code": "gml_Script_OptionsMenu_option_is_avail"
+  },
+  {
+    "Name": "OptionsMenu_AudioCustom_refresh_indicator_states",
+    "Code": "gml_Script_OptionsMenu_AudioCustom_refresh_indicator_states"
+  },
+  {
+    "Name": "QuitAppMenu_Create",
+    "Code": "gml_Script_QuitAppMenu_Create"
+  },
+  {
+    "Name": "update_QuitAppMenu",
+    "Code": "gml_Script_update_QuitAppMenu"
+  },
+  {
+    "Name": "QuitAppMenu_udp",
+    "Code": "gml_Script_QuitAppMenu_udp"
+  },
+  {
+    "Name": "QuitAppMenu_Draw",
+    "Code": "gml_Script_QuitAppMenu_Draw"
+  },
+  {
+    "Name": "QuitAppMenu_trigger_open",
+    "Code": "gml_Script_QuitAppMenu_trigger_open"
+  },
+  {
+    "Name": "Menu_Create",
+    "Code": "gml_Script_Menu_Create"
+  },
+  {
+    "Name": "draw_gui_frame",
+    "Code": "gml_Script_draw_gui_frame"
+  },
+  {
+    "Name": "get_menu_x",
+    "Code": "gml_Script_get_menu_x"
+  },
+  {
+    "Name": "update_menus",
+    "Code": "gml_Script_update_menus"
+  },
+  {
+    "Name": "gui_tmr_cursor_h",
+    "Code": "gml_Script_gui_tmr_cursor_h"
+  },
+  {
+    "Name": "gui_tmr_cursor_v",
+    "Code": "gml_Script_gui_tmr_cursor_v"
+  },
+  {
+    "Name": "gui_tmr_cursor_hv",
+    "Code": "gml_Script_gui_tmr_cursor_hv"
+  },
+  {
+    "Name": "get_xp_str",
+    "Code": "gml_Script_get_xp_str"
+  },
+  {
+    "Name": "Surface_Game_End",
+    "Code": "gml_Script_Surface_Game_End"
+  },
+  {
+    "Name": "Surface_Create",
+    "Code": "gml_Script_Surface_Create"
+  },
+  {
+    "Name": "Surface_Step",
+    "Code": "gml_Script_Surface_Step"
+  },
+  {
+    "Name": "Surface_Draw_End",
+    "Code": "gml_Script_Surface_Draw_End"
+  },
+  {
+    "Name": "Surface_Draw_GUI_Begin",
+    "Code": "gml_Script_Surface_Draw_GUI_Begin"
+  },
+  {
+    "Name": "Surface_Draw_GUI_End",
+    "Code": "gml_Script_Surface_Draw_GUI_End"
+  },
+  {
+    "Name": "debug_draw_data",
+    "Code": "gml_Script_debug_draw_data"
+  },
+  {
+    "Name": "draw_rect",
+    "Code": "gml_Script_draw_rect"
+  },
+  {
+    "Name": "draw_rect_",
+    "Code": "gml_Script_draw_rect_"
+  },
+  {
+    "Name": "draw_circ",
+    "Code": "gml_Script_draw_circ"
+  },
+  {
+    "Name": "draw_circ_",
+    "Code": "gml_Script_draw_circ_"
+  },
+  {
+    "Name": "drawSprite",
+    "Code": "gml_Script_drawSprite"
+  },
+  {
+    "Name": "draw_sprite_",
+    "Code": "gml_Script_draw_sprite_"
+  },
+  {
+    "Name": "draw_sprite_part_",
+    "Code": "gml_Script_draw_sprite_part_"
+  },
+  {
+    "Name": "draw_spr_on_point",
+    "Code": "gml_Script_draw_spr_on_point"
+  },
+  {
+    "Name": "draw_spr_aligned",
+    "Code": "gml_Script_draw_spr_aligned"
+  },
+  {
+    "Name": "draw_background_part_ext_",
+    "Code": "gml_Script_draw_background_part_ext_"
+  },
+  {
+    "Name": "draw_text_plus",
+    "Code": "gml_Script_draw_text_plus"
+  },
+  {
+    "Name": "draw_text_",
+    "Code": "gml_Script_draw_text_"
+  },
+  {
+    "Name": "drawPointCross",
+    "Code": "gml_Script_drawPointCross"
+  },
+  {
+    "Name": "drawSprOutline",
+    "Code": "gml_Script_drawSprOutline"
+  },
+  {
+    "Name": "draw_sprite_index_outline",
+    "Code": "gml_Script_draw_sprite_index_outline"
+  },
+  {
+    "Name": "draw_key_stats",
+    "Code": "gml_Script_draw_key_stats"
+  },
+  {
+    "Name": "draw_rando_hints",
+    "Code": "gml_Script_draw_rando_hints"
+  },
+  {
+    "Name": "setCSOffsets",
+    "Code": "gml_Script_setCSOffsets"
+  },
+  {
+    "Name": "updateCSPoints",
+    "Code": "gml_Script_updateCSPoints"
+  },
+  {
+    "Name": "update_cs_points_1",
+    "Code": "gml_Script_update_cs_points_1"
+  },
+  {
+    "Name": "GO_update_cs",
+    "Code": "gml_Script_GO_update_cs"
+  },
+  {
+    "Name": "GO_update_cs_1",
+    "Code": "gml_Script_GO_update_cs_1"
+  },
+  {
+    "Name": "GOB_update_cs_2a",
+    "Code": "gml_Script_GOB_update_cs_2a"
+  },
+  {
+    "Name": "csTopColliding",
+    "Code": "gml_Script_csTopColliding"
+  },
+  {
+    "Name": "csRgtColliding",
+    "Code": "gml_Script_csRgtColliding"
+  },
+  {
+    "Name": "csLftColliding",
+    "Code": "gml_Script_csLftColliding"
+  },
+  {
+    "Name": "csBtmColliding",
+    "Code": "gml_Script_csBtmColliding"
+  },
+  {
+    "Name": "csBtmColliding_1a",
+    "Code": "gml_Script_csBtmColliding_1a"
+  },
+  {
+    "Name": "csBtm_qual_oneway",
+    "Code": "gml_Script_csBtm_qual_oneway"
+  },
+  {
+    "Name": "update_cs_btm_inst",
+    "Code": "gml_Script_update_cs_btm_inst"
+  },
+  {
+    "Name": "GO_update_ocs",
+    "Code": "gml_Script_GO_update_ocs"
+  },
+  {
+    "Name": "ocsH1",
+    "Code": "gml_Script_ocsH1"
+  },
+  {
+    "Name": "ocsH2",
+    "Code": "gml_Script_ocsH2"
+  },
+  {
+    "Name": "ocsH3",
+    "Code": "gml_Script_ocsH3"
+  },
+  {
+    "Name": "ocsH4",
+    "Code": "gml_Script_ocsH4"
+  },
+  {
+    "Name": "ocsV1",
+    "Code": "gml_Script_ocsV1"
+  },
+  {
+    "Name": "ocsV2",
+    "Code": "gml_Script_ocsV2"
+  },
+  {
+    "Name": "ocsV3",
+    "Code": "gml_Script_ocsV3"
+  },
+  {
+    "Name": "ocsHV1",
+    "Code": "gml_Script_ocsHV1"
+  },
+  {
+    "Name": "ocsHV2",
+    "Code": "gml_Script_ocsHV2"
+  },
+  {
+    "Name": "ocsHV3",
+    "Code": "gml_Script_ocsHV3"
+  },
+  {
+    "Name": "ocsHV4",
+    "Code": "gml_Script_ocsHV4"
+  },
+  {
+    "Name": "overlap_x",
+    "Code": "gml_Script_overlap_x"
+  },
+  {
+    "Name": "overlap_y",
+    "Code": "gml_Script_overlap_y"
+  },
+  {
+    "Name": "hINh",
+    "Code": "gml_Script_hINh"
+  },
+  {
+    "Name": "hINhAll",
+    "Code": "gml_Script_hINhAll"
+  },
+  {
+    "Name": "wINw",
+    "Code": "gml_Script_wINw"
+  },
+  {
+    "Name": "wINwAll",
+    "Code": "gml_Script_wINwAll"
+  },
+  {
+    "Name": "rectInRect",
+    "Code": "gml_Script_rectInRect"
+  },
+  {
+    "Name": "rectInRectAll",
+    "Code": "gml_Script_rectInRectAll"
+  },
+  {
+    "Name": "rectInCirc",
+    "Code": "gml_Script_rectInCirc"
+  },
+  {
+    "Name": "circInCirc",
+    "Code": "gml_Script_circInCirc"
+  },
+  {
+    "Name": "rectInView",
+    "Code": "gml_Script_rectInView"
+  },
+  {
+    "Name": "rectInViewAll",
+    "Code": "gml_Script_rectInViewAll"
+  },
+  {
+    "Name": "borderInRect",
+    "Code": "gml_Script_borderInRect"
+  },
+  {
+    "Name": "pointInRect",
+    "Code": "gml_Script_pointInRect"
+  },
+  {
+    "Name": "point_in_rect",
+    "Code": "gml_Script_point_in_rect"
+  },
+  {
+    "Name": "collideRect",
+    "Code": "gml_Script_collideRect"
+  },
+  {
+    "Name": "point_collide_solid_obj",
+    "Code": "gml_Script_point_collide_solid_obj"
+  },
+  {
+    "Name": "collide_solid_type",
+    "Code": "gml_Script_collide_solid_type"
+  },
+  {
+    "Name": "collide_solid_inst",
+    "Code": "gml_Script_collide_solid_inst"
+  },
+  {
+    "Name": "inst_collide_solid_type",
+    "Code": "gml_Script_inst_collide_solid_type"
+  },
+  {
+    "Name": "inst_collide_obj_solid_type",
+    "Code": "gml_Script_inst_collide_obj_solid_type"
+  },
+  {
+    "Name": "inst_collide_solid_inst",
+    "Code": "gml_Script_inst_collide_solid_inst"
+  },
+  {
+    "Name": "point_collide_solid_",
+    "Code": "gml_Script_point_collide_solid_"
+  },
+  {
+    "Name": "collide_solid_grid",
+    "Code": "gml_Script_collide_solid_grid"
+  },
+  {
+    "Name": "collide_pc_shield",
+    "Code": "gml_Script_collide_pc_shield"
+  },
+  {
+    "Name": "collide_pc_body",
+    "Code": "gml_Script_collide_pc_body"
+  },
+  {
+    "Name": "collide_pc_sword",
+    "Code": "gml_Script_collide_pc_sword"
+  },
+  {
+    "Name": "collide_pc_proj",
+    "Code": "gml_Script_collide_pc_proj"
+  },
+  {
+    "Name": "body_collide_body",
+    "Code": "gml_Script_body_collide_body"
+  },
+  {
+    "Name": "pc_collide_exit",
+    "Code": "gml_Script_pc_collide_exit"
+  },
+  {
+    "Name": "GOB_body_collide_pc_proj",
+    "Code": "gml_Script_GOB_body_collide_pc_proj"
+  },
+  {
+    "Name": "GOB_body_collide_pc_sword",
+    "Code": "gml_Script_GOB_body_collide_pc_sword"
+  },
+  {
+    "Name": "GOB_body_collide_pc_body_1a",
+    "Code": "gml_Script_GOB_body_collide_pc_body_1a"
+  },
+  {
+    "Name": "GOB_body_collide_pc_body_1b",
+    "Code": "gml_Script_GOB_body_collide_pc_body_1b"
+  },
+  {
+    "Name": "update_body_hb",
+    "Code": "gml_Script_update_body_hb"
+  },
+  {
+    "Name": "update_body_hb_1a",
+    "Code": "gml_Script_update_body_hb_1a"
+  },
+  {
+    "Name": "update_body_hb_2a",
+    "Code": "gml_Script_update_body_hb_2a"
+  },
+  {
+    "Name": "update_body_hb_3a",
+    "Code": "gml_Script_update_body_hb_3a"
+  },
+  {
+    "Name": "update_shield_hb",
+    "Code": "gml_Script_update_shield_hb"
+  },
+  {
+    "Name": "PC_update_sword_hb",
+    "Code": "gml_Script_PC_update_sword_hb"
+  },
+  {
+    "Name": "qual_SwordHB_xoff_bug",
+    "Code": "gml_Script_qual_SwordHB_xoff_bug"
+  },
+  {
+    "Name": "PC_update_shield_hb",
+    "Code": "gml_Script_PC_update_shield_hb"
+  },
+  {
+    "Name": "PC_update_body_offsets",
+    "Code": "gml_Script_PC_update_body_offsets"
+  },
+  {
+    "Name": "PC_update_hitboxes_1a",
+    "Code": "gml_Script_PC_update_hitboxes_1a"
+  },
+  {
+    "Name": "GO_can_collide_this_frame",
+    "Code": "gml_Script_GO_can_collide_this_frame"
+  },
+  {
+    "Name": "GOB_update_sword_hb_1a",
+    "Code": "gml_Script_GOB_update_sword_hb_1a"
+  },
+  {
+    "Name": "GOB_update_sword_offsets",
+    "Code": "gml_Script_GOB_update_sword_offsets"
+  },
+  {
+    "Name": "GOB_update_shield_offsets",
+    "Code": "gml_Script_GOB_update_shield_offsets"
+  },
+  {
+    "Name": "GOB_shield_collision_1a",
+    "Code": "gml_Script_GOB_shield_collision_1a"
+  },
+  {
+    "Name": "GOB_sword_collision_1a",
+    "Code": "gml_Script_GOB_sword_collision_1a"
+  },
+  {
+    "Name": "GOB_sword_collision_2a",
+    "Code": "gml_Script_GOB_sword_collision_2a"
+  },
+  {
+    "Name": "enemy_collide_pc_body",
+    "Code": "gml_Script_enemy_collide_pc_body"
+  },
+  {
+    "Name": "rectInSolid",
+    "Code": "gml_Script_rectInSolid"
+  },
+  {
+    "Name": "find_rc_solid",
+    "Code": "gml_Script_find_rc_solid"
+  },
+  {
+    "Name": "find_clm_solid",
+    "Code": "gml_Script_find_clm_solid"
+  },
+  {
+    "Name": "find_row_solid",
+    "Code": "gml_Script_find_row_solid"
+  },
+  {
+    "Name": "find_solid_point",
+    "Code": "gml_Script_find_solid_point"
+  },
+  {
+    "Name": "get_ground_y",
+    "Code": "gml_Script_get_ground_y"
+  },
+  {
+    "Name": "update_trig_hb_1",
+    "Code": "gml_Script_update_trig_hb_1"
+  },
+  {
+    "Name": "f_Game_End",
+    "Code": "gml_Script_f_Game_End"
+  },
+  {
+    "Name": "f_init",
+    "Code": "gml_Script_f_init"
+  },
+  {
+    "Name": "init_save_data1",
+    "Code": "gml_Script_init_save_data1"
+  },
+  {
+    "Name": "init_new_save_file",
+    "Code": "gml_Script_init_new_save_file"
+  },
+  {
+    "Name": "set_save_props_def",
+    "Code": "gml_Script_set_save_props_def"
+  },
+  {
+    "Name": "new_quest_init_puzzles",
+    "Code": "gml_Script_new_quest_init_puzzles"
+  },
+  {
+    "Name": "generate_spell_sequences",
+    "Code": "gml_Script_generate_spell_sequences"
+  },
+  {
+    "Name": "save_is_created",
+    "Code": "gml_Script_save_is_created"
+  },
+  {
+    "Name": "get_save_name",
+    "Code": "gml_Script_get_save_name"
+  },
+  {
+    "Name": "get_saved_value",
+    "Code": "gml_Script_get_saved_value"
+  },
+  {
+    "Name": "set_saved_value",
+    "Code": "gml_Script_set_saved_value"
+  },
+  {
+    "Name": "get_encoded_file_data",
+    "Code": "gml_Script_get_encoded_file_data"
+  },
+  {
+    "Name": "init_save_files",
+    "Code": "gml_Script_init_save_files"
+  },
+  {
+    "Name": "file_save",
+    "Code": "gml_Script_file_save"
+  },
+  {
+    "Name": "file_load",
+    "Code": "gml_Script_file_load"
+  },
+  {
+    "Name": "save_game_pref",
+    "Code": "gml_Script_save_game_pref"
+  },
+  {
+    "Name": "load_game_pref",
+    "Code": "gml_Script_load_game_pref"
+  },
+  {
+    "Name": "update_QuestTimer",
+    "Code": "gml_Script_update_QuestTimer"
+  },
+  {
+    "Name": "update_stat_restore",
+    "Code": "gml_Script_update_stat_restore"
+  },
+  {
+    "Name": "update_xp",
+    "Code": "gml_Script_update_xp"
+  },
+  {
+    "Name": "get_continue_reen",
+    "Code": "gml_Script_get_continue_reen"
+  },
+  {
+    "Name": "get_stat_max",
+    "Code": "gml_Script_get_stat_max"
+  },
+  {
+    "Name": "get_xp_next",
+    "Code": "gml_Script_get_xp_next"
+  },
+  {
+    "Name": "adjust_stat",
+    "Code": "gml_Script_adjust_stat"
+  },
+  {
+    "Name": "get_key_count",
+    "Code": "gml_Script_get_key_count"
+  },
+  {
+    "Name": "get_key_count_acquired",
+    "Code": "gml_Script_get_key_count_acquired"
+  },
+  {
+    "Name": "get_key_count_used",
+    "Code": "gml_Script_get_key_count_used"
+  },
+  {
+    "Name": "set_life_doll_data_to_default",
+    "Code": "gml_Script_set_life_doll_data_to_default"
+  },
+  {
+    "Name": "get_life_doll_count",
+    "Code": "gml_Script_get_life_doll_count"
+  },
+  {
+    "Name": "get_kakusu_count",
+    "Code": "gml_Script_get_kakusu_count"
+  },
+  {
+    "Name": "cont_piece_cnt_hp",
+    "Code": "gml_Script_cont_piece_cnt_hp"
+  },
+  {
+    "Name": "cont_piece_cnt_mp",
+    "Code": "gml_Script_cont_piece_cnt_mp"
+  },
+  {
+    "Name": "cont_cnt_hp",
+    "Code": "gml_Script_cont_cnt_hp"
+  },
+  {
+    "Name": "cont_cnt_mp",
+    "Code": "gml_Script_cont_cnt_mp"
+  },
+  {
+    "Name": "get_jar_restore_dur",
+    "Code": "gml_Script_get_jar_restore_dur"
+  },
+  {
+    "Name": "quest_is_complete",
+    "Code": "gml_Script_quest_is_complete"
+  },
+  {
+    "Name": "get_file_seed_dk",
+    "Code": "gml_Script_get_file_seed_dk"
+  },
+  {
+    "Name": "Rando_init_enemy_data",
+    "Code": "gml_Script_Rando_init_enemy_data"
+  },
+  {
+    "Name": "RandoData_enemy",
+    "Code": "gml_Script_RandoData_enemy"
+  },
+  {
+    "Name": "Rando_Destroy",
+    "Code": "gml_Script_Rando_Destroy"
+  },
+  {
+    "Name": "Rando_Create",
+    "Code": "gml_Script_Rando_Create"
+  },
+  {
+    "Name": "Rando_randomize_file",
+    "Code": "gml_Script_Rando_randomize_file"
+  },
+  {
+    "Name": "Rando_generate",
+    "Code": "gml_Script_Rando_generate"
+  },
+  {
+    "Name": "Rando_randomize_palettes",
+    "Code": "gml_Script_Rando_randomize_palettes"
+  },
+  {
+    "Name": "Rando_randomize_spell_costs",
+    "Code": "gml_Script_Rando_randomize_spell_costs"
+  },
+  {
+    "Name": "Rando_randomize_town_locations",
+    "Code": "gml_Script_Rando_randomize_town_locations"
+  },
+  {
+    "Name": "Rando_randomize_items",
+    "Code": "gml_Script_Rando_randomize_items"
+  },
+  {
+    "Name": "Rando_randomize_items_1",
+    "Code": "gml_Script_Rando_randomize_items_1"
+  },
+  {
+    "Name": "Rando_randomize_items_1a",
+    "Code": "gml_Script_Rando_randomize_items_1a"
+  },
+  {
+    "Name": "Rando_randomize_items_1a_1",
+    "Code": "gml_Script_Rando_randomize_items_1a_1"
+  },
+  {
+    "Name": "Rando_randomize_items_2",
+    "Code": "gml_Script_Rando_randomize_items_2"
+  },
+  {
+    "Name": "Rando_prepare_hints",
+    "Code": "gml_Script_Rando_prepare_hints"
+  },
+  {
+    "Name": "Rando_generate_hints",
+    "Code": "gml_Script_Rando_generate_hints"
+  },
+  {
+    "Name": "Rando_is_qual_hint_location",
+    "Code": "gml_Script_Rando_is_qual_hint_location"
+  },
+  {
+    "Name": "Rando_randomize_dungeon_tilesets",
+    "Code": "gml_Script_Rando_randomize_dungeon_tilesets"
+  },
+  {
+    "Name": "Rando_randomize_overworld_biomes",
+    "Code": "gml_Script_Rando_randomize_overworld_biomes"
+  },
+  {
+    "Name": "Rando_randomize_scenes",
+    "Code": "gml_Script_Rando_randomize_scenes"
+  },
+  {
+    "Name": "Rando_randomize_enemies",
+    "Code": "gml_Script_Rando_randomize_enemies"
+  },
+  {
+    "Name": "Rando_place_container_pieces",
+    "Code": "gml_Script_Rando_place_container_pieces"
+  },
+  {
+    "Name": "Rando_init_location_data",
+    "Code": "gml_Script_Rando_init_location_data"
+  },
+  {
+    "Name": "Rando_add_location",
+    "Code": "gml_Script_Rando_add_location"
+  },
+  {
+    "Name": "Rando_sweep_spells",
+    "Code": "gml_Script_Rando_sweep_spells"
+  },
+  {
+    "Name": "Rando_sweep_skills",
+    "Code": "gml_Script_Rando_sweep_skills"
+  },
+  {
+    "Name": "Rando_sweep_keys",
+    "Code": "gml_Script_Rando_sweep_keys"
+  },
+  {
+    "Name": "Rando_place_keys",
+    "Code": "gml_Script_Rando_place_keys"
+  },
+  {
+    "Name": "Rando_sweep_combo",
+    "Code": "gml_Script_Rando_sweep_combo"
+  },
+  {
+    "Name": "Rando_set_data_1a",
+    "Code": "gml_Script_Rando_set_data_1a"
+  },
+  {
+    "Name": "Rando_set_loc_num_options",
+    "Code": "gml_Script_Rando_set_loc_num_options"
+  },
+  {
+    "Name": "Rando_is_qual_location",
+    "Code": "gml_Script_Rando_is_qual_location"
+  },
+  {
+    "Name": "Rando_is_qual_location_1a",
+    "Code": "gml_Script_Rando_is_qual_location_1a"
+  },
+  {
+    "Name": "Rando_is_qual_location_v1",
+    "Code": "gml_Script_Rando_is_qual_location_v1"
+  },
+  {
+    "Name": "Rando_is_qual_location_v2",
+    "Code": "gml_Script_Rando_is_qual_location_v2"
+  },
+  {
+    "Name": "Rando_can_reach_RutoMtnRuins",
+    "Code": "gml_Script_Rando_can_reach_RutoMtnRuins"
+  },
+  {
+    "Name": "Rando_can_reach_MidoroField",
+    "Code": "gml_Script_Rando_can_reach_MidoroField"
+  },
+  {
+    "Name": "Rando_can_reach_MorugeSwamp",
+    "Code": "gml_Script_Rando_can_reach_MorugeSwamp"
+  },
+  {
+    "Name": "Rando_can_reach_Saria2",
+    "Code": "gml_Script_Rando_can_reach_Saria2"
+  },
+  {
+    "Name": "Rando_can_reach_RoyalCemetery",
+    "Code": "gml_Script_Rando_can_reach_RoyalCemetery"
+  },
+  {
+    "Name": "Rando_can_fast_travel_MidoToSaria",
+    "Code": "gml_Script_Rando_can_fast_travel_MidoToSaria"
+  },
+  {
+    "Name": "Rando_can_get_from_RoyalCemeteryToZ1Area",
+    "Code": "gml_Script_Rando_can_get_from_RoyalCemeteryToZ1Area"
+  },
+  {
+    "Name": "Rando_can_reach_Z1Area",
+    "Code": "gml_Script_Rando_can_reach_Z1Area"
+  },
+  {
+    "Name": "Rando_can_reach_East",
+    "Code": "gml_Script_Rando_can_reach_East"
+  },
+  {
+    "Name": "Rando_can_get_in_NabooruWell",
+    "Code": "gml_Script_Rando_can_get_in_NabooruWell"
+  },
+  {
+    "Name": "Rando_can_get_from_NabooruToDaruniaField",
+    "Code": "gml_Script_Rando_can_get_from_NabooruToDaruniaField"
+  },
+  {
+    "Name": "Rando_can_reach_DaruniaField",
+    "Code": "gml_Script_Rando_can_reach_DaruniaField"
+  },
+  {
+    "Name": "Rando_can_reach_MazeIsl",
+    "Code": "gml_Script_Rando_can_reach_MazeIsl"
+  },
+  {
+    "Name": "Rando_can_reach_KasutoArea",
+    "Code": "gml_Script_Rando_can_reach_KasutoArea"
+  },
+  {
+    "Name": "Rando_can_reach_Dragmire",
+    "Code": "gml_Script_Rando_can_reach_Dragmire"
+  },
+  {
+    "Name": "Rando_can_reach_CrystalHolder",
+    "Code": "gml_Script_Rando_can_reach_CrystalHolder"
+  },
+  {
+    "Name": "Rando_can_get_inside_P7",
+    "Code": "gml_Script_Rando_can_get_inside_P7"
+  },
+  {
+    "Name": "Rando_can_traverse_Rauru_town",
+    "Code": "gml_Script_Rando_can_traverse_Rauru_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Ruto_town",
+    "Code": "gml_Script_Rando_can_traverse_Ruto_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Saria_town",
+    "Code": "gml_Script_Rando_can_traverse_Saria_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Mido_town",
+    "Code": "gml_Script_Rando_can_traverse_Mido_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Nabooru_town",
+    "Code": "gml_Script_Rando_can_traverse_Nabooru_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Darunia_town",
+    "Code": "gml_Script_Rando_can_traverse_Darunia_town"
+  },
+  {
+    "Name": "Rando_can_traverse_NewKasuto_town",
+    "Code": "gml_Script_Rando_can_traverse_NewKasuto_town"
+  },
+  {
+    "Name": "Rando_can_traverse_OldKasuto_town",
+    "Code": "gml_Script_Rando_can_traverse_OldKasuto_town"
+  },
+  {
+    "Name": "Rando_can_traverse_Bulblin_town",
+    "Code": "gml_Script_Rando_can_traverse_Bulblin_town"
+  },
+  {
+    "Name": "Rando_can_traverse_RauruPass",
+    "Code": "gml_Script_Rando_can_traverse_RauruPass"
+  },
+  {
+    "Name": "Rando_can_traverse_RauruToMidoroCave",
+    "Code": "gml_Script_Rando_can_traverse_RauruToMidoroCave"
+  },
+  {
+    "Name": "Rando_can_traverse_JUMPCave",
+    "Code": "gml_Script_Rando_can_traverse_JUMPCave"
+  },
+  {
+    "Name": "Rando_can_traverse_DeathMtn",
+    "Code": "gml_Script_Rando_can_traverse_DeathMtn"
+  },
+  {
+    "Name": "Rando_can_cross_SariaBridge",
+    "Code": "gml_Script_Rando_can_cross_SariaBridge"
+  },
+  {
+    "Name": "Rando_can_traverse_NIslMtnPass",
+    "Code": "gml_Script_Rando_can_traverse_NIslMtnPass"
+  },
+  {
+    "Name": "Rando_can_reach_P5_key2_location",
+    "Code": "gml_Script_Rando_can_reach_P5_key2_location"
+  },
+  {
+    "Name": "Rando_is_attainable",
+    "Code": "gml_Script_Rando_is_attainable"
+  },
+  {
+    "Name": "Rando_are_attainable",
+    "Code": "gml_Script_Rando_are_attainable"
+  },
+  {
+    "Name": "Rando_attainable_key_count",
+    "Code": "gml_Script_Rando_attainable_key_count"
+  },
+  {
+    "Name": "Rando_is_spell",
+    "Code": "gml_Script_Rando_is_spell"
+  },
+  {
+    "Name": "Rando_get_new_seed",
+    "Code": "gml_Script_Rando_get_new_seed"
+  },
+  {
+    "Name": "Rando_draw_seed",
+    "Code": "gml_Script_Rando_draw_seed"
+  },
+  {
+    "Name": "RandoDebug01_Create",
+    "Code": "gml_Script_RandoDebug01_Create"
+  },
+  {
+    "Name": "RandoDebug01_Step",
+    "Code": "gml_Script_RandoDebug01_Step"
+  },
+  {
+    "Name": "RandoDebug01_Room_End",
+    "Code": "gml_Script_RandoDebug01_Room_End"
+  },
+  {
+    "Name": "RandoDebug01_Destroy",
+    "Code": "gml_Script_RandoDebug01_Destroy"
+  },
+  {
+    "Name": "p_Create",
+    "Code": "gml_Script_p_Create"
+  },
+  {
+    "Name": "p_init",
+    "Code": "gml_Script_p_init"
+  },
+  {
+    "Name": "p_Room_Start",
+    "Code": "gml_Script_p_Room_Start"
+  },
+  {
+    "Name": "p_Room_End",
+    "Code": "gml_Script_p_Room_End"
+  },
+  {
+    "Name": "p_Draw",
+    "Code": "gml_Script_p_Draw"
+  },
+  {
+    "Name": "p_Draw_1",
+    "Code": "gml_Script_p_Draw_1"
+  },
+  {
+    "Name": "p_Game_End",
+    "Code": "gml_Script_p_Game_End"
+  },
+  {
+    "Name": "p_init_palette_data",
+    "Code": "gml_Script_p_init_palette_data"
+  },
+  {
+    "Name": "update_Pallete_1a",
+    "Code": "gml_Script_update_Pallete_1a"
+  },
+  {
+    "Name": "update_Pallete_1b",
+    "Code": "gml_Script_update_Pallete_1b"
+  },
+  {
+    "Name": "p_Room_Start_palette_rando",
+    "Code": "gml_Script_p_Room_Start_palette_rando"
+  },
+  {
+    "Name": "p_update_pal_seq",
+    "Code": "gml_Script_p_update_pal_seq"
+  },
+  {
+    "Name": "color_tiles",
+    "Code": "gml_Script_color_tiles"
+  },
+  {
+    "Name": "dev_tile_highlighting",
+    "Code": "gml_Script_dev_tile_highlighting"
+  },
+  {
+    "Name": "qual_fall_scene",
+    "Code": "gml_Script_qual_fall_scene"
+  },
+  {
+    "Name": "get_fall_scene_type",
+    "Code": "gml_Script_get_fall_scene_type"
+  },
+  {
+    "Name": "fall_scene_get_y_base",
+    "Code": "gml_Script_fall_scene_get_y_base"
+  },
+  {
+    "Name": "draw_falling_scene",
+    "Code": "gml_Script_draw_falling_scene"
+  },
+  {
+    "Name": "palSpr_changeColors",
+    "Code": "gml_Script_palSpr_changeColors"
+  },
+  {
+    "Name": "get_pi",
+    "Code": "gml_Script_get_pi"
+  },
+  {
+    "Name": "add_pi_permut",
+    "Code": "gml_Script_add_pi_permut"
+  },
+  {
+    "Name": "get_pi_palette",
+    "Code": "gml_Script_get_pi_palette"
+  },
+  {
+    "Name": "get_pal_color",
+    "Code": "gml_Script_get_pal_color"
+  },
+  {
+    "Name": "get_pal_pos",
+    "Code": "gml_Script_get_pal_pos"
+  },
+  {
+    "Name": "get_pal_col_pos",
+    "Code": "gml_Script_get_pal_col_pos"
+  },
+  {
+    "Name": "update_scene_palette",
+    "Code": "gml_Script_update_scene_palette"
+  },
+  {
+    "Name": "change_pal",
+    "Code": "gml_Script_change_pal"
+  },
+  {
+    "Name": "get_pc_skin_palette",
+    "Code": "gml_Script_get_pc_skin_palette"
+  },
+  {
+    "Name": "build_pal",
+    "Code": "gml_Script_build_pal"
+  },
+  {
+    "Name": "get_palette_via_file_data",
+    "Code": "gml_Script_get_palette_via_file_data"
+  },
+  {
+    "Name": "update_rm_brightness",
+    "Code": "gml_Script_update_rm_brightness"
+  },
+  {
+    "Name": "set_rm_brightness",
+    "Code": "gml_Script_set_rm_brightness"
+  },
+  {
+    "Name": "rm_pal_qual_lit",
+    "Code": "gml_Script_rm_pal_qual_lit"
+  },
+  {
+    "Name": "triforce_pal_update",
+    "Code": "gml_Script_triforce_pal_update"
+  },
+  {
+    "Name": "get_color_brightness",
+    "Code": "gml_Script_get_color_brightness"
+  },
+  {
+    "Name": "color_str",
+    "Code": "gml_Script_color_str"
+  },
+  {
+    "Name": "get_random_color",
+    "Code": "gml_Script_get_random_color"
+  },
+  {
+    "Name": "get_random_color_highlight",
+    "Code": "gml_Script_get_random_color_highlight"
+  },
+  {
+    "Name": "get_random_color_midtone",
+    "Code": "gml_Script_get_random_color_midtone"
+  },
+  {
+    "Name": "get_random_color_shadow",
+    "Code": "gml_Script_get_random_color_shadow"
+  },
+  {
+    "Name": "get_random_palette1",
+    "Code": "gml_Script_get_random_palette1"
+  },
+  {
+    "Name": "get_random_palette2",
+    "Code": "gml_Script_get_random_palette2"
+  },
+  {
+    "Name": "pal_swap_draw_palette",
+    "Code": "gml_Script_pal_swap_draw_palette"
+  },
+  {
+    "Name": "pal_swap_enable_override",
+    "Code": "gml_Script_pal_swap_enable_override"
+  },
+  {
+    "Name": "pal_swap_get_color_count",
+    "Code": "gml_Script_pal_swap_get_color_count"
+  },
+  {
+    "Name": "pal_swap_get_pal_color",
+    "Code": "gml_Script_pal_swap_get_pal_color"
+  },
+  {
+    "Name": "pal_swap_get_pal_count",
+    "Code": "gml_Script_pal_swap_get_pal_count"
+  },
+  {
+    "Name": "pal_swap_index_palette",
+    "Code": "gml_Script_pal_swap_index_palette"
+  },
+  {
+    "Name": "pal_swap_init_system",
+    "Code": "gml_Script_pal_swap_init_system"
+  },
+  {
+    "Name": "pal_swap_reset",
+    "Code": "gml_Script_pal_swap_reset"
+  },
+  {
+    "Name": "pal_swap_set",
+    "Code": "gml_Script_pal_swap_set"
+  },
+  {
+    "Name": "pal_swap_set_Old1",
+    "Code": "gml_Script_pal_swap_set_Old1"
+  },
+  {
+    "Name": "pal_swap_set_tiles",
+    "Code": "gml_Script_pal_swap_set_tiles"
+  },
+  {
+    "Name": "pal_swap_set_tiles_Old1",
+    "Code": "gml_Script_pal_swap_set_tiles_Old1"
+  },
+  {
+    "Name": "pal_swap_gif",
+    "Code": "gml_Script_pal_swap_gif"
+  },
+  {
+    "Name": "Shader_palSwap",
+    "Code": "gml_Script_Shader_palSwap"
+  },
+  {
+    "Name": "room_goto_",
+    "Code": "gml_Script_room_goto_"
+  },
+  {
+    "Name": "goto_room",
+    "Code": "gml_Script_goto_room"
+  },
+  {
+    "Name": "goto_title_rm",
+    "Code": "gml_Script_goto_title_rm"
+  },
+  {
+    "Name": "FileSelect_End",
+    "Code": "gml_Script_FileSelect_End"
+  },
+  {
+    "Name": "FileSelect_Room_End",
+    "Code": "gml_Script_FileSelect_Room_End"
+  },
+  {
+    "Name": "FileSelect_Create",
+    "Code": "gml_Script_FileSelect_Create"
+  },
+  {
+    "Name": "FileSelect_Create_Rando",
+    "Code": "gml_Script_FileSelect_Create_Rando"
+  },
+  {
+    "Name": "FileSelect_Room_Start",
+    "Code": "gml_Script_FileSelect_Room_Start"
+  },
+  {
+    "Name": "FileSelect_Step",
+    "Code": "gml_Script_FileSelect_Step"
+  },
+  {
+    "Name": "FileSelect_Main_update",
+    "Code": "gml_Script_FileSelect_Main_update"
+  },
+  {
+    "Name": "FileSelect_Register_update",
+    "Code": "gml_Script_FileSelect_Register_update"
+  },
+  {
+    "Name": "FileSelect_register_file",
+    "Code": "gml_Script_FileSelect_register_file"
+  },
+  {
+    "Name": "FileSelect_Eliminate_update",
+    "Code": "gml_Script_FileSelect_Eliminate_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateMAIN_update",
+    "Code": "gml_Script_FileSelect_RandoStateMAIN_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateITEM_update",
+    "Code": "gml_Script_FileSelect_RandoStateITEM_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateSPELL_update",
+    "Code": "gml_Script_FileSelect_RandoStateSPELL_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateDUNGEON_update",
+    "Code": "gml_Script_FileSelect_RandoStateDUNGEON_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateSEED_update",
+    "Code": "gml_Script_FileSelect_RandoStateSEED_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateENEMY_update",
+    "Code": "gml_Script_FileSelect_RandoStateENEMY_update"
+  },
+  {
+    "Name": "FileSelect_RandoStateOTHER_update",
+    "Code": "gml_Script_FileSelect_RandoStateOTHER_update"
+  },
+  {
+    "Name": "FileSelect_RandoOTHER_MAIN_update",
+    "Code": "gml_Script_FileSelect_RandoOTHER_MAIN_update"
+  },
+  {
+    "Name": "FileSelect_RandoOTHER_ITEMS_update",
+    "Code": "gml_Script_FileSelect_RandoOTHER_ITEMS_update"
+  },
+  {
+    "Name": "FileSelect_RandoOTHER_SPELLS_update",
+    "Code": "gml_Script_FileSelect_RandoOTHER_SPELLS_update"
+  },
+  {
+    "Name": "FileSelect_RandoOTHER_SKILLS_update",
+    "Code": "gml_Script_FileSelect_RandoOTHER_SKILLS_update"
+  },
+  {
+    "Name": "FileSelect_RandoOTHER_REQUIRE_update",
+    "Code": "gml_Script_FileSelect_RandoOTHER_REQUIRE_update"
+  },
+  {
+    "Name": "FileSelect_init_rando_settings",
+    "Code": "gml_Script_FileSelect_init_rando_settings"
+  },
+  {
+    "Name": "FileSelect_Rando_get_rando_settings",
+    "Code": "gml_Script_FileSelect_Rando_get_rando_settings"
+  },
+  {
+    "Name": "FileSelect_Rando_is_on",
+    "Code": "gml_Script_FileSelect_Rando_is_on"
+  },
+  {
+    "Name": "FileSelect_Rando_cursor_reset",
+    "Code": "gml_Script_FileSelect_Rando_cursor_reset"
+  },
+  {
+    "Name": "FileSelect_clear_save_file_rando_info",
+    "Code": "gml_Script_FileSelect_clear_save_file_rando_info"
+  },
+  {
+    "Name": "FileSelect_refresh_save_file_rando_info",
+    "Code": "gml_Script_FileSelect_refresh_save_file_rando_info"
+  },
+  {
+    "Name": "FileSelect_udp",
+    "Code": "gml_Script_FileSelect_udp"
+  },
+  {
+    "Name": "FileSelect_udp2",
+    "Code": "gml_Script_FileSelect_udp2"
+  },
+  {
+    "Name": "FileSelect_Draw",
+    "Code": "gml_Script_FileSelect_Draw"
+  },
+  {
+    "Name": "FileSelect_Draw_Rando",
+    "Code": "gml_Script_FileSelect_Draw_Rando"
+  },
+  {
+    "Name": "FileSelect_Draw_RandoState_OTHER",
+    "Code": "gml_Script_FileSelect_Draw_RandoState_OTHER"
+  },
+  {
+    "Name": "FileSelect_draw_savefile_rando_info",
+    "Code": "gml_Script_FileSelect_draw_savefile_rando_info"
+  },
+  {
+    "Name": "FileSelect_draw_savefile_rando_info_1a",
+    "Code": "gml_Script_FileSelect_draw_savefile_rando_info_1a"
+  },
+  {
+    "Name": "FileSelect_build_surfaces",
+    "Code": "gml_Script_FileSelect_build_surfaces"
+  },
+  {
+    "Name": "FileSelect_build_surfaces_1",
+    "Code": "gml_Script_FileSelect_build_surfaces_1"
+  },
+  {
+    "Name": "FileSelect_build_surfaces_2",
+    "Code": "gml_Script_FileSelect_build_surfaces_2"
+  },
+  {
+    "Name": "FS_set_options",
+    "Code": "gml_Script_FS_set_options"
+  },
+  {
+    "Name": "FS_cursor_menu_move",
+    "Code": "gml_Script_FS_cursor_menu_move"
+  },
+  {
+    "Name": "FS_set_stats",
+    "Code": "gml_Script_FS_set_stats"
+  },
+  {
+    "Name": "FS_cursor_char_move",
+    "Code": "gml_Script_FS_cursor_char_move"
+  },
+  {
+    "Name": "FileSelect_get_file_seed",
+    "Code": "gml_Script_FileSelect_get_file_seed"
+  },
+  {
+    "Name": "FileSelect_cursor_move",
+    "Code": "gml_Script_FileSelect_cursor_move"
+  },
+  {
+    "Name": "FileSelect_change_rando_seed",
+    "Code": "gml_Script_FileSelect_change_rando_seed"
+  },
+  {
+    "Name": "ContinueSaveScreen_Room_End",
+    "Code": "gml_Script_ContinueSaveScreen_Room_End"
+  },
+  {
+    "Name": "ContinueSaveScreen_init",
+    "Code": "gml_Script_ContinueSaveScreen_init"
+  },
+  {
+    "Name": "ContinueSaveScreen_step",
+    "Code": "gml_Script_ContinueSaveScreen_step"
+  },
+  {
+    "Name": "ContinueSaveScreen_draw",
+    "Code": "gml_Script_ContinueSaveScreen_draw"
+  },
+  {
+    "Name": "TitleScreen_Room_End",
+    "Code": "gml_Script_TitleScreen_Room_End"
+  },
+  {
+    "Name": "TitleScreen_Create",
+    "Code": "gml_Script_TitleScreen_Create"
+  },
+  {
+    "Name": "update_TitleScreen",
+    "Code": "gml_Script_update_TitleScreen"
+  },
+  {
+    "Name": "TitleScreen_Draw",
+    "Code": "gml_Script_TitleScreen_Draw"
+  },
+  {
+    "Name": "GameOverScreen_Create",
+    "Code": "gml_Script_GameOverScreen_Create"
+  },
+  {
+    "Name": "GameOverScreen_Step",
+    "Code": "gml_Script_GameOverScreen_Step"
+  },
+  {
+    "Name": "GameOverScreen_Draw",
+    "Code": "gml_Script_GameOverScreen_Draw"
+  },
+  {
+    "Name": "DeathScreen_Create",
+    "Code": "gml_Script_DeathScreen_Create"
+  },
+  {
+    "Name": "DeathScreen_Step",
+    "Code": "gml_Script_DeathScreen_Step"
+  },
+  {
+    "Name": "DeathScreen_Draw",
+    "Code": "gml_Script_DeathScreen_Draw"
+  },
+  {
+    "Name": "NextLifeScreen_Create",
+    "Code": "gml_Script_NextLifeScreen_Create"
+  },
+  {
+    "Name": "NextLifeScreen_Step",
+    "Code": "gml_Script_NextLifeScreen_Step"
+  },
+  {
+    "Name": "NextLifeScreen_Draw",
+    "Code": "gml_Script_NextLifeScreen_Draw"
+  },
+  {
+    "Name": "sdm",
+    "Code": "gml_Script_sdm"
+  },
+  {
+    "Name": "val",
+    "Code": "gml_Script_val"
+  },
+  {
+    "Name": "is_vals",
+    "Code": "gml_Script_is_vals"
+  },
+  {
+    "Name": "strL",
+    "Code": "gml_Script_strL"
+  },
+  {
+    "Name": "strR",
+    "Code": "gml_Script_strR"
+  },
+  {
+    "Name": "string_delete_all",
+    "Code": "gml_Script_string_delete_all"
+  },
+  {
+    "Name": "strReplaceAt",
+    "Code": "gml_Script_strReplaceAt"
+  },
+  {
+    "Name": "str_hex",
+    "Code": "gml_Script_str_hex"
+  },
+  {
+    "Name": "hex_str",
+    "Code": "gml_Script_hex_str"
+  },
+  {
+    "Name": "hexStr",
+    "Code": "gml_Script_hexStr"
+  },
+  {
+    "Name": "obj_name",
+    "Code": "gml_Script_obj_name"
+  },
+  {
+    "Name": "is_ancestor",
+    "Code": "gml_Script_is_ancestor"
+  },
+  {
+    "Name": "is_ancestor_",
+    "Code": "gml_Script_is_ancestor_"
+  },
+  {
+    "Name": "simulate_position_change",
+    "Code": "gml_Script_simulate_position_change"
+  },
+  {
+    "Name": "get_random_lorem_words",
+    "Code": "gml_Script_get_random_lorem_words"
+  },
+  {
+    "Name": "get_random_lorem_dlg",
+    "Code": "gml_Script_get_random_lorem_dlg"
+  },
+  {
+    "Name": "spell_sequence_is_complete",
+    "Code": "gml_Script_spell_sequence_is_complete"
+  },
+  {
+    "Name": "ease_in",
+    "Code": "gml_Script_ease_in"
+  },
+  {
+    "Name": "ease_in_out",
+    "Code": "gml_Script_ease_in_out"
+  },
+  {
+    "Name": "isVal",
+    "Code": "gml_Script_isVal"
+  },
+  {
+    "Name": "round_",
+    "Code": "gml_Script_round_"
+  },
+  {
+    "Name": "round8",
+    "Code": "gml_Script_round8"
+  },
+  {
+    "Name": "round16",
+    "Code": "gml_Script_round16"
+  },
+  {
+    "Name": "inRange",
+    "Code": "gml_Script_inRange"
+  },
+  {
+    "Name": "rol",
+    "Code": "gml_Script_rol"
+  },
+  {
+    "Name": "ror",
+    "Code": "gml_Script_ror"
+  },
+  {
+    "Name": "adc",
+    "Code": "gml_Script_adc"
+  },
+  {
+    "Name": "sbc",
+    "Code": "gml_Script_sbc"
+  },
+  {
+    "Name": "bitCount",
+    "Code": "gml_Script_bitCount"
+  },
+  {
+    "Name": "bitNum",
+    "Code": "gml_Script_bitNum"
+  },
+  {
+    "Name": "bit1st",
+    "Code": "gml_Script_bit1st"
+  },
+  {
+    "Name": "byte",
+    "Code": "gml_Script_byte"
+  },
+  {
+    "Name": "byte_to_int",
+    "Code": "gml_Script_byte_to_int"
+  },
+  {
+    "Name": "byte_negate",
+    "Code": "gml_Script_byte_negate"
+  },
+  {
+    "Name": "abs8b",
+    "Code": "gml_Script_abs8b"
+  },
+  {
+    "Name": "sign8b",
+    "Code": "gml_Script_sign8b"
+  },
+  {
+    "Name": "dir8b",
+    "Code": "gml_Script_dir8b"
+  },
+  {
+    "Name": "byte_dir",
+    "Code": "gml_Script_byte_dir"
+  },
+  {
+    "Name": "byte_bit_dir",
+    "Code": "gml_Script_byte_bit_dir"
+  },
+  {
+    "Name": "bit_dir",
+    "Code": "gml_Script_bit_dir"
+  },
+  {
+    "Name": "sign_",
+    "Code": "gml_Script_sign_"
+  },
+  {
+    "Name": "is_in_grid",
+    "Code": "gml_Script_is_in_grid"
+  },
+  {
+    "Name": "DungeonLayoutRando_testing",
+    "Code": "gml_Script_DungeonLayoutRando_testing"
+  },
+  {
+    "Name": "DungeonLayoutRando_testing_1",
+    "Code": "gml_Script_DungeonLayoutRando_testing_1"
+  },
+  {
+    "Name": "dev_start_pc_with",
+    "Code": "gml_Script_dev_start_pc_with"
+  },
+  {
+    "Name": "can_update_frame",
+    "Code": "gml_Script_can_update_frame"
+  },
+  {
+    "Name": "dev_update_tile_marker_layer",
+    "Code": "gml_Script_dev_update_tile_marker_layer"
+  },
+  {
+    "Name": "dev_draw_app_paused_icon",
+    "Code": "gml_Script_dev_draw_app_paused_icon"
+  },
+  {
+    "Name": "dev_draw_app_frame_count",
+    "Code": "gml_Script_dev_draw_app_frame_count"
+  },
+  {
+    "Name": "dev_draw_invState",
+    "Code": "gml_Script_dev_draw_invState"
+  },
+  {
+    "Name": "draw_RenderFrameDelay_state",
+    "Code": "gml_Script_draw_RenderFrameDelay_state"
+  },
+  {
+    "Name": "preview_scene",
+    "Code": "gml_Script_preview_scene"
+  },
+  {
+    "Name": "dev_Rando_automate_script_01",
+    "Code": "gml_Script_dev_Rando_automate_script_01"
+  },
+  {
+    "Name": "GO_draw_body_hb",
+    "Code": "gml_Script_GO_draw_body_hb"
+  },
+  {
+    "Name": "GO_draw_shield_hb",
+    "Code": "gml_Script_GO_draw_shield_hb"
+  },
+  {
+    "Name": "GO_draw_sword_hb",
+    "Code": "gml_Script_GO_draw_sword_hb"
+  },
+  {
+    "Name": "GO_draw_trig_hb_1",
+    "Code": "gml_Script_GO_draw_trig_hb_1"
+  },
+  {
+    "Name": "GO_draw_cs_points",
+    "Code": "gml_Script_GO_draw_cs_points"
+  },
+  {
+    "Name": "GO_draw_ocs",
+    "Code": "gml_Script_GO_draw_ocs"
+  },
+  {
+    "Name": "GO_debug_draw_1a",
+    "Code": "gml_Script_GO_debug_draw_1a"
+  },
+  {
+    "Name": "GO_draw_xy_point",
+    "Code": "gml_Script_GO_draw_xy_point"
+  },
+  {
+    "Name": "GO_draw_sprite_outline",
+    "Code": "gml_Script_GO_draw_sprite_outline"
+  },
+  {
+    "Name": "PC_draw_scs",
+    "Code": "gml_Script_PC_draw_scs"
+  },
+  {
+    "Name": "PC_draw_hp",
+    "Code": "gml_Script_PC_draw_hp"
+  },
+  {
+    "Name": "dev_create_pc_skin_sprite",
+    "Code": "gml_Script_dev_create_pc_skin_sprite"
+  },
+  {
+    "Name": "dev_create_pc_skin_sprite_1",
+    "Code": "gml_Script_dev_create_pc_skin_sprite_1"
+  },
+  {
+    "Name": "GameObjectB_debug_draw_1a",
+    "Code": "gml_Script_GameObjectB_debug_draw_1a"
+  },
+  {
+    "Name": "GameObjectB_debug_draw_2a",
+    "Code": "gml_Script_GameObjectB_debug_draw_2a"
+  },
+  {
+    "Name": "GOB_draw_hp",
+    "Code": "gml_Script_GOB_draw_hp"
+  },
+  {
+    "Name": "Dev_StabToCheat_end",
+    "Code": "gml_Script_Dev_StabToCheat_end"
+  },
+  {
+    "Name": "Dev_StabToCheat_Create",
+    "Code": "gml_Script_Dev_StabToCheat_Create"
+  },
+  {
+    "Name": "Dev_StabToCheat_Step",
+    "Code": "gml_Script_Dev_StabToCheat_Step"
+  },
+  {
+    "Name": "Dev_StabToCheat_update_1a",
+    "Code": "gml_Script_Dev_StabToCheat_update_1a"
+  },
+  {
+    "Name": "Dev_StabToCheat_Draw",
+    "Code": "gml_Script_Dev_StabToCheat_Draw"
+  },
+  {
+    "Name": "Dev_StabToCheat_Room_Start",
+    "Code": "gml_Script_Dev_StabToCheat_Room_Start"
+  },
+  {
+    "Name": "Dev_StabToCheat_Room_End",
+    "Code": "gml_Script_Dev_StabToCheat_Room_End"
+  },
+  {
+    "Name": "PaletteEditor_Game_End",
+    "Code": "gml_Script_PaletteEditor_Game_End"
+  },
+  {
+    "Name": "PaletteEditor_Create",
+    "Code": "gml_Script_PaletteEditor_Create"
+  },
+  {
+    "Name": "PaletteEditor_Room_Start",
+    "Code": "gml_Script_PaletteEditor_Room_Start"
+  },
+  {
+    "Name": "PaletteEditor_Step",
+    "Code": "gml_Script_PaletteEditor_Step"
+  },
+  {
+    "Name": "PaletteEditor_Step_1",
+    "Code": "gml_Script_PaletteEditor_Step_1"
+  },
+  {
+    "Name": "PaletteEditor_update_cursor",
+    "Code": "gml_Script_PaletteEditor_update_cursor"
+  },
+  {
+    "Name": "PaletteEditor_get_cursor_color",
+    "Code": "gml_Script_PaletteEditor_get_cursor_color"
+  },
+  {
+    "Name": "PaletteEditor_udp",
+    "Code": "gml_Script_PaletteEditor_udp"
+  },
+  {
+    "Name": "PaletteEditor_Draw",
+    "Code": "gml_Script_PaletteEditor_Draw"
+  },
+  {
+    "Name": "PaletteEditor_Draw_GUI_Begin",
+    "Code": "gml_Script_PaletteEditor_Draw_GUI_Begin"
+  },
+  {
+    "Name": "PaletteEditor_draw_PalView",
+    "Code": "gml_Script_PaletteEditor_draw_PalView"
+  },
+  {
+    "Name": "PaletteEditor_draw_PalView1",
+    "Code": "gml_Script_PaletteEditor_draw_PalView1"
+  },
+  {
+    "Name": "PaletteEditor_draw_cursor",
+    "Code": "gml_Script_PaletteEditor_draw_cursor"
+  },
+  {
+    "Name": "PaletteEditor_initiate_pal_edit_mode",
+    "Code": "gml_Script_PaletteEditor_initiate_pal_edit_mode"
+  },
+  {
+    "Name": "PaletteEditor_initiate_bgr_edit_mode",
+    "Code": "gml_Script_PaletteEditor_initiate_bgr_edit_mode"
+  },
+  {
+    "Name": "dev_output_colors_1a",
+    "Code": "gml_Script_dev_output_colors_1a"
+  },
+  {
+    "Name": "dev_automate_palette_data",
+    "Code": "gml_Script_dev_automate_palette_data"
+  },
+  {
+    "Name": "dev_automate_palette_data2",
+    "Code": "gml_Script_dev_automate_palette_data2"
+  },
+  {
+    "Name": "Dev_RmWarper_Create",
+    "Code": "gml_Script_Dev_RmWarper_Create"
+  },
+  {
+    "Name": "Dev_RmWarper_Step",
+    "Code": "gml_Script_Dev_RmWarper_Step"
+  },
+  {
+    "Name": "Dev_RmWarper_Game_End",
+    "Code": "gml_Script_Dev_RmWarper_Game_End"
+  },
+  {
+    "Name": "Dev_RmWarper_Room_Start",
+    "Code": "gml_Script_Dev_RmWarper_Room_Start"
+  },
+  {
+    "Name": "Dev_RmWarper_Draw",
+    "Code": "gml_Script_Dev_RmWarper_Draw"
+  },
+  {
+    "Name": "Dev_RmWarper_update_1a",
+    "Code": "gml_Script_Dev_RmWarper_update_1a"
+  },
+  {
+    "Name": "Dev_RmWarper_update_2a",
+    "Code": "gml_Script_Dev_RmWarper_update_2a"
+  },
+  {
+    "Name": "Dev_RmWarper_update_3a",
+    "Code": "gml_Script_Dev_RmWarper_update_3a"
+  },
+  {
+    "Name": "debug_ow_solids_1a",
+    "Code": "gml_Script_debug_ow_solids_1a"
+  },
+  {
+    "Name": "Overworld_Room_Start_debug_1a",
+    "Code": "gml_Script_Overworld_Room_Start_debug_1a"
+  },
+  {
+    "Name": "Overworld_Step_debug_1a",
+    "Code": "gml_Script_Overworld_Step_debug_1a"
+  },
+  {
+    "Name": "Overworld_Draw_debug_1a",
+    "Code": "gml_Script_Overworld_Draw_debug_1a"
+  },
+  {
+    "Name": "db_Overworld_Draw_2a",
+    "Code": "gml_Script_db_Overworld_Draw_2a"
+  },
+  {
+    "Name": "dev_automate_tile_layer_data",
+    "Code": "gml_Script_dev_automate_tile_layer_data"
+  },
+  {
+    "Name": "dev_list_tile_liquid_layers",
+    "Code": "gml_Script_dev_list_tile_liquid_layers"
+  },
+  {
+    "Name": "debug_list_rms_using_permut_ts",
+    "Code": "gml_Script_debug_list_rms_using_permut_ts"
+  },
+  {
+    "Name": "dev_find_scenes_using_certain_tiles",
+    "Code": "gml_Script_dev_find_scenes_using_certain_tiles"
+  },
+  {
+    "Name": "dev_pal_data_output_1a",
+    "Code": "gml_Script_dev_pal_data_output_1a"
+  },
+  {
+    "Name": "db_GO_create_1a",
+    "Code": "gml_Script_db_GO_create_1a"
+  },
+  {
+    "Name": "debug_NIAO_spawn_1a",
+    "Code": "gml_Script_debug_NIAO_spawn_1a"
+  },
+  {
+    "Name": "db_spawn_data_set_default_1a",
+    "Code": "gml_Script_db_spawn_data_set_default_1a"
+  },
+  {
+    "Name": "db_spawnData_Automate_code_1a",
+    "Code": "gml_Script_db_spawnData_Automate_code_1a"
+  },
+  {
+    "Name": "db_spawnData_Automate_code_1b",
+    "Code": "gml_Script_db_spawnData_Automate_code_1b"
+  },
+  {
+    "Name": "db_NPC_create_1a",
+    "Code": "gml_Script_db_NPC_create_1a"
+  },
+  {
+    "Name": "dev_AutomateGameObjectData1",
+    "Code": "gml_Script_dev_AutomateGameObjectData1"
+  },
+  {
+    "Name": "db_test_various_1a",
+    "Code": "gml_Script_db_test_various_1a"
+  },
+  {
+    "Name": "debug3",
+    "Code": "gml_Script_debug3"
+  },
+  {
+    "Name": "debug_ds_grids_1a",
+    "Code": "gml_Script_debug_ds_grids_1a"
+  },
+  {
+    "Name": "db_GO_update_cam_vars",
+    "Code": "gml_Script_db_GO_update_cam_vars"
+  },
+  {
+    "Name": "db_pbag_rising_xp_1a",
+    "Code": "gml_Script_db_pbag_rising_xp_1a"
+  },
+  {
+    "Name": "dev_automateRoomData1",
+    "Code": "gml_Script_dev_automateRoomData1"
+  },
+  {
+    "Name": "dev_automateRoomData1_1",
+    "Code": "gml_Script_dev_automateRoomData1_1"
+  },
+  {
+    "Name": "dev_automateRoomData1_2",
+    "Code": "gml_Script_dev_automateRoomData1_2"
+  },
+  {
+    "Name": "dev_automateRoomData1_3",
+    "Code": "gml_Script_dev_automateRoomData1_3"
+  },
+  {
+    "Name": "dev_automateRoomData1_4",
+    "Code": "gml_Script_dev_automateRoomData1_4"
+  },
+  {
+    "Name": "dev_automateRoomData1_5",
+    "Code": "gml_Script_dev_automateRoomData1_5"
+  },
+  {
+    "Name": "dev_rmdata_cleanup_data_check",
+    "Code": "gml_Script_dev_rmdata_cleanup_data_check"
+  },
+  {
+    "Name": "dev_automateRoomData2",
+    "Code": "gml_Script_dev_automateRoomData2"
+  },
+  {
+    "Name": "debug_exit_data_2a",
+    "Code": "gml_Script_debug_exit_data_2a"
+  },
+  {
+    "Name": "db_rm_data_Room_Start",
+    "Code": "gml_Script_db_rm_data_Room_Start"
+  },
+  {
+    "Name": "db_pc_swrdHB_1a",
+    "Code": "gml_Script_db_pc_swrdHB_1a"
+  },
+  {
+    "Name": "db_LifeDoll_data_1a",
+    "Code": "gml_Script_db_LifeDoll_data_1a"
+  }
+]

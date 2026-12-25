@@ -1,0 +1,18 @@
+GO_init_palidx(global.PI_MOB_ORG);
+ds_list_set(dl_sprites, 1, 179);
+ds_list_set(dl_sprites, 0, 178);
+Legs_sprite = 180;
+VSPD_GRAV = 2;
+vspd_grav = VSPD_GRAV;
+spear_xoff1 = 8;
+spear_xoff2 = -12;
+spear_yoff = -8;
+SwordHB_XOFF1 = 4 + g.HB_ADJ_X;
+SwordHB_XOFF2 = 8 + g.HB_ADJ_X;
+SwordHB_YOFF = 9 + g.HB_ADJ_Y;
+SwordHB_W = 14 + g.HB_ADJ_W;
+SwordHB_H = 1 + g.HB_ADJ_H;
+SwordHB_xoff = SwordHB_XOFF1 * facing_dir;
+SwordHB_yoff = SwordHB_YOFF;
+SwordHB_w = SwordHB_W;
+SwordHB_h = SwordHB_H;

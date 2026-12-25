@@ -1,0 +1,4 @@
+GO_update_cam_vars();
+GO_update_cs();
+update_body_hb_1a();
+update_EF11();

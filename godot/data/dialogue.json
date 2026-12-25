@@ -1,0 +1,795 @@
+{
+ "00_00_": {
+  "A": " WELCOME<__ TO<_ RAURU"
+ },
+ "00_01_": {
+  "A": "_ TOWN<__ OF<_ RUTO"
+ },
+ "00_02_": {
+  "A": "WATER TOWN<___ OF<_ SARIA"
+ },
+ "00_03_": {
+  "A": " HARBOR<_ TOWN<__ OF<_ MIDO"
+ },
+ "00_04_": {
+  "A": " WELCOME<__ TO< NABOORU"
+ },
+ "00_05_": {
+  "A": "MOUNTAIN<TOWN OF<DARUNIA"
+ },
+ "00_06_": {
+  "A": " HIDDEN<_ TOWN<__ OF< KASUTO"
+ },
+ "00_07_": {
+  "A": "KASUTO.<STRANGE...>IT IS<DESERTED."
+ },
+ "00_13_": {
+  "A": " WELCOME<__ TO< KASUTO"
+ },
+ "00_08_": {
+  "A": "THE DOOR<WILL NOT<OPEN. ITS<VERY QUIET"
+ },
+ "00_09_": {
+  "A": "THERE IS<SOMEONE<BEHIND THE<DOOR!"
+ },
+ "00_0A_": {
+  "A": "LOOKS LIKE<I CAN GET<IN THE<FIREPLACE."
+ },
+ "00_0B_": {
+  "A": "IT IS SAID<A NABOORU<SEASIDE<CAVE HAS.."
+ },
+ "00_0C_": {
+  "A": "SOMEWHERE<IN THE<SEASHORE<DESERT.."
+ },
+ "00_0D_": {
+  "A": "THE POWER<BRACELET..<TREASURE<OF KASUTO."
+ },
+ "00_0E_": {
+  "A": "THE HERO<_ERDRICK<RESTS HERE"
+ },
+ "00_0F_": {
+  "A": "TALK WITH<ERROR OR<BAGU. HOLD<UP 1 MIN."
+ },
+ "00_12_": {
+  "A": "LOVED TO<WATCH THE<SUN RISE"
+ },
+ "00_20_": {
+  "A": "___ TO<_ _RAURU"
+ },
+ "00_21_": {
+  "A": "___ TO<_ _RUTO"
+ },
+ "00_22_": {
+  "A": "___ TO<_ _SARIA"
+ },
+ "00_23_": {
+  "A": "___ TO<_ _MIDO"
+ },
+ "00_24_": {
+  "A": "___ TO< _NABOORU"
+ },
+ "00_25_": {
+  "A": "___ TO< _DARUNIA"
+ },
+ "00_26_": {
+  "A": "___ TO<__ NEW_ KASUTO"
+ },
+ "00_27_": {
+  "A": "___ TO<_ KASUTO"
+ },
+ "00_28_": {
+  "A": "___ TO< _BULBLIN"
+ },
+ "00_40_": {
+  "A": " MONSTER<_ TOWN<_BULBLIN"
+ },
+ "00_10_": {
+  "A_skip": "TOEND",
+  "A": "YOU FOUND<A MIRROR<UNDER THE<TABLE."
+ },
+ "00_11_": {
+  "A_skip": "TOEND",
+  "A": "WANT TO<GET SOME<WATER?"
+ },
+ "00_18_": {
+  "A": "NORTH RUTO<MOUNTAINS"
+ },
+ "01_01_": {
+  "A": "WITH BOOTS<I COULD<WALK ON<THE WATER."
+ },
+ "01_02_": {
+  "A": "GET CANDLE<IN PARAPA<PALACE.<GO WEST."
+ },
+ "01_03_": {
+  "A_skip": "TOEND",
+  "A": "EYES OF<GANON ARE<EVERYWHERE<BE CAREFUL"
+ },
+ "01_04_": {
+  "A": "A POWERFUL<KNIGHT<LIVES IN<THIS TOWN."
+ },
+ "01_05_": {
+  "A": "EACH TOWN<HAS A WISE<MAN. LEARN<FROM HIM."
+ },
+ "01_06_": {
+  "A": "DO NOT GO<SOUTH<WITHOUT A<CANDLE."
+ },
+ "01_07_": {
+  "A_skip": "TOEND",
+  "A": "THERES AN<OLD WELL<BACKSIDE<OF TOWN."
+ },
+ "01_08_": {
+  "A": "WE HAD<TO FLEE<KASUTO."
+ },
+ "01_09_": {
+  "A": "RETURN THE<CRYSTAL TO<THE PALACE<IN PARAPA."
+ },
+ "01_0A_": {
+  "A": "LOOK AT<YOUR MAP<FOR AN<AREAS NAME"
+ },
+ "01_0B_": {
+  "A_skip": "TOEND",
+  "A": "THERE IS<A SECRET<AT EDGE<OF TOWN."
+ },
+ "01_0C_": {
+  "A": "THIS IS<KINGS TOMB"
+ },
+ "01_0D_": {
+  "A": "ITS A<SECRET TO<EVERYBODY."
+ },
+ "01_0E_": {
+  "A_skip": "TOEND",
+  "A": "THE TOWN<IS DEAD.>LOOK EAST<IN WOODS."
+ },
+ "01_0F_": {
+  "A": "DO NOT GO<IN THE<BASEMENT."
+ },
+ "01_11_": {
+  "A_skip": "TOEND",
+  "A": "A HEART IS<IN NORTH<CASTLE<FIELD."
+ },
+ "01_12_": {
+  "A_skip": "TOEND",
+  "A": "A GORIYA<TOOK A<HEART TO<CEMETERY."
+ },
+ "01_14_": {
+  "A": "IF ALL<ELSE FAILS<USE FIRE."
+ },
+ "01_15_": {
+  "A_skip": "TOEND",
+  "A": "A SKELETON<KEY IS IN<THE GREAT<PALACE."
+ },
+ "01_40_": {
+  "A": "WE NEED<LINK BLOOD<FOR GANON."
+ },
+ "01_41_": {
+  "A": "GANON WILL<GIVE US<MANY MEAT."
+ },
+ "01_42_": {
+  "A": "TOWER IS<ON ISLAND<BEHIND<TOWN."
+ },
+ "01_43_": {
+  "A": "WHY NOT<JUST FLY<THERE?"
+ },
+ "02_00_": {
+  "A": "I AM MUCH<TOO BUSY<TO TALK TO<A STRANGER."
+ },
+ "02_01_": {
+  "A": "HELLO!"
+ },
+ "02_02_": {
+  "A": "HELLO<YOUNG<FELLOW."
+ },
+ "02_03_": {
+  "A": "SORRY.<I KNOW<NOTHING."
+ },
+ "02_04_": {
+  "A": "I KNOW<NOTHING."
+ },
+ "02_05_": {
+  "A": "PLEASE<SAVE OUR<TOWN!"
+ },
+ "02_06_": {
+  "A": "YOU MUST<SAVE<HYRULE!"
+ },
+ "02_07_": {
+  "A": "I CAN NOT<HELP YOU."
+ },
+ "02_40_": {
+  "A": "GRUMBLE.."
+ },
+ "02_41_": {
+  "A": "SORRY,<NOTHING."
+ },
+ "02_42_": {
+  "A": "PRAISE<GANON!"
+ },
+ "02_43_": {
+  "A": "WHY YOU<LOOK<FUNNY?"
+ },
+ "03_00_": {
+  "A": "FIND MAGIC<IN A CAVE<NEAR NORTH<CASTLE."
+ },
+ "03_01_": {
+  "A": "THE ISLAND<PALACE IN<THE SOUTH<HAS A RAFT"
+ },
+ "03_02_": {
+  "A": "JUMP IN A<HOLE IN<THE PALACE<IF YOU GO."
+ },
+ "03_03_": {
+  "A": "THE PALACE<ON THE SEA<HAS A<FALSE WALL"
+ },
+ "03_04_": {
+  "A": "CALL FOR<HELP AT<THE THREE<EYE ROCKS."
+ },
+ "03_05_": {
+  "A": "THE OLD<MAN WHO<REMAINS<HAS MAGIC."
+ },
+ "03_06_": {
+  "A": "NO. ITS<PRONOUNCED>RAURU."
+ },
+ "03_07_": {
+  "A": "ONLY THE<HAMMER CAN<DESTROY A<BOULDER."
+ },
+ "03_08_": {
+  "A": "IT ONLY<GROWS IN<THE MORUGE<SWAMP CAVE"
+ },
+ "03_09_": {
+  "A": "THE RIVER<MONSTER<HATES<NOISE."
+ },
+ "03_0A_": {
+  "A": "THE HOLE<IN PALACE<IS ENDLESS<TRAP."
+ },
+ "03_0B_": {
+  "A": "FIND A<HEART IN<SOUTHERN<PARAPA."
+ },
+ "03_0C_": {
+  "A": "A HEART IS<HIDING IN<MORUGE<SWAMP."
+ },
+ "03_0D_": {
+  "A": "I HID SOME<MAGIC IN<MIDORO<SWAMP."
+ },
+ "03_0E_": {
+  "A": "THE<HAMMER CAN<CLEAR A<FOREST."
+ },
+ "03_40_": {
+  "A": "LOOK INTO<MY EYE<AND COUNT<TO..."
+ },
+ "03_41_": {
+  "A": "THE WAY TO<TOWER IS<CLOSE BY."
+ },
+ "03_42_": {
+  "A": "GANON SOON<BE AWAKE."
+ },
+ "04_00_": {
+  "A": "PLEASE LET<ME HELP<YOU. COME<INSIDE.",
+  "B": "I CAN<RESTORE<YOUR LIFE."
+ },
+ "04_01_": {
+  "A": "STOP BY<FOR A<WHILE.",
+  "B": "REVIVED!"
+ },
+ "04_02_": {
+  "A": "STOP AND<REST HERE.",
+  "B": "I CAN GIVE<YOU MAGIC.<COME BACK<ANYTIME."
+ },
+ "04_03_": {
+  "A": "REST HERE.",
+  "B": "HOW ABOUT<THAT? ITS<MY SPECIAL<MEDICINE."
+ },
+ "04_06_": {
+  "A": "I HAVE<SOMETHING<TO RESTORE<YOUR MAGIC",
+  "B": "ITS MAGIC<SAUCE MADE<FROM OUR<TOWNS VINE"
+ },
+ "04_04_": {
+  "A": "ILL WRITE<DOWN YOUR<ADVENTURE.<COME IN.",
+  "B_skip": "TOEND",
+  "B": "YOUR<ADVENTURE<HAS BEEN<RECORDED!"
+ },
+ "04_05_": {
+  "A": "COME IN<AND TELL<ME YOUR<STORY.",
+  "B_skip": "TOEND",
+  "B": "AMAZING!>ILL NEVER<FORGET<THAT!"
+ },
+ "04_40_": {
+  "A": "COME.>EAT MEAT<GIVE YOU<STRONG.",
+  "B": "THIS VERY<TASTY<MEAT."
+ },
+ "04_41_": {
+  "A": "MAGIC<DRINK IS<IN HOUSE.<COME.",
+  "B": "SEE?>I MAKE<GOOD<DRINK."
+ },
+ "04_42_": {
+  "B_skip": "TOEND",
+  "A": "YOU COME<TELL ME<STORY<IN HOUSE.",
+  "B": "WHY LINK<STRONG?<THIS STORY<BAD."
+ },
+ "05_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "TALK WITH<MY FATHER<BEFORE YOU<LEAVE TOWN",
+  "B": "TALK WITH<MY FATHER<BEFORE YOU<LEAVE TOWN"
+ },
+ "05_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "GORIYA OF<TANTARI<STOLE OUR<TROPHY.",
+  "B": "YOU SAVED<THE TROPHY>COME SEE<MY UNCLE."
+ },
+ "05_02_": {
+  "A_skip": "TOEND",
+  "A": "I LOST MY<MIRROR<IN THE<CEMETERY.",
+  "B_skip": "TOEND",
+  "B": "OH! YOU<FOUND MY<MIRROR!<FOLLOW ME."
+ },
+ "05_03_": {
+  "A_skip": "TOEND",
+  "A": "MY CHILD<IS SICK!<WE NEED AN<IO FLOWER!",
+  "B_skip": "TOEND",
+  "B": "THE RARE<IO FLOWER!<QUICK COME<WITH ME."
+ },
+ "05_04_": {
+  "A_skip": "TOEND",
+  "A": "HELP! THE<FOUNTAINS<HAVE DRIED<UP!",
+  "B_skip": "TOEND",
+  "B": "THE WATER<IS BACK!<WE SHALL<REWARD YOU"
+ },
+ "05_05_": {
+  "A_skip": "TOEND",
+  "A": "RESCUE THE<KIDNAPPED<CHILD ON<THE ISLAND",
+  "B_skip": "TOEND",
+  "B": "YOU ARE A<HERO FOR<SAVING MY<CHILD.COME"
+ },
+ "05_06_": {
+  "A_skip": "TOEND",
+  "A": "DO YOU<HAVE THE< 7 MAGIC<CONTAINERS",
+  "B_skip": "TOEND",
+  "B": "YOU<DESERVE<MY HELP.<FOLLOW ME."
+ },
+ "05_40_": {
+  "A_skip": "TOEND",
+  "A": "YOU LEARN<SPELL<INSIDE.<COME.",
+  "B_skip": "TOEND",
+  "B": "YOU LEARN<SPELL<INSIDE.<COME."
+ },
+ "06_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "A": "WHEN YOU<JUMP PRESS<DOWNWARD<TO STAB.",
+  "B": "HOLD JUMP<TO GET A<BETTER<BOUNCE.",
+  "C": "COME BACK<WHEN YOU<ARE READY."
+ },
+ "06_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "A": "WHEN YOU<JUMP PRESS<UP TO STAB.",
+  "B": "YOU KNOW<ALL I CAN<TEACH YOU.<GO.",
+  "C": "COME BACK<WHEN YOU<ARE READY."
+ },
+ "07_00_": {
+  "A_skip": "TOEND",
+  "A": "IN PARAPA<DESERT USE<THIS MAGIC<TO SURVIVE",
+  "B_skip": "TOEND",
+  "B": "I CANNOT<HELP YOU<ANYMORE.<GO NOW.",
+  "C_skip": "TOEND",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D_skip": "TOEND",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_01_": {
+  "A_skip": "TOEND",
+  "A": "WITH THIS<YOU CAN<JUMP VERY<HIGH.",
+  "B_skip": "TOEND",
+  "B": "I CANNOT<HELP YOU<ANYMORE.<GO NOW.",
+  "C_skip": "TOEND",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D_skip": "TOEND",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_02_": {
+  "A_skip": "TOEND",
+  "A": "USE THIS<MAGIC TO<RESTORE<YOUR LIFE.",
+  "B_skip": "TOEND",
+  "B": "I CANNOT<HELP YOU<ANYMORE.<GO NOW.",
+  "C_skip": "TOEND",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D_skip": "TOEND",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_03_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "A": "THIS MAGIC<WORD WILL<GIVE YOU<POWER.",
+  "B": "I CANNOT<HELP YOU<ANYMORE.<GO NOW.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>",
+  "E": "OH DEAR.>IT<HAPPENED<AGAIN."
+ },
+ "07_04_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "A": "THIS MAGIC<WILL MAKE<YOUR SWORD<SHOOT FIRE",
+  "B": "YOU KNOW<ALL I CAN<TEACH YOU.<GO.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_05_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "A": "THIS MAGIC<WILL<STRENGTHEN<A SHIELD.",
+  "B": "YOU KNOW<ALL I CAN<TEACH YOU.<GO.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_06_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "A": "REMEMBER<THE MAGIC<WORD.",
+  "B": "YOU KNOW<ALL I CAN<TEACH YOU.<GO.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_07_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "A": "I CAN GIVE<YOU MOST<POWERFUL<MAGIC.",
+  "B": "YOU KNOW<ALL I CAN<TEACH YOU.<GO.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>"
+ },
+ "07_08_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "A": "LETS TRY<THIS AGAIN>...FAIRY!",
+  "B": "I CANNOT<HELP YOU<ANYMORE.<GO NOW.",
+  "C": "COME BACK<WHEN YOU<ARE READY.",
+  "D": "BOULDER<CIRCLE...>",
+  "E": "OH..."
+ },
+ "07_40_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "A": "YELL THIS<WORD TO<CONJURE>GANON!",
+  "B": "I DONT<KNOW<ANYMORE<SPELL.",
+  "C": "YOU NOT<READY YET.",
+  "D": "I DONT<KNOW<ANYMORE<SPELL."
+ },
+ "08_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "RESCUE THE<FAIRY IN<THE NORTH<RUTO MTNS!",
+  "B": "YOU ARE A<HERO FOR<SAVING<MY FRIEND!"
+ },
+ "09_00_": {
+  "A_skip": "TOEND",
+  "A": "BAGU IS MY<NAME. SHOW<MY NOTE TO<RIVER MAN."
+ },
+ "09_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "ONLY TOWN<FOLK MAY<CROSS THIS<RIVER!",
+  "B": "YOU KNOW<BAGU? THEN<I CAN HELP<YOU CROSS."
+ },
+ "09_02_": {
+  "B_skip": "TOEND",
+  "A": "I AM<ERROR.",
+  "B": "SOUTH OF<KINGS TOMB<IN MIDO IS<A TUNNEL."
+ },
+ "09_03_": {
+  "A_skip": "TOEND",
+  "A": "ASK ERROR<OF RUTO<ABOUT THE<PALACE."
+ },
+ "09_04_": {
+  "A": "'''''",
+  "B_skip": "TOEND",
+  "B": "YOU ARE<PERSISTENT<FIND HEART<OVER OCEAN"
+ },
+ "09_05_": {
+  "A": "ZZZ...",
+  "B_skip": "TOEND",
+  "B": "LET ME BE!<MASTER IS<IN WOODS<N OF RIVER"
+ },
+ "09_0A_": {
+  "A_skip": "TOEND",
+  "A": "ANJU OF<RAURU HAS<THE BOOK<OF MUDORA."
+ },
+ "09_0B_": {
+  "A": "HELLO.<MY NAME IS<ANJU.",
+  "B_skip": "TOEND",
+  "B": "BOOK?>ASK MY<FRIEND ON<WHALE ISL."
+ },
+ "09_0C_": {
+  "A": "ISNT THE<WEATHER<BEAUTIFUL<TODAY?",
+  "B_skip": "TOEND",
+  "B": "ANJU WANTS<YOU TO<HAVE THIS?>TAKE IT!",
+  "C": "I HAVE<NOTHING<ELSE TO<GIVE YOU."
+ },
+ "09_0E_": {
+  "A_skip": "TOEND",
+  "A": "BOULDER<CIRCLE?>ASK THE<WISE MEN."
+ },
+ "09_11_": {
+  "A_skip": "TOEND",
+  "A": "LOOK SOUTH<OF DEATH<VALLEY FOR<DRAGMIRE."
+ },
+ "09_12_": {
+  "A_skip": "TOEND",
+  "A": "LINK, GO<TO ZELDA<WITH THE<TRIFORCE."
+ },
+ "09_40_": {
+  "A_skip": "TOEND",
+  "A": "MY NAME<SCROBLIN.",
+  "B_skip": "TOEND",
+  "B": "OK. I OPEN<DOOR TO<TOWER FOR<YOU."
+ },
+ "09_41_": {
+  "A": "ZZZ...",
+  "B": "ZZZZZZ...",
+  "C_skip": "TOEND",
+  "C": "IM SLEEP!>SCROBLIN<KNOW WAY<TO TOWER."
+ },
+ "0B_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "A": "-P TO<PLAY<TARGET<GAME.",
+  "B": "YOU DONT<HAVE<ENOUGH P!",
+  "C": "WELL DONE!<HERE IS<YOUR PRIZE",
+  "D": "BETTER<LUCK NEXT<TIME.",
+  "E": "COME BACK<ANY TIME!"
+ },
+ "0B_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "A": "-P. TRY<TO MAKE IT<TO THE <TOP.",
+  "B": "YOU DONT<HAVE<ENOUGH P!",
+  "C": "WELL DONE!<COME<COLLECT<YOUR PRIZE",
+  "D": "BETTER<LUCK NEXT<TIME.",
+  "E": "COME BACK<ANY TIME!"
+ },
+ "0C_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "_THUNDER<_THUNDER<_THUNDER<_THUNDER",
+  "B": "_THUNDER<_THUNDER<_THUNDER<_THUNDER"
+ },
+ "0C_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "_THUNDER<_THUNDER<_THUNDER<_THUNDER",
+  "B": "_THUNDER<_THUNDER<_THUNDER<_THUNDER"
+ },
+ "0C_02_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "A": "_THUNDER<_THUNDER<_THUNDER<_THUNDER",
+  "B": "_THUNDER<_THUNDER<_THUNDER<_THUNDER"
+ },
+ "0D_00_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "F_skip": "TOEND",
+  "A": "GREAT DEAL<FOR THIS<MAP! ONLY<-P.",
+  "B": "YOU DONT<HAVE<ENOUGH P!",
+  "C": "I HAVE<NOTHING<LEFT TO<OFFER YOU.",
+  "D": "GREAT DEAL<FOR THIS<THING!<-P.",
+  "E": "YOURE A<TOUGH SELL>HOW ABOUT<-P?",
+  "F": "FINAL<OFFER:>-P",
+  "G": "I HAVE<NOTHING<LEFT TO<OFFER YOU."
+ },
+ "0D_01_": {
+  "A_skip": "TOEND",
+  "B_skip": "TOEND",
+  "C_skip": "TOEND",
+  "D_skip": "TOEND",
+  "E_skip": "TOEND",
+  "F_skip": "TOEND",
+  "A": "WANNA BUY<THIS MAP<I FOUND?<-P",
+  "B": "YOU DONT<HAVE<ENOUGH P!",
+  "C": "WHAT? ITS<ONLY HALF<OF THE<MAP?",
+  "D": "WANNA BUY<THIS THING<I FOUND?<-P",
+  "E": "YOURE A<TOUGH SELL>HOW ABOUT<-P?",
+  "F": "FINAL<OFFER:>-P",
+  "G": "I HAVE<NOTHING<LEFT TO<OFFER YOU."
+ },
+ "0Z_00_": {
+  "A_skip": "NONE",
+  "A": "YOU SAVED<HYRULE AND<YOU ARE A<REAL HERO!"
+ },
+ "0Z_01_": {
+  "01_skip": "TOEND",
+  "01": "LINK, BE BRAVE<AND GOOD LUCK<ON YOUR JOURNEY!",
+  "02_skip": "TOEND",
+  "02": "TAKE THIS AND<DEFEAT DARK<LINK ONCE AGAIN"
+ },
+ "00_50_": {
+  "A": "_ GHOST<_ TOWN<__ OF<_ RAURU"
+ },
+ "00_51_": {
+  "A": " CURSED<_ TOWN<__ OF<_ RUTO"
+ },
+ "00_52_": {
+  "A": " BLOODY<_ TOWN<__ OF<_ SARIA"
+ },
+ "00_53_": {
+  "A": "_ DEAD<_ TOWN<__ OF<_ MIDO"
+ },
+ "00_54_": {
+  "A": " ROTTING<_ TOWN<__ OF< NABOORU"
+ },
+ "00_55_": {
+  "A": " UNDEAD<_ TOWN<__ OF<DARUNIA"
+ },
+ "00_56_": {
+  "A": "_ EVIL<_ TOWN<__ OF< KASUTO"
+ },
+ "00_57_": {
+  "A": " HAUNTED<_ TOWN<__ OF< KASUTO"
+ },
+ "00_5A_": {
+  "A_skip": "TOEND",
+  "A": "THERE IS<SCREAMING<BEHIND THE<DOOR!"
+ },
+ "01_50_": {
+  "A_skip": "TOEND",
+  "A": "THE DEAD<ARE<RESTLESS<TONIGHT."
+ },
+ "01_51_": {
+  "A_skip": "TOEND",
+  "A": "LIGHT 6<CANDLES TO<COMPLETE<THE RITUAL"
+ },
+ "01_52_": {
+  "A_skip": "TOEND",
+  "A": "HELP!<ZOMBIES<ATE MY<NEIGHBOR!"
+ },
+ "01_53_": {
+  "A_skip": "TOEND",
+  "A": "ITS VERY<SPOOKY IN<THIS HOUSE"
+ },
+ "01_54_": {
+  "A_skip": "TOEND",
+  "A": "GHASTLY<GHOULS<ROAM THE<LANDS."
+ },
+ "01_55_": {
+  "A_skip": "TOEND",
+  "A": "WICKED<THINGS<WANT TO BE<KINGS."
+ },
+ "01_56_": {
+  "A_skip": "TOEND",
+  "A": "A MONSTER<GROWLS TO<SING AN<EVIL SONG."
+ },
+ "01_57_": {
+  "A_skip": "TOEND",
+  "A": "HAVE YOU<HEARD THE<SCREAMS OF<A REDEAD?"
+ },
+ "01_58_": {
+  "A_skip": "TOEND",
+  "A": "DO YOU<KNOW HOW<TO CATCH<A POE?"
+ },
+ "01_59_": {
+  "A_skip": "TOEND",
+  "A": "I SAW A<BEATING<HEART ON<A TABLE."
+ },
+ "01_5A_": {
+  "A_skip": "TOEND",
+  "A": "I SEE<DEAD<PEOPLE."
+ },
+ "03_50_": {
+  "A_skip": "TOEND",
+  "A": "IM ON MY<WAY TO GO<WAKE THE<DEAD."
+ },
+ "03_51_": {
+  "A_skip": "TOEND",
+  "A": "THE LAST<HOUSE GAVE<A TON OF<CANDY!"
+ },
+ "03_52_": {
+  "A_skip": "TOEND",
+  "A": "CANDY CORN<IS MY<FAVORITE."
+ },
+ "03_53_": {
+  "A_skip": "TOEND",
+  "A": "THE PALACE<ON THE SEA<IS FULL OF<DEATH."
+ },
+ "03_54_": {
+  "A_skip": "TOEND",
+  "A": "CALL FOR<HELP. BUT<NO ONE<WILL HEAR."
+ },
+ "03_55_": {
+  "A_skip": "TOEND",
+  "A": "THE OLD<MAN IS AN<EVIL<WIZARD."
+ },
+ "03_56_": {
+  "A_skip": "TOEND",
+  "A": "THE DEAD<ARE COMING>FOR ALL OF>US."
+ },
+ "03_57_": {
+  "A_skip": "TOEND",
+  "A": "I CAN HEAR<SCRATCHING<UNDER MY<BED."
+ },
+ "03_58_": {
+  "A_skip": "TOEND",
+  "A": "BLOOD WAS<SEEPING<FROM THE<WALLS!"
+ },
+ "03_59_": {
+  "A_skip": "TOEND",
+  "A": "THE RIVER<MONSTER<WILL EAT<YOU."
+ },
+ "03_5A_": {
+  "A_skip": "TOEND",
+  "A": "THIS TOWN.>IT IS<HAUNTED."
+ },
+ "03_5B_": {
+  "A_skip": "TOEND",
+  "A": "I GOT SO<MUCH CANDY<TONIGHT!"
+ },
+ "03_5C_": {
+  "A_skip": "TOEND",
+  "A": "EVIL ACHE<HOVER OVER<THE TOWN."
+ },
+ "03_5D_": {
+  "A_skip": "TOEND",
+  "A": "WOW! WHAT<A GREAT<COSTUME!"
+ },
+ "02_50_": {
+  "A": "WHAT A<HORRIBLE<NIGHT TO<BE CURSED."
+ },
+ "02_51_": {
+  "A": "EYES..>OF....>GANON!"
+ },
+ "02_52_": {
+  "A": "..."
+ },
+ "02_53_": {
+  "A": "PLEASE.>GIVE ME..<YOUR<BRAINS!"
+ },
+ "02_54_": {
+  "A": "DO YOU<HEAR THE<SCREAMS?"
+ },
+ "02_55_": {
+  "A": "UUHHNNG..."
+ },
+ "02_56_": {
+  "A": "PLEASE..>DIE!"
+ },
+ "02_57_": {
+  "A": "I THINK<IVE BEEN<POSSESSED"
+ },
+ "04_50_": {
+  "A": "I HAVE<CANDY<INSIDE.<COME.",
+  "B": "I HOPE YOU<LIKE CANDY<CORN."
+ },
+ "04_51_": {
+  "A": "MY POTION<BREW IS<THE BEST.<COME DRINK",
+  "B": "FEEL IT<BUBBLE<INSIDE<YOU!"
+ },
+ "04_52_": {
+  "A_skip": "TOEND",
+  "A": "I THINK MY<HOUSE IS<HAUNTED.<COME LOOK.",
+  "B": "IM SO<SCARED!"
+ }
+}

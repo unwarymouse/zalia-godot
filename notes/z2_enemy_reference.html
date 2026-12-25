@@ -1,0 +1,468 @@
+<style>
+  :root {
+    /* neutrals biased toward the indigo/amber world, not pure grey */
+    --ground: #eceef5;
+    --panel: #ffffff;
+    --panel-2: #f5f6fb;
+    --ink: #191b26;
+    --ink-soft: #3c4152;
+    --muted: #6a7089;
+    --hair: #d7dae6;
+    --hair-strong: #c2c6d6;
+    --accent: #a76a10;      /* amber-gold, darkened for light ground */
+    --accent-bright: #c9871f;
+    --danger: #bc2a0e;      /* the game's C_RED3, tuned for contrast */
+    --shadow: rgba(30,34,52,.09);
+    /* enemy palette-tier chips (the real ORG/RED/BLU/PUR variants) */
+    --pal-org: #d5822c;
+    --pal-red: #cc3a26;
+    --pal-blu: #2f83c9;
+    --pal-pur: #8a52c4;
+    --scan: transparent;
+    --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0b0d16;
+      --panel: #14172259;
+      --panel-2: #171b2a;
+      --ink: #e9e7de;
+      --ink-soft: #c3c5d2;
+      --muted: #838aa4;
+      --hair: #262b3f;
+      --hair-strong: #333a54;
+      --accent: #e0a63c;
+      --accent-bright: #f0bf5e;
+      --danger: #e5482c;
+      --shadow: rgba(0,0,0,.4);
+      --pal-org: #ef9f4a;
+      --pal-red: #e0553f;
+      --pal-blu: #4aa8e8;
+      --pal-pur: #a870d8;
+      --scan: rgba(255,255,255,.014);
+    }
+  }
+  :root[data-theme="light"] {
+    --ground: #eceef5; --panel: #ffffff; --panel-2: #f5f6fb;
+    --ink: #191b26; --ink-soft: #3c4152; --muted: #6a7089;
+    --hair: #d7dae6; --hair-strong: #c2c6d6;
+    --accent: #a76a10; --accent-bright: #c9871f; --danger: #bc2a0e;
+    --shadow: rgba(30,34,52,.09);
+    --pal-org: #d5822c; --pal-red: #cc3a26; --pal-blu: #2f83c9; --pal-pur: #8a52c4;
+    --scan: transparent;
+  }
+  :root[data-theme="dark"] {
+    --ground: #0b0d16; --panel: #14172259; --panel-2: #171b2a;
+    --ink: #e9e7de; --ink-soft: #c3c5d2; --muted: #838aa4;
+    --hair: #262b3f; --hair-strong: #333a54;
+    --accent: #e0a63c; --accent-bright: #f0bf5e; --danger: #e5482c;
+    --shadow: rgba(0,0,0,.4);
+    --pal-org: #ef9f4a; --pal-red: #e0553f; --pal-blu: #4aa8e8; --pal-pur: #a870d8;
+    --scan: rgba(255,255,255,.014);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px 80px; }
+
+  /* ---- hero ---- */
+  header.hero {
+    position: relative;
+    margin: 0 -22px 40px;
+    padding: 60px 22px 34px;
+    border-bottom: 1px solid var(--hair);
+    background:
+      radial-gradient(120% 90% at 82% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+      repeating-linear-gradient(0deg, var(--scan) 0 1px, transparent 1px 3px);
+    overflow: hidden;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: .72rem; letter-spacing: .34em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 18px;
+  }
+  h1 {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: clamp(2.1rem, 6vw, 3.7rem);
+    letter-spacing: -.01em;
+    line-height: .98;
+    margin: 0;
+    text-wrap: balance;
+    color: var(--ink);
+    text-shadow: 2px 2px 0 color-mix(in srgb, var(--danger) 55%, transparent);
+  }
+  h1 .dim { color: var(--muted); text-shadow: none; }
+  .lede {
+    max-width: 60ch; margin: 20px 0 0;
+    color: var(--ink-soft); font-size: 1.02rem;
+  }
+  .lede code { font-family: var(--font-mono); font-size: .86em;
+    background: var(--panel-2); padding: .08em .38em; border-radius: 3px;
+    border: 1px solid var(--hair); }
+
+  /* ---- summary strip ---- */
+  .counts { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 4px; }
+  .count {
+    flex: 1 1 130px;
+    background: var(--panel); border: 1px solid var(--hair);
+    border-radius: 8px; padding: 14px 16px;
+    box-shadow: 0 1px 0 var(--shadow);
+  }
+  .count .n {
+    font-family: var(--font-mono); font-weight: 700;
+    font-size: 1.7rem; font-variant-numeric: tabular-nums;
+    color: var(--accent); line-height: 1;
+  }
+  .count .l {
+    font-family: var(--font-mono); font-size: .68rem; letter-spacing: .16em;
+    text-transform: uppercase; color: var(--muted); margin-top: 7px;
+  }
+
+  /* ---- legend ---- */
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center;
+    margin: 26px 0 6px; padding: 13px 16px;
+    border: 1px dashed var(--hair-strong); border-radius: 8px;
+    font-family: var(--font-mono); font-size: .74rem; color: var(--muted);
+  }
+  .legend b { color: var(--ink-soft); font-weight: 600; letter-spacing: .04em; }
+  .legend .pal { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-soft); }
+
+  .chip {
+    width: 11px; height: 11px; border-radius: 2px; display: inline-block;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,.28);
+  }
+  .chip.ORG { background: var(--pal-org); }
+  .chip.RED { background: var(--pal-red); }
+  .chip.BLU { background: var(--pal-blu); }
+  .chip.PUR { background: var(--pal-pur); }
+
+  /* ---- sections ---- */
+  section { margin-top: 46px; }
+  .sec-head { display: flex; align-items: baseline; gap: 14px; margin: 0 0 4px; }
+  .sec-head h2 {
+    font-family: var(--font-mono); font-weight: 700;
+    font-size: 1.16rem; letter-spacing: .02em; margin: 0; color: var(--ink);
+  }
+  .sec-head .k {
+    font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em;
+    color: var(--accent); text-transform: uppercase;
+  }
+  .sec-sub { color: var(--muted); font-size: .9rem; margin: 2px 0 16px; max-width: 66ch; }
+
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 10px;
+    background: var(--panel); box-shadow: 0 1px 0 var(--shadow); }
+  table { border-collapse: collapse; width: 100%; min-width: 720px; }
+  thead th {
+    font-family: var(--font-mono); font-size: .66rem; letter-spacing: .13em;
+    text-transform: uppercase; color: var(--muted); font-weight: 600;
+    text-align: left; padding: 11px 16px; border-bottom: 1px solid var(--hair-strong);
+    white-space: nowrap; background: var(--panel-2);
+  }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody td { padding: 10px 16px; border-bottom: 1px solid var(--hair); font-size: .92rem; vertical-align: middle; }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr:hover td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+  .src { font-family: var(--font-mono); font-size: .68rem; line-height: 1.45; white-space: nowrap; }
+  .src .n { color: var(--ink-soft); display: block; }
+  .src .d { color: var(--muted); display: block; }
+  .gm { font-family: var(--font-mono); font-size: .82rem; color: var(--muted); white-space: nowrap; }
+  .nm { font-weight: 600; color: var(--ink); }
+  .nm .note { display: block; font-weight: 400; font-size: .76rem; color: var(--muted); margin-top: 1px; }
+  td.num.hp, td.num.xp { font-family: var(--font-mono); font-size: .86rem; color: var(--ink-soft); }
+  .dash { color: var(--muted); }
+
+  /* hp meter */
+  .meter { width: 74px; height: 7px; border-radius: 2px; background: var(--panel-2);
+    border: 1px solid var(--hair-strong); overflow: hidden; display: inline-block; vertical-align: middle; }
+  .meter > i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-bright)); }
+  .meter.boss > i { background: linear-gradient(90deg, var(--danger), color-mix(in srgb,var(--danger) 60%, var(--accent))); }
+
+  /* boss cards */
+  .bosses { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; }
+  .boss {
+    background: var(--panel); border: 1px solid var(--hair);
+    border-left: 3px solid var(--danger); border-radius: 8px;
+    padding: 14px 16px; box-shadow: 0 1px 0 var(--shadow);
+  }
+  .boss .bn { font-family: var(--font-mono); font-weight: 700; color: var(--ink); font-size: 1rem; }
+  .boss .bd { color: var(--muted); font-size: .85rem; margin-top: 4px; }
+
+  .methods { margin-top: 40px; background: var(--panel-2); border: 1px solid var(--hair);
+    border-radius: 10px; padding: 22px 24px; box-shadow: 0 1px 0 var(--shadow); }
+  .methods h2 { font-family: var(--font-mono); font-size: 1rem; margin: 0 0 6px;
+    color: var(--ink); letter-spacing: .02em; }
+  .chain { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 11px; }
+  .chain li { display: flex; gap: 13px; align-items: baseline; }
+  .chain .step { font-family: var(--font-mono); font-size: .82rem; font-weight: 700;
+    color: var(--accent); min-width: 1.3em; }
+  .chain .t { color: var(--ink-soft); font-size: .92rem; }
+  .chain .t b { color: var(--ink); font-weight: 600; }
+  .methods code { font-family: var(--font-mono); font-size: .82em; background: var(--panel);
+    border: 1px solid var(--hair); border-radius: 4px; padding: .06em .4em; color: var(--ink-soft); }
+  .methods .fine { color: var(--muted); font-size: .86rem; margin: 18px 0 0; }
+  .methods .fine code { color: var(--muted); }
+  footer { margin-top: 54px; padding-top: 20px; border-top: 1px solid var(--hair);
+    color: var(--muted); font-size: .82rem; font-family: var(--font-mono); line-height: 1.7; }
+  footer b { color: var(--ink-soft); font-weight: 600; }
+
+  a:focus-visible, tr:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: no-preference) {
+    tbody tr, .count, .boss { animation: rise .5s cubic-bezier(.2,.7,.3,1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+  }
+  @media (max-width: 560px) {
+    .lede { font-size: .96rem; }
+    .meter { width: 52px; }
+  }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">ZALiA · GameMaker 1.4 → Godot port</p>
+    <h1>The Adventure of Link<br><span class="dim">Enemy Bestiary</span></h1>
+    <p class="lede">Every enemy in the ZALiA fan-game, pulled from the extracted GM
+      spawn tables and stat registry — each identity tagged by its authoritative
+      GM AI script (<code>IronKnuckle_update</code> → Iron Knuckle), not guessed.
+      Values are the GM originals; palette codes are the four real color variants.</p>
+
+    <div class="counts">
+      <div class="count"><div class="n">47</div><div class="l">Field enemies</div></div>
+      <div class="count"><div class="n">4</div><div class="l">Spawner-streamed</div></div>
+      <div class="count"><div class="n">9</div><div class="l">Bosses</div></div>
+      <div class="count"><div class="n">40</div><div class="l">HP table steps</div></div>
+    </div>
+
+    <div class="legend">
+      <b>Palette</b>
+      <span class="pal"><span class="chip ORG"></span>ORG</span>
+      <span class="pal"><span class="chip RED"></span>RED</span>
+      <span class="pal"><span class="chip BLU"></span>BLU</span>
+      <span class="pal"><span class="chip PUR"></span>PUR</span>
+      <span style="opacity:.5">·</span>
+      <b>HP</b> from <code style="font-family:var(--font-mono)">dl_HP</code>
+      <span style="opacity:.5">·</span>
+      <b>XP</b> from <code style="font-family:var(--font-mono)">dl_XP</code>
+      <span style="opacity:.5">·</span>
+      <span class="dash">—</span> = not individually resolved
+    </div>
+  </header>
+
+  <section class="methods">
+    <h2>Reading the sources</h2>
+    <p class="sec-sub" style="margin:0">Each row's <b>Source</b> column cites two GM scripts — the enemy's
+      behaviour script (its authoritative name) and its row in the master data table. HP/XP resolve through this chain:</p>
+    <ol class="chain">
+      <li><span class="step">1</span><span class="t"><b>Name</b> — every identity is the enemy's own AI script,
+        <code>gml_Script_&lt;Name&gt;_update.gml</code> (Iron Knuckle ← <code>IronKnuckle_update</code>,
+        Wizzrobe ← <code>Wizard_update</code>, BoBo ← <code>BossBot_update</code>).</span></li>
+      <li><span class="step">2</span><span class="t"><b>Indices</b> — authored per enemy in
+        <code>GameObjectData_Create.gml</code>: <code>data_go_prop1(id,"Name",spr)</code> +
+        <code>data_go_prop2(…,HP_IDX,XP_IDX,…)</code> at the cited line.</span></li>
+      <li><span class="step">3</span><span class="t"><b>Resolution</b> —
+        <code>GO_set_prop_values.gml:23–26</code> reads them back:
+        <code>hp = dl_HP[HP_IDX]</code>, <code>xp = dl_XP[XP_IDX]</code>.</span></li>
+      <li><span class="step">4</span><span class="t"><b>Value tables</b> —
+        <code>init_data_hp.gml</code> (40-step HP list) and <code>init_data_xp.gml</code> (37-step XP list)
+        hold the numbers.</span></li>
+    </ol>
+    <p class="fine">Some enemies also set <code>HP_IDX</code> directly in their own <code>&lt;Name&gt;_init2.gml</code>
+      — Octorok <code>:35</code>, Myu <code>:15</code>, Bot <code>:71+</code>, Bubble <code>:83</code>,
+      Ache <code>:38</code>, Deeler <code>:52</code>; bosses Horsehead <code>:32</code>, Helmethead <code>:39</code>,
+      Gooma <code>:21+</code>. The 33 stat-registered enemies are mirrored in <code>godot/data/enemies.json</code>;
+      the other 14 are the probe-pinned roster in <code>docs/gm/PLAYER_AI.md §2.4</code>. <code>GObjData</code> = <code>GameObjectData_Create.gml</code>.</p>
+  </section>
+
+  <main id="app"></main>
+
+  <footer>
+    <b>Sources.</b> GameObjectData_Create.gml (per-enemy rows) → GO_set_prop_values.gml:23–26 → init_data_hp.gml / init_data_xp.gml (value tables) ·
+    &lt;Name&gt;_update.gml (identities) · godot/data/enemies.json + docs/gm/PLAYER_AI.md §2.4 · extracted GM spawn tables.<br>
+    <b>Notes.</b> ZALiA is built on the classic Zelda II bestiary plus a few original entries
+    (Tyell, Snaraa, Blooby, Eyenocc, Girubokku, Balshot). Boss HP is omitted — it scales by quest/phase.
+    Bubble is sword-immune (a magic drainer); Octorok / Iron Knuckle / Myu carry per-area palette + stat variants.
+  </footer>
+</div>
+
+<script>
+  // [gmName, enemy, hp, xp, pal, note]
+  const DATA = {
+    "Walkers & crawlers": { k: "ground melee", sub: "Approach on foot and strike in close — the backbone of every field and cave.",
+      rows: [
+        ["Aneru01","Aneru",3,5,"RED","red Octorok — reuses Octorok AI"],
+        ["Myu_A","Myu",2,2,"RED","tiny creeper"],
+        ["LeevA","Leever",4,10,"ORG","burrows, surfaces to charge"],
+        ["LowdA","Lowder",2,2,"ORG","armored beetle"],
+        ["MegmA","Megmat",2,3,"ORG","mole; pops from the ground"],
+        ["WosuA","Wosu",2,2,"PUR","wolf-man; fast (spd 24)"],
+        ["Stallakk","Stalfos",6,30,"ORG","walking skeleton variant"],
+        ["GiruA","Girubokku",null,null,"ORG","port enemy_ground family"],
+        ["Aruroda01","Aruroda",32,150,"BLU","heavy mini-boss (32 HP)"],
+      ]},
+    "Flyers & floaters": { k: "aerial", sub: "Drift, dive, and swoop — many ignore terrain entirely.",
+      rows: [
+        ["Ache01","Ache",2,3,"BLU","bat; fireball spit"],
+        ["Bagin01","Bagin",2,2,"RED","rising-bubble lobber"],
+        ["Blaze01","Blaze",1,2,"RED","flame mote"],
+        ["Boon01","Boon",2,5,"ORG","drops rocks"],
+        ["DeelA","Deeler",3,5,"RED","ceiling spider; drops on a thread"],
+        ["MagnA","Magnot",4,10,"PUR","wall-clinger"],
+        ["Moa_B","Moa",4,10,"PUR","flying eye"],
+        ["Moa_A","Fiery Moa",null,null,"ORG","flaming eye variant"],
+        ["Ra__A","Ra",2,3,"PUR","masked drifter"],
+        ["Snaraa","Snaraa",4,10,"PUR","ZALiA original"],
+        ["Wheep","Wheep",3,5,"BLU","will-o'-wisp"],
+        ["Bot_A","Bot",3,null,"RED","gel; splits when hit"],
+        ["BubbA","Bubble",null,null,"ORG","sword-immune magic drainer"],
+        ["Blooby","Blooby",null,null,"PUR","ZALiA original"],
+      ]},
+    "Hoppers & jumpers": { k: "leaping", sub: "Close distance in arcs; time your stab for the apex or the landing.",
+      rows: [
+        ["Boggnipp01","Boggnipp",3,5,"ORG","fast hopper (spd 16)"],
+        ["StalA","Stalfos",6,30,"BLU","hopping skeleton"],
+        ["TektA","Tektite",4,10,"BLU","spider; bullet spit"],
+        ["Tyell","Tyell",null,null,"ORG","ZALiA original"],
+        ["BoBoA","BoBo",56,0,"BLU","boss-bot; 56 HP, no XP"],
+      ]},
+    "Fencers": { k: "sword duel", sub: "The signature Zelda II enemy — a shielded duelist that guards high or low and reads your stance. Attack the opposite line.",
+      rows: [
+        ["MoblA","Moblin",8,30,"ORG","spear thrusts"],
+        ["GeruA","Geru",8,30,"ORG","sheet 1 fencer"],
+        ["GeruB","Geru",8,30,"ORG","sheet 2 variant"],
+        ["GoriA","Goriya",8,30,"ORG","boomerang"],
+        ["DairA","Daira",10,50,"RED","axe thrower"],
+        ["GumaA","Guma",10,50,"ORG","bolo"],
+        ["DoomA","Doomknocker",10,70,"BLU","mace"],
+        ["FokuA","Fokka",8,50,"RED","walking; flame"],
+        ["FokkA","Fokka",10,100,"BLU","flying; sword beam"],
+        ["IrKnA","Iron Knuckle",16,100,"ORG","duel sentry; RED@2 · BLU@3"],
+      ]},
+    "Casters": { k: "spellcasters", sub: "Teleport and hurl magic — the reason you learn the Reflect spell.",
+      rows: [
+        ["MagoA","Mago",6,50,"RED","magician; flame"],
+        ["WizaA","Wizzrobe",6,50,"PUR","teleporter; sound-wave bolt"],
+      ]},
+    "Emplacements & turrets": { k: "rooted", sub: "Fixed or burrowing attackers that hold ground and fire on a cycle.",
+      rows: [
+        ["Atta01","Atta",2,2,"ORG","wall turret; flame"],
+        ["ZoraA","Zora",6,30,"BLU","river spitter"],
+        ["Octorok01","Octorok",4,10,"RED","hop-turret; v2 walks · v3 PUR · EastA 12/20"],
+        ["GeldA","Geldarm",6,15,"ORG","sand worm; segmented"],
+        ["GlzmA","Gellzem",8,25,"RED","dripping worm"],
+        ["Balshot01","Balshot",null,null,"RED","ZALiA turret"],
+        ["Eyenocc","Eyenocc",null,null,"PUR","ZALiA original"],
+      ]},
+  };
+
+  const STREAM = [
+    ["SpGrA→MoblB","Grunt",2,0,"ORG","Moblin marcher streamed from the view edge"],
+    ["SpBaA→Bago01","Bago",3,null,"BLU","fish; leaps from the water line"],
+    ["SpMoA→MobyA","Moby",3,2,"BLU","bird; dives from above"],
+    ["SpMaA→Mau_A","Mau",null,5,"PUR","bat; zig-zags, v2 teleports"],
+  ];
+
+  const BOSSES = [
+    ["Horsehead","palace guardian — leaping mace"],
+    ["Helmethead","dual-shield knight; guards high & low"],
+    ["Rebonack","mounted lancer — dismounts to an Iron Knuckle"],
+    ["Carock","teleporting wizard behind a barrier"],
+    ["Gooma","flail swinger"],
+    ["Barba","dragon; rises from the floor"],
+    ["Thunderbird","flaming bird — needs Thunder to wound"],
+    ["Shadow Link","your own mirror; the final duel"],
+    ["Ganon","3-phase endgame fight (ZALiA)"],
+  ];
+
+  // key (row's GM field or boss name) -> [ <Name>_update stem, GameObjectData_Create.gml line ]
+  const SRC = {
+    Aneru01:["Aneru",966], Myu_A:["Myu",1244], LeevA:["Leever",1178], LowdA:["Lowder",1184],
+    MegmA:["Megmat",1207], WosuA:["Wosu",1328], Stallakk:["Stallakk",1294], GiruA:["Girubokku",1145],
+    Aruroda01:["Aruroda",975], Ache01:["Ache",959], Bagin01:["Bagin",989], Blaze01:["Blaze",1012],
+    Boon01:["Boon",1031], DeelA:["Deeler",1092], MagnA:["Magnot",1191], Moa_B:["Moa",1212],
+    Moa_A:["FieryMoa",1220], Ra__A:["Ra",1258], Snaraa:["Snaraa",1274], Wheep:["Wheep",1319],
+    Bot_A:["Bot",1041], BubbA:["Bubble",1052], Blooby:["Blooby",1021], Boggnipp01:["Boggnipp",1026],
+    StalA:["Stalfos",1287], TektA:["Tektite",1299], Tyell:["Tyell",1310], BoBoA:["BossBot",1036],
+    MoblA:["Moblin",1225], GeruA:["Geru",1129], GeruB:["Geru",1129], GoriA:["Goriya",1150],
+    DairA:["Daira",1084], GumaA:["Guma",1164], DoomA:["Doomknocker",1099], FokuA:["Fokkeru",1111],
+    FokkA:["Fokka",1104], IrKnA:["IronKnuckle",1169], MagoA:["Mago",1196], WizaA:["Wizard",1324],
+    Atta01:["Atta",980], ZoraA:["Zora",1335], Octorok01:["Octorok",1249], GeldA:["Geldarm",1117],
+    GlzmA:["Gellzem",1122], Balshot01:["Balshot",1003], Eyenocc:["Eyenocc",null],
+    "SpGrA→MoblB":["Grunt",1234], "SpBaA→Bago01":["Bago",996], "SpMoA→MobyA":["Moby",1239],
+    "SpMaA→Mau_A":["Mau",1201],
+    Horsehead:["Horsehead",825], Helmethead:["Helmethead",829], Rebonack:["RebonackA",833],
+    Carock:["Carock",845], Gooma:["Gooma",850], Barba:["Barba",855], Thunderbird:["Thunderbird",859],
+    "Shadow Link":["ShadowBoss",863], Ganon:["Ganon1",869],
+  };
+  const srcCell = key => {
+    const s = SRC[key];
+    if (!s) return '<td class="src"><span class="d">—</span></td>';
+    const [stem, line] = s;
+    return `<td class="src"><span class="n">${stem}_update</span>${line ? `<span class="d">GObjData:${line}</span>` : ''}</td>`;
+  };
+
+  const MAXHP = 56;
+  const meter = (hp, boss) => {
+    if (hp == null) return '<span class="dash">—</span>';
+    const w = Math.max(8, Math.round(Math.sqrt(hp) / Math.sqrt(MAXHP) * 100));
+    return `<span class="meter${boss ? ' boss' : ''}" title="${hp} HP"><i style="width:${w}%"></i></span>`;
+  };
+  const cell = v => v == null ? '<span class="dash">—</span>' : v;
+
+  const rowHTML = r => {
+    const [gm, nm, hp, xp, pal, note] = r;
+    return `<tr tabindex="0">
+      <td class="gm">${gm}</td>
+      <td><span class="nm">${nm}${note ? `<span class="note">${note}</span>` : ''}</span></td>
+      <td>${meter(hp, hp === 56)}</td>
+      <td class="num hp">${cell(hp)}</td>
+      <td class="num xp">${cell(xp)}</td>
+      <td><span class="chip ${pal}" title="${pal}"></span></td>
+      ${srcCell(gm)}
+    </tr>`;
+  };
+  const tableHTML = rows => `<div class="tbl-wrap"><table>
+    <thead><tr>
+      <th>GM object</th><th>Enemy</th><th>Toughness</th>
+      <th class="num">HP</th><th class="num">XP</th><th>Pal</th><th>Source</th>
+    </tr></thead>
+    <tbody>${rows.map(rowHTML).join('')}</tbody>
+  </table></div>`;
+
+  let html = '';
+  for (const [title, grp] of Object.entries(DATA)) {
+    html += `<section>
+      <div class="sec-head"><h2>${title}</h2><span class="k">${grp.k} · ${grp.rows.length}</span></div>
+      <p class="sec-sub">${grp.sub}</p>
+      ${tableHTML(grp.rows)}
+    </section>`;
+  }
+
+  html += `<section>
+    <div class="sec-head"><h2>Spawner-streamed</h2><span class="k">emitted · ${STREAM.length}</span></div>
+    <p class="sec-sub">Never placed directly — poured in continuously by <span style="font-family:var(--font-mono)">Sp**</span> emitter objects at the screen edge until you leave.</p>
+    ${tableHTML(STREAM)}
+  </section>`;
+
+  html += `<section>
+    <div class="sec-head"><h2>Bosses</h2><span class="k">guardians · ${BOSSES.length}</span></div>
+    <p class="sec-sub">Palace guardians on the shared <span style="font-family:var(--font-mono)">Boss_update</span> chain — a camera lock and closing gates seal the arena for each. HP scales by quest and phase.</p>
+    <div class="bosses">
+      ${BOSSES.map(([n,d]) => {
+        const s = SRC[n];
+        const cite = s ? `<div class="src" style="margin-top:9px"><span class="n">${s[0]}_update</span><span class="d">GObjData:${s[1]}</span></div>` : '';
+        return `<div class="boss"><div class="bn">${n}</div><div class="bd">${d}</div>${cite}</div>`;
+      }).join('')}
+    </div>
+  </section>`;
+
+  document.getElementById('app').innerHTML = html;
+</script>

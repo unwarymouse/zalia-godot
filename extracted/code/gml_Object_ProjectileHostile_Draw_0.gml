@@ -1,0 +1,1 @@
+GameObjectC_draw();

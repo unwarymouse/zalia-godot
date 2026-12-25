@@ -1,0 +1,175 @@
+{
+ "tiles": {
+  "WestA_256": {
+   "room": "_WestA_4B",
+   "spawns": [
+    {
+     "obj": "NPC_1",
+     "id": 137,
+     "ver": 1,
+     "x": 192,
+     "y": 184,
+     "trigger": "PRIO",
+     "sprite": "Bill",
+     "extras": [
+      "_Sprite_Bill",
+      "_PIRED",
+      "_Dialogue01_F0_"
+     ],
+     "pal": "RED",
+     "dialogue": "01_F0_"
+    },
+    {
+     "obj": "ItmA0",
+     "id": 152,
+     "ver": 1,
+     "x": 360,
+     "y": 200,
+     "trigger": "PRIO"
+    }
+   ]
+  },
+  "WestA_257": {
+   "room": "_WestA_4E",
+   "spawns": [
+    {
+     "obj": "TorchA",
+     "id": 219,
+     "ver": 1,
+     "x": 64,
+     "y": 184,
+     "trigger": "PRIO"
+    },
+    {
+     "obj": "TorchA",
+     "id": 219,
+     "ver": 1,
+     "x": 960,
+     "y": 184,
+     "trigger": "PRIO"
+    },
+    {
+     "obj": "MoblA",
+     "id": 80,
+     "ver": 2,
+     "x": 464,
+     "y": 176,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "MoblA",
+     "id": 80,
+     "ver": 2,
+     "x": 608,
+     "y": 176,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "Bot_A",
+     "id": 52,
+     "ver": 1,
+     "x": 160,
+     "y": 160,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "Bot_A",
+     "id": 52,
+     "ver": 1,
+     "x": 192,
+     "y": 144,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "Bot_A",
+     "id": 52,
+     "ver": 1,
+     "x": 496,
+     "y": 160,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "Bot_A",
+     "id": 52,
+     "ver": 1,
+     "x": 704,
+     "y": 160,
+     "trigger": "PRXM"
+    },
+    {
+     "obj": "Bot_A",
+     "id": 52,
+     "ver": 1,
+     "x": 832,
+     "y": 176,
+     "trigger": "PRXM"
+    }
+   ]
+  }
+ },
+ "rooms": {
+  "_WestA_4B": {
+   "tile": "WestA_256",
+   "exits": [
+    {
+     "name": "_WestA_4B20",
+     "num": 32,
+     "type": 0,
+     "x": -2,
+     "y": -32,
+     "w": 2,
+     "h": 96,
+     "spawn_x": 2,
+     "spawn_y": 23,
+     "goto": "_WestA_4B20",
+     "open": 1
+    },
+    {
+     "name": "_WestA_4B10",
+     "num": 16,
+     "type": 0,
+     "x": 65,
+     "y": -32,
+     "w": 2,
+     "h": 96,
+     "spawn_x": 60,
+     "spawn_y": 23,
+     "goto": "_WestA_4E20",
+     "open": 1
+    }
+   ]
+  },
+  "_WestA_4E": {
+   "tile": "WestA_257",
+   "exits": [
+    {
+     "name": "_WestA_4E20",
+     "num": 32,
+     "type": 0,
+     "x": -2,
+     "y": -32,
+     "w": 2,
+     "h": 96,
+     "spawn_x": 2,
+     "spawn_y": 22,
+     "goto": "_WestA_4B10",
+     "open": 1
+    },
+    {
+     "name": "_WestA_4E10",
+     "num": 16,
+     "type": 0,
+     "x": 129,
+     "y": -32,
+     "w": 2,
+     "h": 96,
+     "spawn_x": 124,
+     "spawn_y": 22,
+     "goto": "OW",
+     "open": 1
+    }
+   ],
+   "dark": 0
+  }
+ }
+}

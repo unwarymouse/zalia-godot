@@ -1,0 +1,144 @@
+{
+ "landlocked": [
+  "_TownA_19",
+  "_TownA_3",
+  "_TownA_44",
+  "_TownA_45",
+  "_TownA_5F",
+  "_TownA_6",
+  "_TownA_78",
+  "_TownA_B2",
+  "_TownA_B6",
+  "_TownA_BA",
+  "_TownA_BE",
+  "_TownA_C2",
+  "_TownA_C6"
+ ],
+ "towns": {
+  "_Bulblin": {
+   "backside": {},
+   "end_left": "_TownB_0020",
+   "end_right": "_TownB_210",
+   "fasttravel": {},
+   "owrc": 54721
+  },
+  "_Darunia": {
+   "backside": {
+    "A": "_TownA_1004",
+    "B": "_TownA_4A10",
+    "C": "_TownA_4A20",
+    "D": "_TownA_4A10"
+   },
+   "end_left": "_TownA_F20",
+   "end_right": "_TownA_1110",
+   "fasttravel": {
+    "A": "_TownA_1100",
+    "B": "_TownA_C680"
+   },
+   "owrc": 24957
+  },
+  "_Mido": {
+   "backside": {
+    "A": "_TownA_A02",
+    "B": "_TownA_6F20",
+    "C": "_TownA_6F10",
+    "D": "_TownA_6F20"
+   },
+   "end_left": "_TownA_920",
+   "end_right": "_TownA_B10",
+   "fasttravel": {
+    "A": "_TownA_900",
+    "B": "_TownA_BE80"
+   },
+   "owrc": 29284
+  },
+  "_Nabooru": {
+   "backside": {
+    "A": "_TownA_C02",
+    "B": "_TownA_4910",
+    "C": "_TownA_4920",
+    "D": "_TownA_1910"
+   },
+   "end_left": "_TownA_C20",
+   "end_right": "_TownA_E10",
+   "fasttravel": {
+    "A": "_TownA_E00",
+    "B": "_TownA_C280"
+   },
+   "owrc": 31889
+  },
+  "_New_Kasuto": {
+   "backside": {
+    "A": "_TownA_1201",
+    "B": "_TownA_4C10",
+    "C": "_TownA_4C20",
+    "D": "_TownA_4C10"
+   },
+   "end_left": "_TownA_1220",
+   "end_right": "_TownA_1A10",
+   "fasttravel": {
+    "A": "_TownA_1203"
+   },
+   "owrc": 38328
+  },
+  "_Old_Kasuto": {
+   "backside": {
+    "A": "_TownA_1501",
+    "B": "_TownA_4F10",
+    "C": "_TownA_4F20",
+    "D": "_TownA_4F10"
+   },
+   "end_left": "_TownA_1520",
+   "end_right": "_TownA_1710",
+   "fasttravel": {
+    "A": "_TownA_1700"
+   },
+   "owrc": 41884
+  },
+  "_Rauru": {
+   "backside": {
+    "A": "_TownA_200",
+    "B": "_TownA_4110",
+    "C": "_TownA_4120",
+    "D": "_TownA_4110"
+   },
+   "end_left": "_TownA_120",
+   "end_right": "_TownA_210",
+   "fasttravel": {
+    "A": "_TownA_101",
+    "B": "_TownA_B280"
+   },
+   "owrc": 23894
+  },
+  "_Ruto": {
+   "backside": {
+    "A": "_TownA_400",
+    "B": "_TownA_4210",
+    "C": "_TownA_4220",
+    "D": "_TownA_310"
+   },
+   "end_left": "_TownA_420",
+   "end_right": "_TownA_510",
+   "fasttravel": {
+    "A": "_TownA_501",
+    "B": "_TownA_B680"
+   },
+   "owrc": 19242
+  },
+  "_Saria": {
+   "backside": {
+    "A": "_TownA_702",
+    "B": "_TownA_4620",
+    "C": "_TownA_4610",
+    "D": "_TownA_4620"
+   },
+   "end_left": "_TownA_720",
+   "end_right": "_TownA_810",
+   "fasttravel": {
+    "A": "_TownA_800",
+    "B": "_TownA_BA80"
+   },
+   "owrc": 32816
+  }
+ }
+}

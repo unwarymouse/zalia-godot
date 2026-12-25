@@ -1,0 +1,14 @@
+init_vars_draw_1a();
+init_vars_phys_1a();
+init_vars_coll_1a();
+init_vars_coll_2a();
+init_vars_go_1a();
+init_vars_go_2a();
+init_vars_go_3a();
+init_vars_go_4a();
+GO_depth_init(-16);
+scr_step = 361;
+sequence_num = 0;
+SPEED1 = 32;
+Jiggle_DURATION1 = 32;
+Jiggle_timer = 0;

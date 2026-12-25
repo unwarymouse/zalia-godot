@@ -1,0 +1,14 @@
+x = viewXC();
+y = viewYC();
+g.counter1 = 2;
+SHOW_INFO_CUE = 5;
+SHOW_LINK_CUE = 6;
+ROOM_CHANGE_CUE = 121;
+save_name = ds_list_find_value(f.dl_save_names, f.file_num - 1);
+save_name += string_repeat(".", 8 - string_length(save_name));
+INFO_X = x - 88;
+INFO_Y = y - 24;
+TIMES_SYMBOL_X = x + 24;
+LIVES_X = TIMES_SYMBOL_X + 8;
+LINK_X = x + 0;
+LINK_Y = (y - 40) + 1;

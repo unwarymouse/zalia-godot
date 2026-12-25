@@ -1,0 +1,14 @@
+var _f9 = file_text_open_write("dump_RandoEnemy.json"); file_text_write_string(_f9, json_encode(g.dm_RandoEnemy)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_spawn.json"); file_text_write_string(_f9, json_encode(g.dm_spawn)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_rm.json"); file_text_write_string(_f9, json_encode(g.dm_rm)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_scene_palette.json"); file_text_write_string(_f9, json_encode(p.dm_scene_palette)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_scene_rando.json"); file_text_write_string(_f9, json_encode(global.dm_scene_rando)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_ITEM.json"); file_text_write_string(_f9, json_encode(g.dm_ITEM)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_RandoHints.json"); file_text_write_string(_f9, json_encode(g.dm_RandoHints)); file_text_close(_f9);
+var _f9 = file_text_open_write("dump_OBJVER1.json"); for (var _q = 0; _q < ds_list_size(g.dl_RandoEnemy_OBJVER1); _q++) { file_text_write_string(_f9, string(ds_list_find_value(g.dl_RandoEnemy_OBJVER1, _q))); file_text_writeln(_f9); } file_text_close(_f9);
+var _f9 = file_text_open_write("dump_OBJVER2.json"); for (var _q = 0; _q < ds_list_size(g.dl_RandoEnemy_OBJVER2); _q++) { file_text_write_string(_f9, string(ds_list_find_value(g.dl_RandoEnemy_OBJVER2, _q))); file_text_writeln(_f9); } file_text_close(_f9);
+var _f9 = file_text_open_write("dump_OBJVER3.json"); for (var _q = 0; _q < ds_list_size(g.dl_RandoEnemy_OBJVER3); _q++) { file_text_write_string(_f9, string(ds_list_find_value(g.dl_RandoEnemy_OBJVER3, _q))); file_text_writeln(_f9); } file_text_close(_f9);
+var _f9 = file_text_open_write("dump_HP.json"); for (var _q = 0; _q < ds_list_size(g.dl_HP); _q++) { file_text_write_string(_f9, string(ds_list_find_value(g.dl_HP, _q))); file_text_writeln(_f9); } file_text_close(_f9);
+var _f9 = file_text_open_write("dump_XP.json"); for (var _q = 0; _q < ds_list_size(g.dl_XP); _q++) { file_text_write_string(_f9, string(ds_list_find_value(g.dl_XP, _q))); file_text_writeln(_f9); } file_text_close(_f9);
+var _f9 = file_text_open_write("world_log.txt"); file_text_write_string(_f9, "DUMPED " + string(p.C_BLK1) + " " + string(global.PAL_CHAR_PER_PAL) + " " + string(global.PAL_CHAR_PER_COLOR) + " " + string(global.PI_BGR1) + " " + string(global.PI_BGR2) + " " + string(global.PI_BGR3) + " " + string(global.PI_BGR4) + " " + string(global.PI_BGR5)+ " " + p.PAL_PC_1 + " " + p.PAL_CUC1); file_text_writeln(_f9); file_text_close(_f9);
+game_end();

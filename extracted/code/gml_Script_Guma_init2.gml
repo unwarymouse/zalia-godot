@@ -1,0 +1,10 @@
+projectile_OBJ = 231;
+projectile_VER = 1;
+projectile = projectile_OBJ;
+projectile_ver = projectile_VER;
+GO_init_palidx(global.PI_MOB_RED);
+VSPD_GRAV = 2;
+vspd_grav = VSPD_GRAV;
+arm = 0;
+Arm_xoff = 4;
+Arm_yoff = 0;

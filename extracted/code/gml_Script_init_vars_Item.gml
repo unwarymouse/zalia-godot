@@ -1,0 +1,11 @@
+var _a = 1;
+sub_state_IDLE = _a++;
+sub_state_HELD = _a++;
+sub_state_NONI = _a++;
+sub_state = sub_state_IDLE;
+ITEM_BIT = 0;
+ITEM_TYPE = undefined;
+ITEM_ID = undefined;
+IS_HOLD_ITEM = 0;
+IS_DROP = 0;
+greeting_played = 0;

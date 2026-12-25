@@ -1,0 +1,13 @@
+var _a = 1;
+SUB_STATE_SWITCH0 = _a++;
+SUB_STATE_SWITCH1 = _a++;
+SUB_STATE_REVEAL = _a++;
+SUB_STATE_ACTV = _a++;
+sub_state = SUB_STATE_SWITCH0;
+sub_state_timer = 0;
+VSPD_REVEAL = vspd_jump;
+hp_idx = HP_IDX;
+DRAW_YOFF = 0;
+body_type = 1;
+eyes_type = 2;
+Kakusu_init2();

@@ -1,0 +1,10 @@
+GO_sprite_init(367);
+GO_init_palidx(global.PI_MOB_RED);
+GO_depth_init(ds_list_find_value(g.dl_TILE_DEPTHS, ds_list_size(g.dl_TILE_DEPTHS) - 1) - 1);
+HSPD1 = 4;
+hspd_base = HSPD1;
+hspd = hspd_base;
+vspd = 228;
+facing_dir = 1;
+counter = 0;
+despawn_offscreen_hor = 0;

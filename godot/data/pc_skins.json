@@ -1,0 +1,271 @@
+{
+ "cell": 64,
+ "cols": 16,
+ "rows": 7,
+ "skins": [
+  {
+   "name": "Link",
+   "creator": "Kazunobu Shimizu",
+   "sheet": "skin_00.png",
+   "sprite_id": 19
+  },
+  {
+   "name": "Gamelon Zelda",
+   "creator": "Broomietunes",
+   "sheet": "skin_01.png",
+   "sprite_id": 24
+  },
+  {
+   "name": "Mike Jones",
+   "creator": "Broomietunes",
+   "sheet": "skin_02.png",
+   "sprite_id": 25
+  },
+  {
+   "name": "Wolf Link",
+   "creator": "Epsilon The Dragon",
+   "sheet": "skin_03.png",
+   "sprite_id": 34
+  },
+  {
+   "name": "Overworld Link",
+   "creator": "Epsilon The Dragon",
+   "sheet": "skin_04.png",
+   "sprite_id": 33
+  },
+  {
+   "name": "Basil",
+   "creator": "wolf0s",
+   "sheet": "skin_05.png",
+   "sprite_id": 62
+  },
+  {
+   "name": "Nyus",
+   "creator": "HoverBat",
+   "sheet": "skin_06.png",
+   "sprite_id": 38
+  },
+  {
+   "name": "Dark Link",
+   "creator": "HoverBat",
+   "sheet": "skin_07.png",
+   "sprite_id": 37
+  },
+  {
+   "name": "Scribbles",
+   "creator": "HoverBat",
+   "sheet": "skin_08.png",
+   "sprite_id": 39
+  },
+  {
+   "name": "Simon Belmont",
+   "creator": "Cryonisis",
+   "sheet": "skin_09.png",
+   "sprite_id": 31
+  },
+  {
+   "name": "Wario",
+   "creator": "Wyng",
+   "sheet": "skin_10.png",
+   "sprite_id": 48
+  },
+  {
+   "name": "Meat",
+   "creator": "Wyng",
+   "sheet": "skin_11.png",
+   "sprite_id": 47
+  },
+  {
+   "name": "Succubus Hunter",
+   "creator": "Snowy, Wyng",
+   "sheet": "skin_12.png",
+   "sprite_id": 60
+  },
+  {
+   "name": "Cornelius",
+   "creator": "Lori, Red3445",
+   "sheet": "skin_13.png",
+   "sprite_id": 46
+  },
+  {
+   "name": "Mipha",
+   "creator": "RippedSnorlax",
+   "sheet": "skin_14.png",
+   "sprite_id": 59
+  },
+  {
+   "name": "Amida Link",
+   "creator": "Ok Impala, Revility, Falchion22, dartvaderx",
+   "sheet": "skin_15.png",
+   "sprite_id": 56
+  },
+  {
+   "name": "Marth",
+   "creator": "Link580",
+   "sheet": "skin_16.png",
+   "sprite_id": 45
+  },
+  {
+   "name": "Diddy Kong",
+   "creator": "Artisano",
+   "sheet": "skin_17.png",
+   "sprite_id": 22
+  },
+  {
+   "name": "Erdrick",
+   "creator": "Kowalth",
+   "sheet": "skin_18.png",
+   "sprite_id": 43
+  },
+  {
+   "name": "Orpheus",
+   "creator": "Kowalth",
+   "sheet": "skin_19.png",
+   "sprite_id": 44
+  },
+  {
+   "name": "Banjo",
+   "creator": "Charade",
+   "sheet": "skin_20.png",
+   "sprite_id": 27
+  },
+  {
+   "name": "Shadow Link",
+   "creator": "Nightmare James",
+   "sheet": "skin_21.png",
+   "sprite_id": 55
+  },
+  {
+   "name": "Pleasing Link Colors",
+   "creator": "Nomaph",
+   "sheet": "skin_22.png",
+   "sprite_id": 61
+  },
+  {
+   "name": "Stonuckle",
+   "creator": "anarkhya",
+   "sheet": "skin_23.png",
+   "sprite_id": 21
+  },
+  {
+   "name": "Popolon",
+   "creator": "Broomietunes",
+   "sheet": "skin_24.png",
+   "sprite_id": 26
+  },
+  {
+   "name": "CharaChimera",
+   "creator": "RetroFrito",
+   "sheet": "skin_25.png",
+   "sprite_id": 57
+  },
+  {
+   "name": "Roy",
+   "creator": "RetroFrito",
+   "sheet": "skin_26.png",
+   "sprite_id": 58
+  },
+  {
+   "name": "Caelius",
+   "creator": "HoverBat",
+   "sheet": "skin_27.png",
+   "sprite_id": 36
+  },
+  {
+   "name": "Bokoblin",
+   "creator": "Mister Mike, Nomaph",
+   "sheet": "skin_28.png",
+   "sprite_id": 54
+  },
+  {
+   "name": "Lonk",
+   "creator": "4IFalcon",
+   "sheet": "skin_29.png",
+   "sprite_id": 20
+  },
+  {
+   "name": "Princess Zelda",
+   "creator": "Crim",
+   "sheet": "skin_30.png",
+   "sprite_id": 29
+  },
+  {
+   "name": "Rygar",
+   "creator": "Crim",
+   "sheet": "skin_31.png",
+   "sprite_id": 30
+  },
+  {
+   "name": "Lee Brothers",
+   "creator": "Crim",
+   "sheet": "skin_32.png",
+   "sprite_id": 28
+  },
+  {
+   "name": "Hepper",
+   "creator": "Glottal",
+   "sheet": "skin_33.png",
+   "sprite_id": 35
+  },
+  {
+   "name": "Shadow",
+   "creator": "Irenepunmaster",
+   "sheet": "skin_34.png",
+   "sprite_id": 40
+  },
+  {
+   "name": "Gail",
+   "creator": "Broomietunes",
+   "sheet": "skin_35.png",
+   "sprite_id": 23
+  },
+  {
+   "name": "Ganondorf",
+   "creator": "Mister Mike",
+   "sheet": "skin_36.png",
+   "sprite_id": 50
+  },
+  {
+   "name": "Jason",
+   "creator": "Debilitante",
+   "sheet": "skin_37.png",
+   "sprite_id": 32
+  },
+  {
+   "name": "Vase Lady",
+   "creator": "Jarachi Kid",
+   "sheet": "skin_38.png",
+   "sprite_id": 42
+  },
+  {
+   "name": "Chrom",
+   "creator": "Mister Mike",
+   "sheet": "skin_39.png",
+   "sprite_id": 49
+  },
+  {
+   "name": "Zelda 1 Link",
+   "creator": "Mister Mike",
+   "sheet": "skin_40.png",
+   "sprite_id": 53
+  },
+  {
+   "name": "Parutamu",
+   "creator": "Mister Mike",
+   "sheet": "skin_41.png",
+   "sprite_id": 51
+  },
+  {
+   "name": "Stalfos",
+   "creator": "Mister Mike",
+   "sheet": "skin_42.png",
+   "sprite_id": 52
+  },
+  {
+   "name": "Shantae",
+   "creator": "Jarachi Kid",
+   "sheet": "skin_43.png",
+   "sprite_id": 41
+  }
+ ]
+}

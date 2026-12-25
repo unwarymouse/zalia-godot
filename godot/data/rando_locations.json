@@ -1,0 +1,4556 @@
+{
+ "_meta": {
+  "source": "extracted/code/gml_Script_Rando_init_location_data.gml",
+  "extractor": "scripts/extract_rando_locations.py",
+  "locations": 174,
+  "hints": 519,
+  "allkey_ratings": 128,
+  "by_type": {
+   "_PBAG": 72,
+   "_SWORD": 1,
+   "_HEART": 18,
+   "_MAGIC": 18,
+   "_PENDANT": 1,
+   "_1UP": 4,
+   "_CHILD": 1,
+   "_BOTTLE": 1,
+   "_TROPHY": 1,
+   "_MIRROR": 1,
+   "_FLOWER": 1,
+   "_NOTE": 1,
+   "_SHIELD": 1,
+   "_HAMMER": 1,
+   "_RING": 1,
+   "_MEAT": 1,
+   "_BOOK": 1,
+   "_RFAIRY": 1,
+   "_MASK": 1,
+   "_MAP1": 1,
+   "_BRACELET": 1,
+   "_MAP2": 1,
+   "_CANDLE": 1,
+   "_KEY": 28,
+   "_GLOVE": 1,
+   "_RAFT": 1,
+   "_BOOTS": 1,
+   "_FLUTE": 1,
+   "_CROSS": 1,
+   "_ALLKEY": 1,
+   "_Spell": 9
+  },
+  "note": "authored order preserved; location numbers are assigned at generation time after quest filtering (Rando_add_location.gml:14). Tail resolution pass (init_location_data:1509-1584) is R3 generator code."
+ },
+ "locations": [
+  {
+   "rm": "_EastA_4A",
+   "slot": 1,
+   "cat": "_SCon01",
+   "obscure": 3,
+   "desc": "PBag: Kakusu Reward Area; Cave",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<SWAMP CAVE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_48",
+   "slot": 1,
+   "cat": "_SCon01",
+   "obscure": 3,
+   "desc": "Kakusu Reward Area; SWORD Location",
+   "type": "_SWORD",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS ON A<PEDASTAL.",
+     null
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<SWORD.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_12",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "Nabooru Bay Cave Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN A<SEASIDE<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN A<WATERY<CAVE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_07",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "P5 Sea Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "THE<&<IS OUT IN<THE OCEAN.",
+     null
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_21",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "PBag: Secret desert tile S of P5",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS NEAR<THE SEA<PALACE.",
+     null
+    ],
+    [
+     "&<IS WHERE<LEEVERS<DANCE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_26",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "PBag: Forest tile W of Nabooru",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<NABOORU<FIELD.",
+     null
+    ],
+    [
+     "THE<&<IS WEST OF<NABOORU.",
+     "no_town_rando"
+    ],
+    [
+     "THE<&<IS NEAR<NABOORU.",
+     "no_town_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_0A",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "PBag: Cave S of Nabooru",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "&<IS NEAR<NABOORU<FIELD.",
+     null
+    ],
+    [
+     "&<IS NEAR<A RIVER<MONSTER.",
+     null
+    ],
+    [
+     "THE<&<IS NEAR<NABOORU.",
+     "no_town_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_53",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 1,
+   "desc": "PBag: Nabooru quest cave system 2 (above last big vertical drop)",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "THE<&<IS IN AN<OLD WELL.",
+     null
+    ],
+    [
+     "THE<&<IS UNDER<NABOORU.",
+     "no_town_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_5C",
+   "slot": 1,
+   "cat": "_Nabo01",
+   "obscure": 0,
+   "desc": "PBag: Nabooru quest cave system 1 (right of well bottom)",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "THE<&<IS IN AN<OLD WELL.",
+     null
+    ],
+    [
+     "&<IS AT THE<BOTTOM OF<A WELL.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_11",
+   "slot": 1,
+   "cat": "_Daru01",
+   "obscure": 0,
+   "desc": "PBag: Sea cave N of Darunia",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN A<SEASIDE<CAVE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_1C",
+   "slot": 1,
+   "cat": "_Daru01",
+   "obscure": 0,
+   "desc": "PBag: Secret field tile E Darunia Field",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<FIELD.",
+     null
+    ],
+    [
+     "&<IS IN A<MOUNTAIN<SIDE FIELD",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_3A",
+   "slot": 1,
+   "cat": "_Daru01",
+   "obscure": 0,
+   "desc": "PBag: Nabooru Bay secret just S of Maze Isl Bridge",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS ON A<SANDY<SHORE.",
+     null
+    ],
+    [
+     "&<IS NEAR A<BROKEN<BRIDGE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_6B",
+   "slot": 1,
+   "cat": "_Daru01",
+   "obscure": 0,
+   "desc": "Pendant Isl Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS A<SECRET TO<EVERYBODY.",
+     null
+    ],
+    [
+     "&<IS HIDDEN<IN A<FOREST.",
+     null
+    ],
+    [
+     "&<IS IN A<HOUSE IN<THE WOODS.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_51",
+   "slot": 1,
+   "cat": "_Daru01",
+   "obscure": 2,
+   "desc": "Carock 2 location (PENDANT)",
+   "type": "_PENDANT",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS HELD<BY A DARK<WIZARD.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_MazIs_0A",
+   "slot": 1,
+   "cat": "_Maze01",
+   "obscure": 0,
+   "desc": "Shoals above P4",
+   "type": "_1UP",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "THE<&<IS NEAR A<MAZE.",
+     null
+    ],
+    [
+     "&<IS NEAR<THE MAZE<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_MazIs_04",
+   "slot": 1,
+   "cat": "_Maze01",
+   "obscure": 0,
+   "desc": "CHILD location",
+   "type": "_CHILD",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS NEAR<THE MAZE<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "THE<&<IS HIDDEN<IN A MAZE.",
+     null
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_MazIs_03",
+   "slot": 1,
+   "cat": "_Maze01",
+   "obscure": 0,
+   "desc": "Maze Isl Hole Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS NEAR<THE MAZE<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "FALL DOWN<A HOLE FOR<THE<&.",
+     null
+    ],
+    [
+     "THE<&<IS HIDDEN<IN A MAZE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_3F",
+   "slot": 1,
+   "cat": "_VOD01",
+   "obscure": 0,
+   "desc": "PBag: Secret tile in VOD",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<LIES ON<HEATED<ROCK.",
+     null
+    ],
+    [
+     "THE<&<SITS NEXT<TO LAVA.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_1F",
+   "slot": 1,
+   "cat": "_VOD01",
+   "obscure": 0,
+   "desc": "VOD Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "THE<&<IS IN A<HOT CAVE.",
+     null
+    ],
+    [
+     "&<LIES ON<HEATED<ROCK.",
+     null
+    ],
+    [
+     "THE<&<SITS NEXT<TO LAVA.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_00",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "BOTTLE item. North Castle Zelda room",
+   "type": "_BOTTLE",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "bottle_quest2",
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_WestA_0D",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "PBag: Cave N of Midoro Swamp",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<FIELD CAVE",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_11",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Midoro Field Cave Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<FIELD CAVE",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_1A",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: North Castle Lake west exit",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS NEXT TO<A LAKE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_1F",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "PBag: Secret tile SW of Royal Cemetery",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS NEAR A<CEMETERY.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_20",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Saria Bay Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "CROSS A<BRIDGE TO<GET THE<&.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_26",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "South Parapa Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<LIES IN<SOME OLD<RUINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_29",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "North Castle Field Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS NEXT TO<A LAKE.",
+     null
+    ],
+    [
+     "&<LIES IN<SOME OLD<RUINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_29",
+   "slot": 2,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: Secret tile above North Castle",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<ROYAL<CASTLE.",
+     null
+    ],
+    [
+     "&<IS IN A<PLACE OF<ROYALTY.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_2B",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: Forest tile S of Tantari Desert",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS NEXT TO<A TREE<OF BATS.",
+     null
+    ],
+    [
+     "&<IS NEAR<NORTH<CASTLE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_2C",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "Tantari Desert Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<DESERT.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_2D",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "North Castle Cave Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN A<CAVE NEAR<A LAKE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_2E",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "PBag: Forest tile E of Saria",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS NEAR<SARIA.",
+     "no_town_rando"
+    ],
+    [
+     "&<IS NEAR<SARIA<RIVER.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_33",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Moruge Swamp Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<MORUGE<SWAMP.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<SWAMP.",
+     null
+    ],
+    [
+     "&<IS RIGHT<NEXT TO A<BOULDER.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_34",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Midoro Swamp Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<MIDORO<SWAMP.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<SWAMP.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_36",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "TROPHY location",
+   "type": "_TROPHY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN A<TANTARI<DESERT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<CAVE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_37",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "MIRROR location",
+   "type": "_MIRROR",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "THE<&<IS IN A<CEMETERY.",
+     null
+    ],
+    [
+     "&<IS WHERE<A HERO<RESTS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_38",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Royal Cemetery Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<CEMETERY.",
+     null
+    ],
+    [
+     "&<IS IN A<PLACE OF<ROYALTY.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_3C",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: Upper North Castle Hallway",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS AT<NORTH<CASTLE.",
+     null
+    ],
+    [
+     "&<IS IN A<PLACE OF<ROYALTY.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_3F",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "Parapa Shore Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<DESERT.",
+     null
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_42",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: North Castle vertical climb challenge",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS AT<NORTH<CASTLE.",
+     null
+    ],
+    [
+     "&<IS IN A<PLACE OF<ROYALTY.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_45",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "PBag: Island between Death Mtn and Royal Cemetery",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS ON A<SANDY<ISLAND.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_47",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "PBag: Secret tile Midoro Swamp near P2",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "THE<&<IS IN A<SWAMP.",
+     null
+    ],
+    [
+     "&<LIES IN<SWAMPY<RUINS.",
+     null
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_48",
+   "slot": 1,
+   "cat": "_West01",
+   "obscure": 0,
+   "desc": "PBag: Cave ruins under North Castle Lake",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN A<CAVE BELOW<A LAKE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_5A",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "FLOWER location",
+   "type": "_FLOWER",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS WHERE<FLOWERS<GROW.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<SWAMP CAVE",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_5F",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 0,
+   "desc": "Bagu Item location (NOTE)",
+   "type": "_NOTE",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<HOUSE IN<THE WOODS.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_60",
+   "slot": 1,
+   "cat": "_West02",
+   "obscure": 2,
+   "desc": "Under Kings Tomb location (SHIELD)",
+   "type": "_SHIELD",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<PLACE OF<ROYALTY.",
+     null
+    ],
+    [
+     "&<WAITS<UNDER A<TOMB.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_09",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "Death Mtn Maze Container Piece location (MAGIC)",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ],
+    [
+     "&<IS IN<A MAZE OF<CAVES.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_11",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "Death Mtn Maze Container Piece location (HEART)",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_1A",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "Death Mtn Hole Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ],
+    [
+     "THE<&<IS UNDER<A BOULDER.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_15",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "HAMMER location",
+   "type": "_HAMMER",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_24",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 0,
+   "desc": "Death Mtn Shoals Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_22",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 1,
+   "desc": "Death Mtn 1up location",
+   "type": "_1UP",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_DthMt_30",
+   "slot": 1,
+   "cat": "_DMtn01",
+   "obscure": 2,
+   "desc": "Boulder Circle Reward location (RING)",
+   "type": "_RING",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<DEATH<MOUNTAIN.",
+     null
+    ],
+    [
+     "&<IS UNDER A<CIRCLE OF<BOULDERS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_4D",
+   "slot": 1,
+   "cat": "_Sari01",
+   "obscure": 1,
+   "desc": "PBag: West Saria River Waterfall",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS AT THE<TOP OF A<WATERFALL.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_54",
+   "slot": 1,
+   "cat": "_Sari01",
+   "obscure": 1,
+   "desc": "MEAT location",
+   "type": "_MEAT",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN THE<MIDDLE OF<A LAKE.",
+     null
+    ],
+    [
+     "&<LIES ON A<FALLEN<TREE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_55",
+   "slot": 1,
+   "cat": "_Sari01",
+   "obscure": 1,
+   "desc": "PBag: Forest above Saria Lake",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<WATERY<FOREST.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_2F",
+   "slot": 1,
+   "cat": "_NIsl01",
+   "obscure": 0,
+   "desc": "PBag: Island N of Tantari Desert",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<LIES IN<THE FAR<NORTH.",
+     null
+    ],
+    [
+     "&<IS NEXT TO<A TREE<OF BATS.",
+     null
+    ],
+    [
+     "THE<&<IS ON AN<ISLAND.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_44",
+   "slot": 1,
+   "cat": "_NIsl01",
+   "obscure": 0,
+   "desc": "PBag: Sea Cave N end of Ruto Mtns",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN A<SEASIDE<CAVE.",
+     null
+    ],
+    [
+     "&<IS IN A<WATERY<CAVE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_20",
+   "slot": 1,
+   "cat": "_NIsl01",
+   "obscure": 0,
+   "desc": "North Isl Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<LIES IN<THE FAR<NORTH.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_63",
+   "slot": 1,
+   "cat": "_NIsl01",
+   "obscure": 1,
+   "desc": "Whale Isl Item location (BOOK)",
+   "type": "_BOOK",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<LIES IN<THE FAR<NORTH.",
+     null
+    ],
+    [
+     "ANJUS<FRIEND<HOLDS THE<&.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_FF",
+   "slot": 1,
+   "cat": "_RMtn01",
+   "obscure": 0,
+   "desc": "Ruto Mtn Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN SOME<MOUNTAIN<RUINS.",
+     null
+    ],
+    [
+     "&<IS IN THE<RUTO<MOUNTAINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_F4",
+   "slot": 1,
+   "cat": "_RMtn01",
+   "obscure": 1,
+   "desc": "PBag: N Ruto Mtn Ruins Plaforming Challenge",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN SOME<MOUNTAIN<RUINS.",
+     null
+    ],
+    [
+     "&<IS IN THE<RUTO<MOUNTAINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_FE",
+   "slot": 1,
+   "cat": "_RMtn01",
+   "obscure": 1,
+   "desc": "PBag: N Ruto Mtn Ruins Rocky Alcove",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN SOME<MOUNTAIN<RUINS.",
+     null
+    ],
+    [
+     "&<IS IN THE<RUTO<MOUNTAINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_WestA_FA",
+   "slot": 1,
+   "cat": "_RMtn01",
+   "obscure": 1,
+   "desc": "RescueFairy Location",
+   "type": "_RFAIRY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN SOME<MOUNTAIN<RUINS.",
+     null
+    ],
+    [
+     "&<IS IN THE<RUTO<MOUNTAINS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_16",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "River Devil Lake Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS ON A<LAKE NEAR<A SWAMP.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_0C",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "PBag: Kasuto Swamp cave",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "THE<&<IS IN A<CAVE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<SWAMP CAVE",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_33",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "PBag: Secret tile Kasuto Swamp",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "THE<&<IS IN A<SWAMP.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_2C",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "PBag: Secret forest tile NE of P6",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN SOME<RUINS IN<A FOREST.",
+     null
+    ],
+    [
+     "&<IS NEAR A<HIDDEN<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_34",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "Seashore-Desert Container-Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "THE<&<IS IN A<DESERT.",
+     null
+    ],
+    [
+     "&<IS NEAR A<HIDDEN<PALACE.",
+     null
+    ],
+    [
+     "&<IS CLOSE<TO A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_15",
+   "slot": 1,
+   "cat": "_Kasu01",
+   "obscure": 0,
+   "desc": "Kasuto-Lake shoals",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN THE<MIDDLE OF<A LAKE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_76",
+   "slot": 1,
+   "cat": "_Drag01",
+   "obscure": 2,
+   "desc": "PBag: Raft ride in the sea",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<LIES OVER<A ROUGH<SEA.",
+     null
+    ],
+    [
+     "THE<&<IS OUT IN<THE OCEAN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_90",
+   "slot": 2,
+   "cat": "_Drag01",
+   "obscure": 3,
+   "desc": "PBag: Dragmire shoals location",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS ON THE<DRAGMIRE<SHOALS.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_A8",
+   "slot": 1,
+   "cat": "_Drag01",
+   "obscure": 3,
+   "desc": "MASK location",
+   "type": "_MASK",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "PUSH SOME<STATUES<TO GET THE<&.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_A8",
+   "slot": 2,
+   "cat": "_Drag01",
+   "obscure": 3,
+   "desc": "PBag: MASK room, bag 1",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "PUSH SOME<STATUES<TO GET THE<&.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_EastA_A8",
+   "slot": 3,
+   "cat": "_Drag01",
+   "obscure": 3,
+   "desc": "PBag: MASK room, bag 2",
+   "type": "_PBAG",
+   "type_num": 2,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "PUSH SOME<STATUES<TO GET THE<&.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_61",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "JUMP spell room",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN A<MOUNTAIN<TOWN.",
+     "no_town_rando"
+    ],
+    [
+     "&<IS WHERE<MAGIC IS<TAUGHT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_90",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "Target Minigame location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN A<RIVER<TOWN.",
+     null
+    ],
+    [
+     "THE<&<CAN ONLY<BE WON.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_63",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "PBag: FAIRY spell room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<A HARBOR<TOWN.",
+     "no_town_rando"
+    ],
+    [
+     "&<IS WHERE<MAGIC IS<TAUGHT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_89",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "Nabooru MAP item location",
+   "type": "_MAP1",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "THE<&<CAN ONLY<BE BOUGHT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_6E",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "PBag: Nabooru Chimney PBag location",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "GO DOWN A<CHIMNEY<FOR THE<&.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_6F",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "Mido Fairy Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<A HARBOR<TOWN.",
+     "no_town_rando"
+    ],
+    [
+     "&<IS A<FAIRYS<REWARD.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_65",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 1,
+   "desc": "PBag: FIRE spell room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS WHERE<MAGIC IS<TAUGHT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_91",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "Darunia Minigame Reward location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN A<MOUNTAIN<TOWN.",
+     null
+    ],
+    [
+     "THE<&<CAN ONLY<BE WON.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_6A",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "BRACELET location",
+   "type": "_BRACELET",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN A<FOREST<TOWN.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_6A",
+   "slot": 2,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "PBag: BRACELET room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN A<FOREST<TOWN.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_68",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "New Kasuto Quest Reward location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN A<FOREST<TOWN.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<BASEMENT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_88",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "New Kasuto MAP item location",
+   "type": "_MAP2",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN A<FOREST<TOWN.",
+     null
+    ],
+    [
+     "THE<&<CAN ONLY<BE BOUGHT.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_5C",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "Old Kasuto magic piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "THE<&<IS IN A<HOUSE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<DEAD TOWN.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<TOWN.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcA_00",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P1 Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<PARAPA<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN THE<PARAPA<DESERT.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HORSEHEAD<STOLE THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcA_08",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P1 Item location",
+   "type": "_CANDLE",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<PARAPA<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN THE<PARAPA<DESERT.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HORSEHEAD<STOLE THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcA_01",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P1 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PARAPA<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN THE<PARAPA<DESERT.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HORSEHEAD<STOLE THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcA_02",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P1 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PARAPA<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN THE<PARAPA<DESERT.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HORSEHEAD<STOLE THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcA_03",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P1 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PARAPA<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN THE<PARAPA<DESERT.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HORSEHEAD<STOLE THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_00",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: P2 entrance",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<WATERY<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_15",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_06",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Item location",
+   "type": "_GLOVE",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_16",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 1up location",
+   "type": "_1UP",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_03",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_09",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_0E",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcB_10",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P2 Key 4",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MIDORO<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<SWAMP<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "HELMETHEAD<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_13",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Container Piece location",
+   "type": "_HEART",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_12",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Item location",
+   "type": "_RAFT",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_04",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: P3 under blocks next to key",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_07",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Mau Spawner room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_08",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Locked by upthrust",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_0C",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: On blocks on top of pillar",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_0D",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Room left of Rebonack",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_04",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_06",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_07",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcC_0A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P3 Key 4",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<ISLAND<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "REBONACK<HOVERS<OVER THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_10",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Item location",
+   "type": "_BOOTS",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_09",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_01",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: 2 Doomknockers and a key",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_04",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Room with 3 Stalfos and spiketraps",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_0B",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Room with blocks on top of pillars",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_0F",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Pit room left of BOOTS",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_01",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_02",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_07",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_0A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 4",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_11",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 5",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcD_14",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P4 Key 6",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<MAZE ISL<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE ON<AN ISLAND.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "CAROCK<GUARDS THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_0A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P5 Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_1A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "P5 Item location",
+   "type": "_FLUTE",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_00",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: P5 Entrance",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_0B",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Locked by upthrust and GLOVE 1",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_0C",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: JUMP locked above elevator",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_12",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: JUMP or STABUP locked on top of blocks",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 3,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_13",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Locked by upthrust and GLOVE 2",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_02",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P5 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_08",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P5 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_0F",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "P5 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_13",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P5 Key 4",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcE_1D",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "P5 Key 5",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<PALACE ON<THE SEA.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<PALACE IN<THE WATER.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "GOOMA SITS<ON THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_08",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Item location",
+   "type": "_CROSS",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_1A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "PBag: P6 Bottom room of pit to boss",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_01",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: GLOVE locked 1",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_02",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: GLOVE and STABUP locked 1",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_06",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: GLOVE locked 2",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_0A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Room with Atta",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_0C",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Endless pit 3",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_12",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Container Piece location",
+   "type": "_MAGIC",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_13",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Falling key room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_17",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Under blocks with Mau Spawner",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 4,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_1C",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Room below Kakusu room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 2,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_01",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 1",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_09",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 2",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_0B",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 3",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_13",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 4 (falling key)",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ],
+   "falling_key": 1
+  },
+  {
+   "rm": "_PalcF_17",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 5",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcF_1F",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "P6 Key 6",
+   "type": "_KEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN<3 EYE ROCK<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ],
+    [
+     "&<IS IN A<DESERT<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<IS IN A<HIDDEN<PALACE.",
+     "no_dungeon_loc_rando"
+    ],
+    [
+     "&<TOOK THE<PLACE OF A<KEY.",
+     null
+    ],
+    [
+     "BARBA<WATCHES<THE<&.",
+     "no_dungeon_boss_rando"
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_3A",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 3,
+   "desc": "Great Palace Item location (SKELETON KEY)",
+   "type": "_ALLKEY",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 1,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_29",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 2,
+   "desc": "Great Palace 1up location",
+   "type": "_1UP",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest1",
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_29",
+   "slot": 3,
+   "cat": "_Dngn01",
+   "obscure": 2,
+   "desc": "Great Palace 1up location (2ND QUEST PBAG)",
+   "type": "_PBAG",
+   "type_num": 2,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_29",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 3,
+   "desc": "PBag: Room with 1up doll",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_04",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "PBag: Dead end room right of 1st elevator",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 5,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_0B",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 1,
+   "desc": "PBag: Room with 2 Fokkeru and a pit down under block bridge",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 5,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_2D",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 3,
+   "desc": "PBag: L7 room left side",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_2D",
+   "slot": 2,
+   "cat": "_Dngn01",
+   "obscure": 2,
+   "desc": "PBag: Pit down room to Thunderbird path 2",
+   "type": "_PBAG",
+   "type_num": 2,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_2F",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 2,
+   "desc": "PBag: Location right of L7 room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_30",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 2,
+   "desc": "PBag: Room below L7 room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_3C",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 0,
+   "desc": "PBag: Next to fast travel",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 1,
+   "cond": null,
+   "allkey_rating": 5,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_PalcG_42",
+   "slot": 1,
+   "cat": "_Dngn01",
+   "obscure": 3,
+   "desc": "PBag: Dead end room below top right falling blocks room",
+   "type": "_PBAG",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": [
+    [
+     "&<IS IN THE<GREAT<PALACE.",
+     null
+    ],
+    [
+     "THE<&<IS IN A<PALACE.",
+     null
+    ]
+   ]
+  },
+  {
+   "rm": "_TownA_60",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Rauru",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_61",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Ruto",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_62",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Saria",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_63",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Mido",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_65",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Nabooru",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_66",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Darunia",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_69",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_New_Kasuto",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownA_6B",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Old_Kasuto",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": null,
+   "allkey_rating": 0,
+   "hints": []
+  },
+  {
+   "rm": "_TownB_60",
+   "slot": 1,
+   "cat": "_Town01",
+   "obscure": 0,
+   "desc": "_Spell_Location_Bulblin",
+   "type": "_Spell",
+   "type_num": 1,
+   "safe": 0,
+   "cond": "quest2",
+   "allkey_rating": 0,
+   "hints": []
+  }
+ ]
+}

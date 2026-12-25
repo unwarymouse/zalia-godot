@@ -1,0 +1,10 @@
+scr_init1 = undefined;
+scr_init2 = undefined;
+scr_init3 = undefined;
+scr_step = undefined;
+scr_update = undefined;
+scr_udp = undefined;
+scr_draw = undefined;
+scr_room_end = undefined;
+scr_destroy = undefined;
+scr_inst_end = undefined;

@@ -1,0 +1,12 @@
+GameObjectB_init();
+can_draw_self_exception = 1;
+GO_sprite_init(562);
+FIRE_SPR = 365;
+FIRE_PI = global.PI_MOB_ORG;
+FIRE_YOFF = -(hh_ + (sprite_get_height(FIRE_SPR) >> 1));
+FIRE_YOFF--;
+fire_xscale = 1;
+is_lit = 0;
+brightness = 0;
+FireSound_DUR = 20;
+FireSound_tmr = 0;
