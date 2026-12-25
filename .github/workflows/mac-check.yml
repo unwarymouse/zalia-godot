@@ -1,0 +1,53 @@
+# Builds the Mac app on one of GitHub's Macs (Apple chip), starts it and keeps pictures of what it shows.
+# Only by hand: Actions > Mac check > Run workflow, or a push to the branch mac.
+name: Mac check
+on:
+  workflow_dispatch:
+  push:
+    branches: [mac]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      GODOT: https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable
+    steps:
+      - uses: actions/checkout@v4
+      - name: Godot and its export templates
+        run: |
+          curl -fsSL -o g.zip "${GODOT}_macos.universal.zip" & curl -fsSL -o t.zip "${GODOT}_export_templates.tpz" & wait
+          unzip -q g.zip -d "$RUNNER_TEMP"
+          T="$HOME/Library/Application Support/Godot/export_templates/4.7.stable"
+          mkdir -p "$T"
+          unzip -qj t.zip templates/macos.zip templates/version.txt -d "$T"
+          rm g.zip t.zip
+      - name: Export and pack
+        run: |
+          "$RUNNER_TEMP/Godot.app/Contents/MacOS/Godot" --headless --path godot --export-release macOS "$RUNNER_TEMP/mac.zip" 2>&1 | grep -iE 'error|sign' || true
+          python3 scripts/make_mac_release.py "$RUNNER_TEMP/mac.zip" "$RUNNER_TEMP/ZALiA-mac.zip"
+          ditto -xk "$RUNNER_TEMP/ZALiA-mac.zip" "$RUNNER_TEMP/play"
+      - name: Is the app whole, and for which chips
+        run: |
+          cd "$RUNNER_TEMP/play/ZALiA"
+          codesign --verify --deep --strict --verbose=2 ZALiA.app
+          lipo -archs ZALiA.app/Contents/MacOS/*
+      - name: Start it and take pictures
+        run: |
+          cd "$RUNNER_TEMP/play/ZALiA"
+          B=$(ls -d ZALiA.app/Contents/MacOS/*)
+          D="$HOME/Library/Application Support/Godot/app_userdata/zalia-godot"
+          shots() { n=$1; shift; "$B" -- "$@" --perf --screenshot "n=$n" a=4 t=1500 > "$RUNNER_TEMP/$n.log" 2>&1 & p=$!
+            for i in $(seq 60); do kill -0 $p 2>/dev/null || break; sleep 1; done; kill $p 2>/dev/null || true; tail -20 "$RUNNER_TEMP/$n.log"; }
+          shots title
+          shots palace --scene=PalcG_031 --play --hard --god --walk=R
+          open -n ZALiA.app; sleep 20; screencapture -x "$RUNNER_TEMP/desktop.png" || true; pkill -f ZALiA.app || true
+          ls -R "$D" | head -40
+          mkdir out; cp "$D"/screenshots/* "$RUNNER_TEMP"/*.log "$RUNNER_TEMP/desktop.png" out/ || true
+          test "$(ls out/*.png | wc -l)" -ge 8
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mac-pictures
+          path: ${{ runner.temp }}/play/ZALiA/out

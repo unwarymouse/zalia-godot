@@ -399,7 +399,7 @@ func _button(ev: InputEventMouseButton) -> void:
 			if ev.pressed:
 				var up := ev.button_index == MOUSE_BUTTON_WHEEL_UP
 				var from := to_room(_from)
-				if ev.shift_pressed or ev.ctrl_pressed:
+				if ev.shift_pressed or ev.is_command_or_control_pressed():
 					pan += (Vector2(80, 0) if ev.shift_pressed else Vector2(0, 80)) * (1 if up else -1)
 					_place_world()
 				else:
@@ -522,7 +522,7 @@ func key(ev: InputEventKey) -> bool:
 		return false
 	if _drag != "" and _drag != "pan":         # the mouse has hold of something: that comes first
 		return true
-	var ctrl := ev.ctrl_pressed
+	var ctrl := ev.is_command_or_control_pressed()
 	match ev.keycode:
 		KEY_ESCAPE:
 			play_pick = false

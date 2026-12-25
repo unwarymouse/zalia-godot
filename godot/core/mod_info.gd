@@ -42,9 +42,9 @@ static func wanted(args: PackedStringArray) -> Dictionary:
 
 
 ## The folder the player's own files are looked for in: that of the program. On a phone the program has none that can be
-## written to, so there it is a folder of its own beside the saves.
+## written to, and on a Mac it lies inside the app, so there it is a folder of its own beside the saves.
 static func beside() -> String:
-	if OS.has_feature("mobile"):
+	if OS.has_feature("mobile") or OS.has_feature("macos"):
 		return OS.get_user_data_dir().path_join("game")
 	return OS.get_executable_path().get_base_dir()
 

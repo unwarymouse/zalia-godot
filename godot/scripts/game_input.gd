@@ -139,7 +139,8 @@ static func _key_down(slot: String) -> bool:
 	for k in KEYS[slot]:
 		if Input.is_physical_key_pressed(k):
 			return true
-	return false
+	# Ctrl with an arrow key changes the desktop on a Mac, so X attacks there too
+	return slot == "attack" and OS.has_feature("macos") and Input.is_physical_key_pressed(KEY_X)
 
 
 static func _gp_down(slot: String) -> bool:

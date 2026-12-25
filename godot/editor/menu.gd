@@ -100,7 +100,7 @@ func _menu(title: String, list: Array) -> void:
 static func _accelerator(key: String) -> Key:
 	var out := OS.find_keycode_from_string(key.get_slice("+", key.get_slice_count("+") - 1).replace("Del", "Delete")) as int
 	if key.begins_with("Ctrl+"):
-		out |= KEY_MASK_CTRL
+		out |= KEY_MASK_META if OS.has_feature("macos") else KEY_MASK_CTRL
 	if key.begins_with("Alt+"):
 		out |= KEY_MASK_ALT
 	return out as Key
@@ -117,6 +117,7 @@ func refresh() -> void:
 func _key(k: Key, ctrl: bool) -> void:
 	var ev := InputEventKey.new()
 	ev.keycode = k
-	ev.ctrl_pressed = ctrl
+	ev.ctrl_pressed = ctrl and not OS.has_feature("macos")
+	ev.meta_pressed = ctrl and OS.has_feature("macos")
 	ev.pressed = true
 	ed.view.key(ev)

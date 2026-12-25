@@ -548,7 +548,9 @@ func guide() -> void:
 	var file := OS.get_executable_path().get_base_dir().path_join("MODDING.txt")
 	if OS.has_feature("editor"):
 		file = ProjectSettings.globalize_path("res://").path_join("../docs/MODDING.txt").simplify_path()
-	if FileAccess.file_exists(file):
+	if OS.has_feature("macos") and not FileAccess.file_exists(file):      # the app holds no files of that kind
+		file = "https://github.com/unwarymouse/zalia-godot/blob/main/docs/MODDING.txt"
+	if FileAccess.file_exists(file) or file.begins_with("https:"):
 		OS.shell_open(file)
 	else:
 		say("%s is not there." % file)
@@ -747,17 +749,17 @@ func _unhandled_key_input(ev: InputEvent) -> void:
 	if p == null or not ev.pressed:
 		return
 	# held down, a key goes on only where each time is one more step
-	if ev.echo and not (ev.keycode in [KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN] or ev.ctrl_pressed and ev.keycode in [KEY_Z, KEY_Y]):
+	if ev.echo and not (ev.keycode in [KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN] or ev.is_command_or_control_pressed() and ev.keycode in [KEY_Z, KEY_Y]):
 		return
 	var used := true
 	var moves := not values_open() and view.mode == RoomView.Mode.THINGS and not view.sel.is_empty()
-	if ev.ctrl_pressed and ev.keycode == KEY_S:
+	if ev.is_command_or_control_pressed() and ev.keycode == KEY_S:
 		save()
-	elif ev.ctrl_pressed and (ev.keycode == KEY_Y or ev.keycode == KEY_Z and ev.shift_pressed):
+	elif ev.is_command_or_control_pressed() and (ev.keycode == KEY_Y or ev.keycode == KEY_Z and ev.shift_pressed):
 		redo()
-	elif ev.ctrl_pressed and ev.keycode == KEY_Z:
+	elif ev.is_command_or_control_pressed() and ev.keycode == KEY_Z:
 		undo()
-	elif ev.ctrl_pressed and ev.keycode == KEY_F:
+	elif ev.is_command_or_control_pressed() and ev.keycode == KEY_F:
 		find_room()
 	elif ev.alt_pressed and ev.keycode == KEY_LEFT and not moves:
 		if not ev.echo:
