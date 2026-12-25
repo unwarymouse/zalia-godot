@@ -23,7 +23,7 @@ game, get it [from HoverBat](https://hoverbat.itch.io/ziiaol).
 
 **Added by this port**
 
-- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies, guards in front of palace items, bosses that heal and call
+- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies.
   helpers, a fight with Shadow Link in several phases, half the experience from kills, one life. With or without the randomizer. On
   Normal the game stays like the original.
 - **Adventures of your own** in the folder `mods`, and an **editor** inside the program for rooms, enemies, doors and the numbers of the
