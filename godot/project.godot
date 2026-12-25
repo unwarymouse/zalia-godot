@@ -10,7 +10,9 @@ config_version=5
 
 [application]
 
-config/name="zalia-godot"
+config/name="ZALiA"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/zalia-godot"
 run/main_scene="res://scenes/main.tscn"
 config/quit_on_go_back=false
 boot_splash/show_image=false

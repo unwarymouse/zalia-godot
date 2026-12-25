@@ -221,7 +221,7 @@ func flames() -> void:
 
 func program() -> void:
 	eq("R04", "the window's title", get_root().title, "ZALiA")
-	eq("R04", "the save folder keeps its name", ProjectSettings.get_setting("application/config/name"), "zalia-godot")
+	eq("R04", "the save folder keeps its name", OS.get_user_data_dir().right(31), "/Godot/app_userdata/zalia-godot")
 	var icon: String = ProjectSettings.get_setting("application/config/windows_native_icon", "")
 	eq("R03", "the icon", FileAccess.file_exists(icon), true)
 	var cfg := ConfigFile.new()
