@@ -32,7 +32,10 @@ game, get it [from HoverBat](https://hoverbat.itch.io/ziiaol).
 
 ## Playing
 
-Get the zip from the [releases page](https://github.com/unwarymouse/zalia-godot/releases), unpack it and start `ZALiA.exe`. Only Windows has been built and tested.
+Get the zip from the [releases page](https://github.com/unwarymouse/zalia-godot/releases), unpack it and start `ZALiA.exe`. Only the Windows version has been tested.
+
+Android and Mac versions are in the works. Both have started in test environments, but are otherwise untested, and there is no
+download for them yet. Their code is on the [`mac` branch](https://github.com/unwarymouse/zalia-godot/tree/mac).
 
 | | Keyboard | Controller |
 |---|---|---|
