@@ -4,3 +4,8 @@ extends Node
 
 func _init() -> void:
 	ModFiles.boot()
+
+
+## Not when the program crashes, or is ended because it hangs
+func _exit_tree() -> void:
+	ModInfo.it_ends()

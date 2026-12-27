@@ -82,11 +82,17 @@ const DOLL_Y2 := YT + 16 + 4         # 52
 const NAME_X2 := DOLL_X2 + 16        # 208 (QUEST_X2 + 8)
 const NAME_Y2 := YT + 24             # 56
 const RANDO_TEXT_Y := 130            # REGISTER_RANDO_TEXT_YT (Create:196-201)
-## The rows of REGISTER under the names. DIFFICULTY is the port's own, between the two of the original: RANDO
-## keeps its place, and DONE is 10 px lower than there (_Y2(152) + RandoOptions_YOFF1(-6)).
-const ROW_RANDO := SAVE_FILE_MAX
-const ROW_DIFFICULTY := SAVE_FILE_MAX + 1
-const ROW_DONE := SAVE_FILE_MAX + 2
+## The rows of REGISTER under the names. ADVENTURE and DIFFICULTY are the port's own, around RANDO of the original,
+## which keeps its place; DONE is 10 px lower than there (_Y2(152) + RandoOptions_YOFF1(-6)).
+const ROW_ADVENTURE := SAVE_FILE_MAX
+const ROW_RANDO := SAVE_FILE_MAX + 1
+const ROW_DIFFICULTY := SAVE_FILE_MAX + 2
+const ROW_DONE := SAVE_FILE_MAX + 3
+const ADVENTURE_Y := RANDO_TEXT_Y - 13
+const ADVENTURE_LETTERS := 22                # of its title: as many fit beside the word
+const ADVENTURE_TEXT := "START: CHOOSE ANOTHER ONE{{EACH HAS ITS OWN SAVED GAMES"
+const NO_ADVENTURE_TEXT := "THERE IS NO OTHER ONE YET{{UNPACK ONE INTO THE FOLDER MODS"
+const FIXED_ADVENTURE_TEXT := "THIS START IS FOR THIS ONE ONLY{{START THE GAME BY ITSELF TO CHOOSE ANOTHER ONE"      # ModInfo.fixed
 const DIFFICULTY_Y := RANDO_TEXT_Y + 13
 const DONE_Y_REGISTER := 146 + 10
 const DIFFICULTY_TEXT := ("NORMAL: THE GAME AS IT IS{{HARD:{-MORE AND STRONGER ENEMIES{-ONE LIFE: A DEATH IS A GAME OVER"
@@ -163,6 +169,9 @@ var rando_infos: Array = []          # the settings of each file with a panel, e
 var nl_active := false
 var nl_counter1 := 0
 var run_ready := false               # main consumes: boot the run
+var adventures_wanted := false       # main consumes: the page of adventures, over this one
+var _adventure_text := ""            # what the row ADVENTURE says while the cursor is on it
+var _say_b := false                  # SELECT names the button for the page of adventures
 
 # gui_tmr_cursor_v (16-then-7)
 # select (Shift) edge
@@ -284,7 +293,7 @@ static func cursor_move_main(cursor: int, dir: int, created: Array, taken := cre
 	return cursor
 
 
-## cursor_move case State_REGISTER (:65-79): stops on RANDO/DIFFICULTY/DONE (>=3) or the
+## cursor_move case State_REGISTER (:65-79): stops on the rows below the names (>=3) or the
 ## one name row == register_file_num.
 static func cursor_move_register(cursor: int, dir: int, file_num: int) -> int:
 	var count := ROW_DONE + 1
@@ -365,6 +374,7 @@ func step(frames := 1.0) -> void:
 			STATE_MAIN:
 				main_cursor = SAVE_FILE_MAX + 2 - 1
 				main_cursor = cursor_move_main(main_cursor, 1, _created(), _taken())
+				_say_b = not false in _taken() and AdventureSelect.can_open()
 			STATE_REGISTER:
 				register_cursor = ROW_DONE
 				register_cursor = cursor_move_register(register_cursor, 1, register_file_num)
@@ -501,6 +511,8 @@ func _register_update() -> void:
 		dir = 1
 	if dir != 0:
 		register_cursor = cursor_move_register(register_cursor, dir, register_file_num)
+		if register_cursor == ROW_ADVENTURE:
+			_adventure_text = FIXED_ADVENTURE_TEXT if ModInfo.fixed else ADVENTURE_TEXT if AdventureSelect.can_open() else NO_ADVENTURE_TEXT
 		_sfx("_CursorFileSelect")                # CURSOR_SOUND_THEME2
 		return
 	if register_cursor < SAVE_FILE_MAX:          # the name row (:32-55)
@@ -523,6 +535,10 @@ func _register_update() -> void:
 				diff = -1
 			char_cursor = char_move(char_cursor, diff)
 			_sfx("_CursorRegisterName")
+	elif register_cursor == ROW_ADVENTURE:
+		if (GameInput.pause_pressed or GameInput.jump_pressed) and AdventureSelect.can_open():
+			_sfx(FileSelectRando.SND_CONFIRM)
+			adventures_wanted = true
 	elif register_cursor == ROW_RANDO:           # (:56-71)
 		if GameInput.pause_pressed:
 			rando.file_num = register_file_num
@@ -790,7 +806,7 @@ func _draw_main() -> void:
 					draw_texture(qt, Vector2(QUEST_X, QUEST_Y + SLOT_PAD * i))
 			_text(DEATHS_X, DEATHS_Y + SLOT_PAD * i + 1,
 				"%03d" % int(cards[i].deaths), pi)   # 3-digit zero-pad (Draw:63-68)
-	RandoUI.paint(self, rando_info(_flash()))
+	RandoUI.paint(self, rando_info(_flash()) + adventure_hint())
 	# fairy (Step:354-365 + udp:26-32)
 	var fy := FAIRY_Y1 + main_cursor * SLOT_PAD
 	if main_cursor >= SAVE_FILE_MAX:
@@ -800,12 +816,28 @@ func _draw_main() -> void:
 	_draw_dolls(DOLL_X1, DOLL_Y1)
 
 
+## With three files nobody gets to REGISTER, where one chooses an adventure: B does it here, and this says so.
+func adventure_hint() -> Array:
+	var words := AdventureSelect.BACK_KEYS + "CHOOSE AN ADVENTURE"
+	return [RandoUI.text(240 - words.length() * 3, AdventureSelect.KEYS_Y, words, RandoUI.FONT2, RandoUI.DARK0)] if _say_b else []
+
+
 ## The panel of the file under the cursor (Draw:90-93), empty without one.
 func rando_info(phase := 0) -> Array:
 	if main_cursor >= SAVE_FILE_MAX or rando_infos[main_cursor].is_empty():
 		return []
 	return RandoInfo.layout(names[main_cursor], rando_infos[main_cursor],
 		rando.file_seed(main_cursor + 1, 1), phase)
+
+
+## The ADVENTURE row: what is played. While the cursor is on it, on the left, what Start does
+func register_adventure_row() -> Array:
+	var out := [RandoUI.text(NAME_X2, ADVENTURE_Y, "ADVENTURE", RandoUI.GAME, RandoUI.MENU1),
+		RandoUI.text(NAME_X2 + 80, ADVENTURE_Y, AdventureSelect.cut(AdventureSelect.running_title(), ADVENTURE_LETTERS),
+			RandoUI.GAME, RandoUI.MENU1)]
+	if register_cursor == ROW_ADVENTURE:
+		FileSelectRando.describe(out, ["ADVENTURE", "", "", _adventure_text])
+	return out
 
 
 ## The RANDO row of the REGISTER page (Draw:98-117)
@@ -832,13 +864,13 @@ func register_difficulty_row() -> Array:
 
 func _draw_register() -> void:
 	_draw_header_strip(" REGISTER YOUR NAME ")
-	RandoUI.paint(self, register_rando_row() + register_difficulty_row())
+	RandoUI.paint(self, register_adventure_row() + register_rando_row() + register_difficulty_row())
 	UIFont.draw(self, NAME_X2, DONE_Y_REGISTER, "DONE", C_WHT1)
 	_draw_char_table(CHAR_WIN_YT)
 	# fairy (Step:369-386 + udp:36-57)
 	var fy := FAIRY_Y2 + register_cursor * SLOT_PAD
-	if register_cursor >= ROW_RANDO:             # RANDO: FAIRY_Y2 + 3 * SLOT_PAD + 8 - 6
-		fy = [RANDO_TEXT_Y, DIFFICULTY_Y, DONE_Y_REGISTER][register_cursor - ROW_RANDO] + 5
+	if register_cursor >= SAVE_FILE_MAX:         # RANDO: FAIRY_Y2 + 3 * SLOT_PAD + 8 - 6
+		fy = [ADVENTURE_Y, RANDO_TEXT_Y, DIFFICULTY_Y, DONE_Y_REGISTER][register_cursor - SAVE_FILE_MAX] + 5
 	_draw_fairy(FAIRY_X2, fy)
 	_draw_dolls(DOLL_X2, DOLL_Y2)
 	# blink cursors (Draw:167-174): 8x8 C_ORG2 on timer & 8

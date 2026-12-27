@@ -968,10 +968,11 @@ func _init() -> void:
 		"ttl_ ELIMINATE stops only on registered slots + DONE")
 	check(FileSelect.cursor_move_register(FileSelect.ROW_DONE, 1, 2) == 1,
 		"ttl_ REGISTER name row locked to Register_file_num")
-	check(FileSelect.cursor_move_register(1, 1, 2) == FileSelect.ROW_RANDO
+	check(FileSelect.cursor_move_register(1, 1, 2) == FileSelect.ROW_ADVENTURE
+		and FileSelect.cursor_move_register(FileSelect.ROW_ADVENTURE, 1, 2) == FileSelect.ROW_RANDO
 		and FileSelect.cursor_move_register(FileSelect.ROW_RANDO, 1, 2) == FileSelect.ROW_DIFFICULTY
 		and FileSelect.cursor_move_register(FileSelect.ROW_DONE, -1, 2) == FileSelect.ROW_DIFFICULTY,
-		"ttl_ REGISTER: name, RANDO, the port's DIFFICULTY, DONE")
+		"ttl_ REGISTER: name, the port's ADVENTURE, RANDO, the port's DIFFICULTY, DONE")
 
 	# --- save slots: migration + card fields + round-trip (pins 6+7;
 	# FS_set_stats.gml:22-28, set_save_props_def.gml, file_save eliminate arm,
@@ -3087,6 +3088,7 @@ func _opt_checks() -> void:
 	press.call("a", 9)
 	check(o.page == OptionsMenu.Page.CONTROLS and o.win_clms == 29 and o.win_rows == 26,
 		"opt_ EDIT CONTROLS is 29 x 26 tiles (InputConfig_CLMS / _ROWS)")
+	o.cursor = OptionsMenu.GP_LABELS.find("RIGHT")      # CONTROLLER SLOT is the first row
 	press.call("a", 8)
 	check(o._editing, "opt_ confirm on a button waits for the new one")
 	press.call("b", 0)
@@ -3468,7 +3470,7 @@ func _fsr2_checks() -> void:
 	fs.state_previous = FileSelect.STATE_MAIN
 	fs.covered = false
 	fs.names[0] = "LINK    "
-	fs.register_cursor = FileSelect.SAVE_FILE_MAX
+	fs.register_cursor = FileSelect.ROW_RANDO
 	GameInput.jump_pressed = true
 	fs._register_update()
 	GameInput.jump_pressed = false

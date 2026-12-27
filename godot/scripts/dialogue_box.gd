@@ -161,8 +161,8 @@ func _ready() -> void:
 ## the first update_Dialogue call is the NEXT step: the current gcounter1 is
 ## marked consumed so the fallback does not tick on the opening frame.
 func open_text(raw: String, skip: String = "CLOSE", ztype: int = ZNONE) -> void:
-	var txt := raw.strip_edges()
-	if txt == "":
+	var txt := raw                          # a blank in front counts: the signs of the towns begin with one
+	if txt.strip_edges() == "":
 		txt = DIALOGUE_DEF                  # val(..., dialogue_DEF) (:129)
 	if _open and _raw == txt:
 		return                              # same dialogue already up

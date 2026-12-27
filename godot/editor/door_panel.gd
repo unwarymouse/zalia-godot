@@ -2,6 +2,12 @@ class_name DoorPanel
 extends VBoxContainer
 ## Tab "Doors": the ways out of the room, where they lead and where Link comes in.
 
+## What is said about a new door that does not work where it is, and how to mend it
+const NEW := {RoomBook.LIFT_FLOOR: "The lift stops at the ground: cut a hole into it over the whole way down (tab Tiles).",
+	RoomBook.LIFT_CEILING: "The lift stops at the ceiling: cut a hole into it over the whole way up (tab Tiles).",
+	RoomBook.NO_HOLE: "Link does not fall out here yet: cut a hole into the ground above the new door (tab Tiles).",
+	RoomBook.HOLE_SHUT: "Link does not get into the hole yet: cut it through all of the ground above the new door (tab Tiles)."}
+
 var ed: Editor
 var view: RoomView
 var _list := ItemList.new()
@@ -55,6 +61,9 @@ func add(kind: int) -> void:
 	p.commit()
 	view.sel_exit = e.name
 	refresh()
+	for fault: String in RoomBook.door_faults(e, view.map(), RoomBook.rows(p, view.room), RoomBook.view_of(p, view.room), RoomBook.exits(p, view.room)):
+		if fault in NEW:
+			ed.say(NEW[fault])
 
 
 func refresh() -> void:
@@ -77,8 +86,14 @@ func refresh() -> void:
 		_what.text = "%d doors. Click one to change it. Dragged with Shift, only the place where Link arrives moves." % list.size()
 	else:
 		_what.text = "%s: %s" % [e.name, RoomBook.WAYS[RoomBook.way(e)]]
-		if e.get("goto") == null and RoomBook.way_back(view.p, e.name) != "":
+		if RoomMap.only_in(e):
+			_what.text += ". Link only arrives here, he never leaves by it."
+		elif RoomBook.stays_shut(view.p, view.room, e):
+			_what.text += ". It is shut: " + RoomBook.shut_words(view.p, view.room, e, "here")
+		elif e.get("goto") == null and RoomBook.way_back(view.p, e.name) != "":
 			_what.text += ". The game leads it %s, because that door leads here." % leads(e)
+		if RoomBook.number(e, "type") & 4:     # main.gd EXIT_VERT1: not where it is written and drawn
+			_what.text += "%s He comes in as far across as he was in the other room, within the width of this door." % ("" if _what.text.ends_with(".") else ".")
 	var key := [view.room, e.duplicate(true), ed.connecting]
 	if key == _shown:
 		return
@@ -92,6 +107,8 @@ func refresh() -> void:
 
 ## Where the door leads in the game: one without a way of its own goes back to the door that leads to it
 func leads(e: Dictionary) -> String:
+	if RoomMap.only_in(e):
+		return "only arrives here"
 	var back := RoomBook.way_back(view.p, str(e.get("name", ""))) if e.get("goto") == null else ""
 	return "back to " + where(back) if back != "" else where(e.get("goto"))
 
@@ -105,6 +122,8 @@ func where(to: Variant) -> String:
 
 
 func _change(new: Dictionary) -> void:
+	if new.has("goto"):
+		ed.connecting = ""
 	RoomBook.set_exit(view.p, view.room, view.sel_exit, new)
 
 
@@ -127,14 +146,52 @@ func _settings(e: Dictionary) -> void:
 	open.button_pressed = RoomBook.number(e, "open", 1) != 0
 	open.toggled.connect(func(on: bool) -> void: _change({"open": 1 if on else 0}))
 	_add("Open", open)
-	for f in [["x", "Left edge"], ["y", "Upper edge"], ["w", "Width"], ["h", "Height"], ["spawn_x", "Link arrives, across"], ["spawn_y", "Link arrives, down"]]:
-		_add(f[1], ed.number(-64, 512, RoomBook.number(e, f[0], 2 if f[0] in ["w", "h"] else 0), func(v: float) -> void: _change({f[0]: int(v)})))
+	_across("x", "Left edge", e)
+	_number("y", "Upper edge", e)
+	_number("w", "Width", e, 1, 2)
+	_number("h", "Height", e, 1, 2)
+	_across("spawn_x", "Link arrives, across", e)
+	_number("spawn_y", "Link arrives, down", e)
+
+
+func _number(key: String, label: String, e: Dictionary, least := -64, otherwise := 0) -> void:
+	_add(label, ed.number(least, 512, RoomBook.number(e, key, otherwise), func(v: float) -> void:
+		var was := RoomBook.find_exit(view.p, view.sel_exit)
+		var why := _held_back(was[1], 0, {key: int(v)}) if not was.is_empty() else ""
+		_change({key: int(v)})
+		if why != "":
+			ed.say(why)))
+
+
+func _held_back(was: Dictionary, by: int, new: Dictionary) -> String:
+	return RoomBook.held_back(was, by, new, view.map(), RoomBook.view_of(view.p, view.room)) if not view.map().is_empty() else ""
+
+
+## A column, as the game has it (RoomBook.column): at the edges that is not the number that is written.
+func _across(key: String, label: String, e: Dictionary) -> void:
+	var wide := RoomBook.number(view.map(), "width")
+	var field := ed.number(-64, 512, RoomBook.column(e, key, wide))
+	field.value_changed.connect(func(v: float) -> void:
+		var found := RoomBook.find_exit(view.p, view.sel_exit)      # not `e`: the field stays while its arrow is held down
+		if found.is_empty():
+			return
+		var was: Dictionary = found[1]
+		var by := int(v) - RoomBook.column(was, key, wide)
+		var new := {key: RoomBook.number_for(was, key, int(v), wide)}
+		var now := RoomBook.column(was.merged(new, true), key, wide)
+		field.set_value_no_signal(now)
+		if now != RoomBook.column(was, key, wide):
+			_change(new)
+		var why := _held_back(was, by, new)
+		if why != "":
+			ed.say(why))
+	_add(label, field)
 
 
 func _nowhere() -> void:
 	var door := view.sel_exit
 	_change({"goto": null})
-	var back := RoomBook.way_back(view.p, door)
+	var back := "" if RoomMap.only_in(RoomBook.find_exit(view.p, door)[1]) else RoomBook.way_back(view.p, door)
 	if back != "":
 		ed.say("%s still leads back to %s, because that door leads here. Take away the mark at \"Open\" to shut it." % [door, where(back)])
 
@@ -147,4 +204,6 @@ func _choose() -> void:
 			if n != view.sel_exit and n != "":
 				all.append([n, "%s, door %s: %s" % [ed.room_title(r), n.right(2), RoomBook.WAYS[RoomBook.way(e)].to_lower()]])
 	var from := view.sel_exit
-	ed.chooser.ask("Where does %s lead?" % from, all, func(to: String) -> void: RoomBook.connect_exits(view.p, from, to))
+	ed.chooser.ask("Where does %s lead?" % from, all, func(to: String) -> void:
+		ed.connecting = ""
+		RoomBook.connect_exits(view.p, from, to))

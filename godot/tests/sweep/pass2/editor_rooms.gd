@@ -21,7 +21,12 @@ func run() -> void:
 	await copying()
 	await entities()
 	await doors()
+	await middle_button_held()
+	await doors_at_the_edges()
+	await new_doors_over_ground()
+	scenery()
 	await sizes()
+	await upper_page()
 	await shared_map()
 	await adventure()
 	safety()
@@ -164,6 +169,7 @@ func open_editor() -> void:
 	await frames(4)
 	get_root().size = Vector2i(1440, 810)
 	await frames(4)
+	ed.view.wall_with = RoomView.Wall.NONE     # these tests compare whole maps; editor_ground.gd has the walls
 	eq("EDIT", "the editor opens the mod and a room", [ed.p.name, ed.view.room, get_root().content_scale_mode, ed.p.unsaved()], ["testmod", "_WestA_00", Window.CONTENT_SCALE_MODE_DISABLED, false])
 
 
@@ -188,6 +194,16 @@ func move(at: Vector2) -> void:
 	e.position = at
 	e.global_position = at
 	e.button_mask = MOUSE_BUTTON_MASK_LEFT
+	get_root().push_input(e)
+
+
+## The mouse moves ten pixels to the right with these buttons held
+func move_held(at: Vector2, held: int) -> void:
+	var e := InputEventMouseMotion.new()
+	e.position = at
+	e.global_position = at
+	e.relative = Vector2(10, 0)
+	e.button_mask = held
 	get_root().push_input(e)
 
 
@@ -360,6 +376,14 @@ func copying() -> void:
 	eq("EDIT", "... and can be put down in another room, whose map numbers its pictures otherwise", [tiles_here.size() > 1, tiles_here.filter(func(c: Array) -> bool: return not c in found)], [true, []])
 	await press(KEY_Z, true)
 	eq("EDIT", "... and taken back there", ed.p.is_mine(map_file("_PalcA_8")), false)
+	await press(KEY_I)
+	await click(on(Vector2i(8, 10)))
+	eq("EDIT", "another tile is picked", [v.brush.w, v.brush.h], [1, 1])
+	await press(KEY_V, true)
+	eq("EDIT", "... Paste still has the copy", [v.brush.w, v.brush.h, v.brush.parts.values(), v.tool, ed._status.text], [4, 3, shown, RoomView.Tool.PAINT, "Copied tiles go down with the next click."])
+	v.flip(true)
+	await press(KEY_V, true)
+	eq("EDIT", "... as it was copied, also after it was turned", v.brush.parts.values(), shown)
 
 
 # ------------------------------------------------------------------ entities
@@ -428,7 +452,7 @@ func doors() -> void:
 	await frames()
 	var other: Dictionary = RoomBook.exits(p, "_WestA_4")[0]
 	var other_was := other.duplicate(true)
-	await click(px(RoomBook.arrival(other).get_center()))
+	await click(px(RoomBook.arrival(other, ed.view._size, RoomBook.view_of(p, "_WestA_4")).get_center()))
 	eq("EDIT", "connected by clicking the other one: both lead to each other",
 		[RoomBook.find_exit(p, "_WestA_300")[1].goto, RoomBook.find_exit(p, other.name)[1].goto, ed.connecting], [other.name, "_WestA_300", ""])
 	ed.open_room("_WestA_3")
@@ -442,6 +466,184 @@ func doors() -> void:
 	for i in 3:
 		await press(KEY_Z, true)
 	eq("EDIT", "all of it taken back", [RoomBook.exits(p, "_WestA_3") == before, RoomBook.exits(p, "_WestA_4")[0] == other_was], [true, true])
+	var says := func(door: String) -> String:
+		ed.open_room(door.left(-2))
+		ed.view.sel_exit = door
+		panel.refresh()
+		return panel._what.text
+	const SHUT := " It is shut: nobody leaves by it, Link can only arrive here."
+	eq("E2", "a door of the original that it has shut: nothing is said", SHUT in says.call("_EastA_1D00"), false)
+	ed.open_room("_WestA_3")
+	RoomBook.set_exit(p, "_WestA_3", "_WestA_310", {"open": 0})
+	const BACK := " It is shut: only who came in by it gets out by it."
+	eq("F-1", "... an edge that the maker has shut, and by which he comes in", says.call("_WestA_310"), "_WestA_310: Right edge." + BACK)
+	await press(KEY_Z, true)
+	RoomBook.set_exit(p, "_TownA_1", "_TownA_100", {"open": 0})
+	eq("E2", "... a door in the middle: he cannot walk out there", says.call("_TownA_100"), "_TownA_100: Door." + SHUT)
+	await press(KEY_Z, true)
+	# main.gd _safe_encounter_exit: by the first edge, and nobody comes in there
+	RoomBook.set_exit(p, "_WestA_1E", "_WestA_1E20", {"open": 0})
+	eq("F-2", "... the first edge of a room for encounters", says.call("_WestA_1E20"), "_WestA_1E20: Left edge. It is shut: Link gets out by it only in a safe encounter.")
+	await press(KEY_Z, true)
+	RoomBook.set_exit(p, "_WestA_1E", "_WestA_1E10", {"open": 0})
+	eq("F-2", "... the other one", says.call("_WestA_1E10"), "_WestA_1E10: Right edge." + SHUT)
+	await press(KEY_Z, true)
+	eq("E2", "... taken back", says.call("_WestA_310"), "_WestA_310: Right edge")
+	# main.gd _set_pc_spawn_xy, EXIT_VERT1: not at the place that is written and drawn
+	const ACROSS := " He comes in as far across as he was in the other room, within the width of this door."
+	eq("E5", "a way in from above of the kind 4", says.call("_PalcA_580"), "_PalcA_580: Way in from above. Link only arrives here, he never leaves by it." + ACROSS)
+	eq("E5", "... of the usual kind", says.call("_EastA_5080"), "_EastA_5080: Way in from above. Link only arrives here, he never leaves by it.")
+	ed.open_room("_WestA_4")
+	p._redo.clear()
+
+
+## A window that opens while the middle button is held gets its letting go.
+func middle_button_held() -> void:
+	var v := ed.view
+	var at := v.global_position + v.size / 2
+	var pan := v.pan
+	button(at, true, MOUSE_BUTTON_MIDDLE)
+	move_held(at + Vector2(10, 0), MOUSE_BUTTON_MASK_MIDDLE)
+	eq("E3", "the middle button moves the room", [v._drag, v.pan - pan], ["pan", Vector2(10, 0)])
+	ed.chooser.ask("", [["a", "b"]], func(_to: String) -> void: pass)
+	await frames()
+	ed.chooser.hide()
+	await frames()
+	pan = v.pan
+	move_held(at + Vector2(20, 0), 0)
+	move_held(at + Vector2(50, 0), 0)
+	eq("E3", "let go while a window was there: the room stays where it is", [v._drag, v.pan - pan], ["", Vector2.ZERO])
+	button(at, true, MOUSE_BUTTON_MIDDLE)
+	move_held(at + Vector2(10, 0), MOUSE_BUTTON_MASK_MIDDLE)
+	button(at + Vector2(10, 0), false, MOUSE_BUTTON_MIDDLE)
+	eq("E3", "the next time it moves it again", [v._drag, v.pan - pan], ["", Vector2(10, 0)])
+
+
+## The number beside this word in the tab Doors
+func door_field(word: String) -> SpinBox:
+	var c := (ed._panels[2] as DoorPanel)._box.get_children()
+	return c[c.find_custom(func(x: Node) -> bool: return x is Label and x.text == word) + 1]
+
+
+## main.gd _exit_clm: of a door at the right edge only the place on its page counts, so it cannot come into the room.
+## Whoever tries sees where it is, and is told.
+func doors_at_the_edges() -> void:
+	var p := ed.p
+	var r := "_WestA_3"                        # 128 columns: its right door at 129 (Link arrives at 124), its left ones at -2
+	ed.open_room(r)
+	await tab(2)
+	var steps := p._undo.size()
+	var before := RoomBook.exits(p, r).duplicate(true)
+	var door := func(n: String) -> Dictionary: return RoomBook.find_exit(p, r + n)[1]
+	var to := func(n: String, d: Vector2) -> void:
+		var box := RoomBook.exit_area(door.call(n), ed.view._size)
+		ed.say("")
+		await drag(px(box.get_center()), px(box.get_center() + d))
+	ed.view.look_at_px(Vector2(1024, 300))
+	await to.call("10", Vector2(-80, 0))
+	eq("G4-01", "the right door dragged ten columns into the room: it stays beside it, and Link's place with it", [int(door.call("10").x), int(door.call("10").spawn_x), ed._status.text], [128, 123, RoomBook.AT_THE_EDGE])
+	await press(KEY_Z, true)
+	eq("G4-01", "... taken back in one step", [RoomBook.exits(p, r) == before, p._undo.size()], [true, steps])
+	await to.call("10", Vector2(24, 0))
+	eq("G4-01", "... to the other side it goes", [int(door.call("10").x), int(door.call("10").spawn_x), ed._status.text], [132, 127, ""])
+	await press(KEY_Z, true)
+	ed.view.sel_exit = r + "10"
+	ed._panels[2].refresh()
+	ed.say("")
+	door_field("Left edge").value = 100
+	await frames()
+	eq("G4-01", "100 written as its left edge: the field shows where it is", [int(door.call("10").x), door_field("Left edge").value, ed._status.text], [128, 128.0, RoomBook.AT_THE_EDGE])
+	ed.say("")
+	door_field("Left edge").value = 90
+	await frames()
+	eq("G4-01", "... once more: nothing changes, so there is no step", [float(door_field("Left edge").get_line_edit().text), ed._status.text, p._undo.size()], [128.0, RoomBook.AT_THE_EDGE, steps + 1])
+	p.undo()
+	await frames()
+	ed.say("")
+	door_field("Link arrives, across").value = 40
+	await frames()
+	eq("G4-08", "Link cannot arrive left of the last page either", [int(door.call("10").spawn_x), door_field("Link arrives, across").value, ed._status.text], [96, 96.0, RoomBook.LAST_PAGE % 32])
+	p.undo()
+	await frames()
+	ed.view.sel_exit = r + "20"
+	ed._panels[2].refresh()
+	const FAR := "The picture of this room does not go so far: Link arrives at its edge."
+	# main.gd _set_pc_spawn_xy: from 24 px above the picture (it begins at -22) to 24 px above its lower edge (248)
+	for k: Array in [[10, ""], [-5, ""], [-7, FAR], [28, ""], [30, FAR]]:
+		ed.say("")
+		door_field("Link arrives, down").value = k[0]
+		await frames()
+		eq("E3", "Link's place written into row %d" % k[0], [int(door.call("20").spawn_y), ed._status.text], [k[0], k[1]])
+	while p._undo.size() > steps:
+		p.undo()
+	await frames()
+	eq("G6-02", "a door has at least one row and one column", [door_field("Width").min_value, door_field("Height").min_value], [1.0, 1.0])
+	ed.view.look_at_px(Vector2(0, 0))
+	var at := RoomBook.arrival(door.call("20"), ed.view._size, 1).get_center()      # from row -3 on
+	for k: Array in [[16, ""], [-80, FAR]]:
+		ed.say("")
+		await drag(px(at), px(at + Vector2(0, k[0])))
+		eq("E3", "... dragged by %d rows" % (k[0] / 8), [int(door.call("20").spawn_y) * 8 + 16, ed._status.text], [int(at.y) + k[0], k[1]])
+		await press(KEY_Z, true)
+	var whole: Dictionary = door.call("20")
+	eq("E3", "... and with its door", RoomBook.held_back(whole, 0, RoomBook.moved_exit(whole, Vector2i(0, -10), 128), ed.view.map(), 1), FAR)
+	var middle := {"num": 0, "type": 16, "x": 10, "y": 20, "w": 4, "h": 4, "spawn_x": 11, "spawn_y": 20}
+	eq("E3", "... to the side, where the picture stays in the middle", [2, 0].map(func(v: int) -> String:
+		return RoomBook.held_back(middle, -8, RoomBook.moved_exit(middle, Vector2i(-8, 0), 128, false), ed.view.map(), v)), [FAR, ""])
+	eq("E3", "... a lift brings him along, wherever that is", RoomBook.held_back(middle.merged({"num": 128, "type": 40}, true), 0, {"spawn_y": -30}, ed.view.map(), 1), "")
+	ed.view.look_at_px(Vector2(0, 300))
+	await to.call("21", Vector2(48, 0))
+	eq("G4-01", "a left door dragged into the room: there it is, and does nothing", [int(door.call("21").x), ed._status.text, RoomBook.problems(p).map(func(w: Array) -> String: return w[1])], [4, RoomBook.TOO_FAR_IN, [RoomBook.LEFT_INSIDE % (r + "21")]])
+	await press(KEY_Z, true)
+	eq("G4-01", "... all of it taken back", [RoomBook.exits(p, r) == before, p._undo.size(), RoomBook.problems(p)], [true, steps, []])
+	p._redo.clear()
+
+
+## Said at once, not only in "Look for problems"
+func new_doors_over_ground() -> void:
+	ed.open_room("_WestA_3")
+	await tab(2)
+	var panel: DoorPanel = ed._panels[2]
+	for k: Array in [[RoomBook.Way.LIFT_DOWN, "The lift stops at the ground: cut a hole into it over the whole way down (tab Tiles)."],
+			[RoomBook.Way.FALL, "Link does not fall out here yet: cut a hole into the ground above the new door (tab Tiles)."], [RoomBook.Way.DOOR, ""]]:
+		ed.say("")
+		panel.add(k[0])
+		await frames()
+		eq("G4-04", "New door..., %s, over closed ground" % RoomBook.WAYS[k[0]], ed._status.text, k[1])
+		ed.p.undo()
+	var m: Dictionary = ed.view.map().duplicate(true)
+	var walls: Array = m.layers[RoomBook.walls_layer(m)].data
+	for i in 2 * int(m.width):                 # the two lowest rows are open, those above them are not
+		walls[walls.size() - 1 - i] = 0
+	ed.p.put(ed.view.path(), [], m)
+	ed.say("")
+	panel.add(RoomBook.Way.FALL)
+	await frames()
+	eq("E1", "New door..., Way out below, over a hole that is closed further up", ed._status.text, "Link does not get into the hole yet: cut it through all of the ground above the new door (tab Tiles).")
+	ed.p.undo()
+	ed.p.undo()
+	ed.p._redo.clear()
+	await frames()
+
+
+## Clouds, stars, fires and falling water stand in a table of their own (main.gd _populate_spawns: niao.json).
+func scenery() -> void:
+	const NIAO := "res://data/niao.json"
+	var p := ed.p
+	var like := "_EastA_1"
+	var steps := p._undo.size()
+	var a := RoomBook.new_room(p, "WestA", like, true)
+	eq("G5-07", "a copied room has the scenery of the other one", [p.at(NIAO, [like], []).is_empty(), p.at(NIAO, [a])], [false, p.at(NIAO, [like])])
+	RoomBook.delete_room(p, a)
+	eq("G5-07", "... and leaves none behind when it is deleted", [p.at(NIAO, [a]), p._undo.size() - steps], [null, 2])
+	p.undo()
+	eq("G5-07", "... one step back", p.at(NIAO, [a]), p.at(NIAO, [like]))
+	p.undo()
+	eq("G5-07", "... and one more: the copy is gone", [p.at(NIAO, [a]), RoomBook.exists(p, a), p._undo.size()], [null, false, steps])
+	a = RoomBook.new_room(p, "WestA", like, false, Vector2i(64, 32))
+	eq("G5-07", "a new room without the things of the other one has none", p.at(NIAO, [a]), null)
+	p.undo()
+	p._redo.clear()
 
 
 func sizes() -> void:
@@ -470,6 +672,69 @@ func sizes() -> void:
 		rows.map(func(r: Dictionary) -> Vector2: return EntityBook.place(r) + Vector2(0, 256)))
 	await press(KEY_Z, true)
 	eq("EDIT", "one step back", [RoomBook.map(p, "_WestA_3") == m, RoomBook.rows(p, "_WestA_3") == rows], [true, true])
+
+
+## The mark beside the size, null = there is none
+func follows() -> CheckBox:
+	var c := (ed._panels[3] as RoomPanel)._box.get_children()
+	var i := c.find_custom(func(x: Node) -> bool: return x is Label and "follows Link upwards" in x.text.replace("\n", " "))
+	return c[i + 1] as CheckBox if i >= 0 else null
+
+
+## A room of more than 32 rows whose view stays at the bottom (GmView, _View_Data & 1) never shows what is above.
+func upper_page() -> void:
+	const HIGH := "_DthMt_00"                  # 64 rows, view 1; its tiles are its own
+	var p := ed.p
+	var steps := p._undo.size()
+	var view := func(r: String) -> int: return RoomBook.view_of(p, r)
+	var size := func(w: int, h: int) -> void:
+		await tab(3)
+		(ed._panels[3] as RoomPanel)._resize(w, h)
+		await frames()
+	ed.open_room("_WestA_3")                   # 128 x 32, view 1
+	await tab(3)
+	eq("E6", "a room of 32 rows: nothing to choose", follows(), null)
+	await size.call(96, 32)
+	eq("E6", "... narrower: its view is as it was", [view.call("_WestA_3"), p.text_of(RoomBook.VIEW)], [1, ""])
+	await size.call(96, 64)
+	eq("E6", "... 64 rows: the picture goes up with him", [view.call("_WestA_3"), follows() != null and follows().button_pressed], [0, true])
+	p.undo()
+	await frames()
+	eq("E6", "... one step back", [view.call("_WestA_3"), p.text_of(RoomBook.VIEW), follows(), p._undo.size()], [1, "", null, steps + 1])
+	p.undo()
+	ed.open_room("_PalcF_14")                  # 32 rows, view 3
+	await size.call(64, 64)
+	eq("E6", "... a view that also stays in the middle goes on doing that", view.call("_PalcF_14"), 2)
+	p.undo()
+	ed.open_room(HIGH)
+	await tab(3)
+	eq("E6", "an original of 64 rows is only looked at", [follows() != null and not follows().button_pressed, p._undo.size(), p.text_of(RoomBook.VIEW)], [true, steps, ""])
+	var m := ed.view.map()
+	await size.call(int(m.width), 96)
+	eq("E6", "... made higher still: as it was", view.call(HIGH), 1)
+	p.undo()
+	await frames()
+	for on: bool in [true, false]:
+		if follows() != null:
+			follows().button_pressed = on
+		await frames()
+		eq("E6", "... the mark set to %s" % on, [view.call(HIGH), follows() != null and follows().button_pressed == on, p._undo.size()], [0 if on else 1, true, steps + (1 if on else 2)])
+	eq("E6", "... on and off again: nothing to write", p.text_of(RoomBook.VIEW), "")
+	p.undo()
+	await frames()
+	eq("E6", "... undone: the mark shows it", follows() != null and follows().button_pressed, true)
+	p.undo()
+	var made := [["_WestA_3", false, Vector2i(64, 64), 0], ["_WestA_3", false, Vector2i(64, 32), 1], ["_PalcF_14", false, Vector2i(64, 96), 2],
+		[HIGH, false, Vector2i(64, 64), 0], ["_WestA_3", true, Vector2i.ZERO, 1], [HIGH, true, Vector2i.ZERO, 1]]
+	for k: Array in made:
+		var r := RoomBook.new_room(p, "WestA", k[0], k[1], k[2])
+		eq("E6", "a new room, %s of %s, %s" % ["a copy" if k[1] else "empty, with the tiles", k[0], k[2]], [view.call(r), p._undo.size()], [k[3], steps + 1])
+		p.undo()
+	RoomBook.own_map(p, HIGH)
+	eq("E6", "its own tiles for a high room", view.call(HIGH), 1)
+	p.undo()
+	p._redo.clear()
+	eq("E6", "all of it taken back", [p.text_of(RoomBook.VIEW), p._undo.size()], ["", steps])
 
 
 func shared_map() -> void:
@@ -586,3 +851,20 @@ func safety() -> void:
 	eq("EDIT", "... with the same rooms marked", RoomBook.all(again).filter(func(r: String) -> bool: return RoomBook.is_mine(again, r)), ["_PalcA_3", new_rooms[0]])
 	eq("EDIT", "opened again: everything as it was", [again.data(RoomBook.ROOMS) == p.data(RoomBook.ROOMS), bare(RoomBook.map(again, "_PalcA_3")) == bare(RoomBook.map(p, "_PalcA_3")) and not RoomBook.map(p, "_PalcA_3").is_empty(), again.at(ModProject.MOD, ["start"])],
 		[true, true, new_rooms[0] + "20"])
+
+
+# ------------------------------------------------------------------ for the tests of single parts
+## An empty adventure, and the editor open with it
+func fresh() -> void:
+	place = ProjectSettings.globalize_path(SaveGame.dir) + "place"
+	put_away(place)
+	ModInfo.place = place
+	mod_dir = place + "/mods/testmod"
+	await open_editor()
+
+
+func done() -> void:
+	ed.queue_free()
+	await frames()
+	put_away(place)
+	ModFiles.set_roots([])

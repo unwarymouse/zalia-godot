@@ -6,18 +6,18 @@ extends "base.gd"
 
 ## room -> [who comes at the start, who at half health], each "kind:health", and the second quest
 const ROOMS := {
-	"_PalcA_D": [["WosuA:2", "WosuA:2"], ["Bot_A:3", "Bot_A:3"]],              # Horsehead
-	"_PalcB_14": [["Bot_A:3", "Bot_A:3"], ["Bot_A:3", "StalA:12"]],            # Helmethead
-	"_PalcC_E": [["Myu_A:3", "Myu_A:3"], ["Mau_A:2", "Mau_A:2"]],              # Rebonack
+	"_PalcA_D": [["StalA01:8", "StalA01:8"], ["IrKnA01:16", "IrKnA01:16"]],    # Horsehead (these three: the user, 2026-12-25, after playing)
+	"_PalcB_14": [["Aneru01:12", "Aneru01:12"], ["StalA:12", "StalA:12"]],     # Helmethead
+	"_PalcC_E": [["IrKnA01:16", "IrKnA01:16"], ["IrKnA02:24", "IrKnA02:24"]],  # Rebonack
 	"_PalcD_D": [["Moa_B:16", "Moa_B:16"], ["WizaA:1", "WizaA:1"]],            # Carock
 	"_PalcE_6": [["Aneru01:12", "Aneru01:12"], ["Myu_A:3", "Myu_A:3"]],        # Gooma
 	"_PalcF_16": [[], ["WizaA:1"]],                                            # Barba
 	"_PalcG_35": [["Myu_A:6", "Myu_A:6"], ["BoBoA:56"]],                       # Thunderbird
-	"_PalcF_8": [["Myu_A:3", "Myu_A:3"], ["Mau_A:2", "Mau_A:2"]],              # Rebonack before the Cross
-	"_PalcF_11": [["Myu_A:3", "Myu_A:3"], ["Mau_A:2", "Mau_A:2"]],             # Rebonack ver 2
+	"_PalcF_8": [["IrKnA01:16", "IrKnA01:16"], ["IrKnA02:24", "IrKnA02:24"]],  # Rebonack before the Cross
+	"_PalcF_11": [["IrKnA01:16", "IrKnA01:16"], ["IrKnA02:24", "IrKnA02:24"]], # Rebonack ver 2
 	"_PalcG_3A": [["Aneru01:12", "Aneru01:12"], ["Myu_A:3", "Myu_A:3"]],       # Gooma ver 2
 	"_EastA_51": [["Moa_B:16", "Moa_B:16"], ["Myu_A:3", "Myu_A:3"]],           # Carock ver 2
-	"_PalcE_15": [["WosuA:2", "WosuA:2"], ["Bot_A:3", "Bot_A:3"], 2],          # Horsehead, second quest
+	"_PalcE_15": [["StalA01:8", "StalA01:8"], ["IrKnA01:16", "IrKnA01:16"], 2],# Horsehead, second quest
 }
 
 
@@ -96,11 +96,12 @@ func brought() -> Array:
 	return in_group("enemies").filter(func(e: Node) -> bool: return e.has_meta("brought"))
 
 
-## "kind:health" of those that came, in order of the alphabet.
+## "kind:health" of those that came, in order of the alphabet; with the version, which is the colour, where it is not the usual one here.
 func kinds(l: Array) -> Array:
 	var o := []
 	for e in l:
-		o.append("%s:%d" % [e.combat_objver.left(-2), e.cur_hp])
+		var full: String = e.combat_objver
+		o.append("%s:%d" % [full if full.begins_with("IrKnA") or full == "StalA01" else full.left(-2), e.cur_hp])
 	o.sort()
 	return o
 

@@ -33,6 +33,7 @@ func ask(what: String, entries: Array, then: Callable, now = null) -> void:
 	_fill(now)
 	popup_centered()
 	find.grab_focus()
+	list.ensure_current_is_visible.call_deferred()        # the first time the list has no size before
 
 
 func _fill(now = null) -> void:

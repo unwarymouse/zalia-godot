@@ -11,12 +11,14 @@ signal state                                   # undo list, or saved or not
 
 const MOD := "mod.json"                        # stands beside the tables, not among them
 const STEPS := 300
+const MAPS := 100                              # so many maps of rooms are kept that are as the program has them
 static var GONE := RefCounted.new()            # put(path, keys, GONE) takes an entry away
 
 var name := ""
 var folder := ""
 var _own := {}                                 # path -> what the program has, null = nothing
 var _now := {}                                 # path -> as it is in the editor
+var _maps := {}                                # the maps among them that _forget() looks at, the one asked for last at the end
 var _undo: Array[Dictionary] = []              # {id, label, sets: [[path, keys, before, after], ...]}
 var _redo: Array[Dictionary] = []
 var _step := {}
@@ -74,8 +76,27 @@ func own(path: String) -> Variant:
 func data(path: String) -> Variant:
 	if not _now.has(path):
 		_own[path] = {} if path == MOD else _parse(ModFiles.read(path))
-		_now[path] = _read(path)
+		# One that was let go (_forget) is again as it was. If somebody has made a file for it since, take_over() tells.
+		_now[path] = _copy(_own[path]) if _disk.has(path) else _read(path)
+		if path.begins_with(ModFiles.DIRS[0][0]) and _now[path] != null:
+			_maps[path] = true
+			_forget()
+	elif _maps.erase(path):
+		_maps[path] = true
 	return _now[path]
+
+
+## All maps of the rooms together take more than a GB. So those that nobody has asked for the longest time are let go, but
+## only if they are as the program has them and have no file in the mod: then data() can read them again. Not in the
+## middle of a step: what it has asked for is what it writes to.
+func _forget() -> void:
+	if _depth > 0:
+		return
+	for path: String in _maps.keys().slice(0, maxi(0, _maps.size() - MAPS)):
+		_maps.erase(path)
+		if not _touched.has(path) and _disk[path][0] == "" and _same(_now[path], _own[path]):
+			_own.erase(path)
+			_now.erase(path)
 
 
 ## The table or map as the files say it now
@@ -398,6 +419,7 @@ func take_over() -> void:
 	var names: PackedStringArray = []
 	begin("Changed outside")
 	for path: String in paths:
+		data(path)                             # as it was: it may have been let go
 		var v = _read(path)
 		if damaged.has(path):
 			_news.append("%s was changed outside, but it is damaged (%s) and not taken over. Saving writes it anew." % [path.get_file(), damaged[path]])

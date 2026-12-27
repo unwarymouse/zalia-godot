@@ -57,10 +57,10 @@ func _init(map: Dictionary, own: Dictionary, spawn_rooms: Dictionary) -> void:
 	area_of.fill(-1)
 	for l in _all_layers(map, own):
 		if l[0].get("type") == "tilelayer":
-			_tile_layer(str(l[0].name), l[0].data, l[1])
+			_tile_layer(str(l[0].get("name", "")), l[0].data, l[1])
 		elif l[0].get("type") == "objectgroup":
 			for o in l[0].objects:
-				_object(str(l[0].name), o, l[1])
+				_object(str(l[0].get("name", "")), o, l[1])
 	_check()
 
 

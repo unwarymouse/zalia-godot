@@ -11,6 +11,9 @@ var _box := GridContainer.new()
 var _note := Label.new()
 var _more := HFlowContainer.new()
 var _shown := []
+var hear := MusicPreview.new()
+var _hear_button: Button
+var _heard := ""                               # the room whose music was started last
 
 
 func _init(editor: Editor, room_view: RoomView) -> void:
@@ -22,6 +25,11 @@ func _init(editor: Editor, room_view: RoomView) -> void:
 	_box.columns = 2
 	add_child(_box)
 	add_child(_more)
+	add_child(hear)
+	hear.finished.connect(_music_state)
+	visibility_changed.connect(func() -> void:     # another tab, or a page in the place of the rooms
+		if not is_visible_in_tree():
+			silence())
 
 
 func _add(label: String, c: Control) -> void:
@@ -35,11 +43,18 @@ func refresh() -> void:
 	var room := view.room
 	if room == "":
 		return
+	if hear.playing:                           # it goes along with what the adventure says now
+		if room != _heard:
+			silence()
+		elif MusicPreview.track(p, _theme()) != hear.file:
+			_start_music()
+		else:
+			hear.set_loudness(p, _theme())
 	var tile := RoomBook.tile(p, room)
 	var m := view.map()
 	var others := RoomBook.users(p, tile).filter(func(r: String) -> bool: return r != room)
 	var key := [room, tile, m.get("width"), m.get("height"), others, p.at(RoomBook.MUSIC, ["rooms", room]), p.at(RoomBook.ROOMS, ["rooms", room, "dark"]),
-		view.back.color, p.at(RoomBook.NAMES, [RoomBook.name_key(room)]), p.at(ModProject.MOD, ["start"])]
+		view.back.color, p.at(RoomBook.NAMES, [RoomBook.name_key(room)]), p.at(ModProject.MOD, ["start"]), RoomBook.view_of(p, room)]
 	if key == _shown:
 		return
 	_shown = key
@@ -49,6 +64,7 @@ func refresh() -> void:
 			c.queue_free()
 	_note.text = "%s, map %s" % [ed.room_title(room), tile]
 	if m.is_empty():
+		silence()                             # there is no button for it now
 		_note.text += "\nThis map is missing or cannot be read. The room can be used again when it is there."
 		if RoomBook.is_new(p, room):
 			_more.add_child(ed.button("Delete this room", _delete))
@@ -68,16 +84,31 @@ func refresh() -> void:
 	sizes.add_child(h)
 	sizes.add_child(ed.button("Set", func() -> void: _resize(int(w.get_selected_metadata()), int(h.get_selected_metadata()))))
 	_add("Size in tiles", sizes)
+	if RoomBook.has_upper_page(m):
+		var up := CheckBox.new()
+		up.button_pressed = RoomBook.view_of(p, room) & 1 == 0
+		up.tooltip_text = "Off: it stays at the bottom of the room, and what is further up is never seen."
+		up.toggled.connect(func(on: bool) -> void: RoomBook.follow_upwards(p, room, on))
+		_add("The picture\nfollows Link upwards", up)      # in one line it would make the tab wider
 	var music := [["", "None"]]
 	for t in p.at(RoomBook.MUSIC, ["themes"], {}):
 		music.append([t, str(t).trim_prefix("_").replace("_", " ")])
-	_add("Music", ed.options(music, str(p.at(RoomBook.MUSIC, ["rooms", room], "")), func(v: Variant) -> void: p.put(RoomBook.MUSIC, ["rooms", room], v)))
+	var tune := HBoxContainer.new()
+	var which: OptionButton = ed.options(music, _theme(), func(v: Variant) -> void: p.put(RoomBook.MUSIC, ["rooms", room], v))
+	which.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	tune.add_child(which)
+	_hear_button = ed.button("Play", play_music, "Hear it. A second click stops it.")
+	tune.add_child(_hear_button)
+	_add("Music", tune)
+	_music_state()
 	var sky := ColorPickerButton.new()
 	sky.color = view.back.color
 	sky.edit_alpha = false
 	sky.custom_minimum_size = Vector2(60, 28)
 	sky.popup_closed.connect(func() -> void:
 		var c := "#" + sky.color.to_html(false).to_upper()
+		if c == "#" + view.back.color.to_html(false).to_upper():
+			return                             # only looked at
 		p.put(RoomBook.SKY, [room if p.at(RoomBook.SKY, [room]) != null or not others.is_empty() else tile], c))
 	_add("Colour behind everything", sky)
 	var dark = p.at(RoomBook.ROOMS, ["rooms", room, "dark"])
@@ -86,6 +117,45 @@ func refresh() -> void:
 	_more.add_child(ed.button("Copy this room", func() -> void: ed.make_room(RoomBook.area_of(room), room, true, Vector2i.ZERO)))
 	if RoomBook.is_new(p, room):
 		_more.add_child(ed.button("Delete this room", _delete))
+
+
+## The theme of the room that is open, "" = none
+func _theme() -> String:
+	return str(view.p.at(RoomBook.MUSIC, ["rooms", view.room], ""))
+
+
+func play_music() -> void:
+	if hear.playing:
+		silence()
+	else:
+		_start_music()
+
+
+func _start_music() -> void:
+	_heard = view.room
+	if not hear.hear(view.p, _theme()):
+		ed.say("This room has no music." if hear.file == "" else "The track %s is not there, or it is damaged." % hear.file)
+	elif hear.damaged:
+		ed.say("Your track %s is damaged. The game's own one of that name plays instead." % hear.file)
+	elif MusicPreview.volume() == 0:
+		ed.say("The music is turned off in the options of the game.")
+	_music_state()
+
+
+func silence() -> void:
+	hear.stop()
+	_music_state()
+
+
+func _music_state() -> void:
+	if is_instance_valid(_hear_button):
+		_hear_button.text = "Stop" if hear.playing else "Play"
+
+
+## Another window is in front, such as the game that is started from here: it has music of its own.
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_FOCUS_OUT:
+		silence()
 
 
 static func _sizes(now: int) -> Array:
@@ -108,6 +178,8 @@ func _resize(w: int, h: int) -> void:
 	var things := 0                            # entities that are
 	var new := RoomBook.resized(m, w, h)
 	p.put(view.path(), [], new)
+	if RoomBook.has_upper_page(new) and not RoomBook.has_upper_page(m):
+		RoomBook.follow_upwards(p, view.room, true)
 	for room: String in RoomBook.users(p, RoomBook.tile(p, view.room)):
 		var list := RoomBook.exits(p, room).duplicate(true)
 		for e: Dictionary in list:

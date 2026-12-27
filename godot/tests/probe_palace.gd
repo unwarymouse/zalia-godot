@@ -6,10 +6,11 @@ extends SceneTree
 var fails := 0
 
 
-## Stand-in for Main: ChallengeSwitch only touches `closed_exits`.
+## Stand-in for Main: ChallengeSwitch only touches these two. The door in the real room: sweep/pass2/switch_door.gd.
 class MainStub:
 	extends Node
 	var closed_exits := {}
+	var opened_exits := {}
 
 
 ## Stand-in for Main as the Moai host: the reward node latches the mouth exit
@@ -1229,12 +1230,12 @@ func _init() -> void:
 	pb2.pressed = true
 	for i in 60:
 		ch3.tick(pch)
-	check(not m3.closed_exits.has("_TEST_EXIT"), "both plates pressed -> the doorway opens")
+	check(not m3.closed_exits.has("_TEST_EXIT") and m3.opened_exits.has("_TEST_EXIT"), "both plates pressed -> the doorway opens")
 	check(not pch.pc_lock, "pc_lock released after the ceremony")
 	pa.pressed = false
 	for i in 60:
 		ch3.tick(pch)
-	check(m3.closed_exits.has("_TEST_EXIT"), "releasing a plate re-closes the doorway")
+	check(m3.closed_exits.has("_TEST_EXIT") and m3.opened_exits.is_empty(), "releasing a plate re-closes the doorway")
 	# Challenge_SwitchB_update.gml: the change is seen in frame 0, the lock comes in 1, 32 frames,
 	# the door in 34, 16 frames, the lock goes in 51, COMPLETE1 / COMPLETE2 / COMPLETE are
 	# 52-54, and 55 is the next look at the plates.

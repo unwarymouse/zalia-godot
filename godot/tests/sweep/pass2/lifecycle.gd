@@ -5,7 +5,7 @@ extends "base.gd"
 ## Left out by name: caches that fill up, and what counts on for ever by design (WALKS).
 const WALKS := ["S game_obj.timer_b", "S game_obj.gcounter0", "S player._water_steps", "S player.death_count",
 	"S save_game.quest_duration", "S secret_jokes.link_map", "S tile_db._live", "I main._qt_last_usec", "I main._ow_timer_b",
-	"S game_audio._keep_frame", "I menus._none_at", "I death._cs_counter", "I death._cs_idx", "I death._cs_flash"]
+	"S game_audio._keep_frame", "S game_input._looks", "I menus._none_at", "I death._cs_counter", "I death._cs_idx", "I death._cs_flash"]
 const NEARLY := {"N objects": 25.0, "N resources": 10.0}     # these go up and down a little; what leaks grows every round
 
 

@@ -963,12 +963,78 @@ Looked for what the second pass broke, for growth over long runs, at the exporte
 - **Page and menus:** `editor/values_page.gd`, `editor/menu.gd`. What the page shows as the original's comes from `data/entity_values.json`,
   read off the running game in four areas by `tools/entity_values.gd` (`--area=0..3 --out=FILE`, then `--join=A,B,C,D`). Run it again when
   an enemy's numbers change; `enemy_values.gd` fails if it is out of date.
+- **Parts in files of their own (second round, 2026-12-25):** `editor/more/NAME.gd` with `_init(editor)`, named in
+  `Editor.MORE`; a name without a file is passed over. They hook in with `EditorMenu.add` (entries), `add_page` / `open_page` (a page in the
+  place of the rooms), `trial_args` (more words for a start "From here"), `RoomView.overlays` (draws over the room), `RoomView.pick` (the next
+  click). There: `reach` (jump reach, by `editor/jump_reach.gd`), `pieces` (`piece_book.gd`), `trial`, `pack` (`packer.gd`).
+- **Walls come with the ground:** `data/tile_walls.json`, made by `scripts/make_tile_walls.py` from the original's rooms; run it again when
+  maps change. Painting over is erase and draw; a wall stays while other ground is there. `RoomView.targets` shares the layers of a copy or
+  piece out over those of another room: same name, same depth, else the nearest free one on the same side of Link.
+- **Map, problems, texts (stage 2 of the second round, 2026-12-26):** each has a file that works everything out without a screen and is
+  tested by itself. `room_map.gd` (`RoomMap`: where the rooms of an area stand, lines between doors) and `snapshot.gd` (a room as a small
+  picture) with the page `more/map.gd`; `checker.gd` (`Checker`: `ways`, `unreached`, `keys`, and an object that looks for places without a
+  way out in slices) with the list in `mod_panel.gd`; `text_book.gd` (`TextBook`: how a text stands in a field, `faults`, who says it and
+  when) with the page `more/texts.gd`. Nobody leaves a room by a "Way in from above" (`main.gd _check_exits`): both the map and `ways` know it.
+  Packing asks only `RoomBook.problems`, because `Checker` can take minutes.
+- **Overworld (stage 3 of the second round, 2026-12-26):** the map is one file, `ow_tile_data/OvrwA_00.json`, and the editor works out all
+  tables from it as the game does (`OWMapTables`). Rooms for encounters stand in `data/ow_encounters.json`, new rooms and doors in
+  `data/spawns.json`. `ow_book.gd` (`OWBook`, all static, no screen): tiles, entrances, areas, encounters, names,
+  `faults`, and what goes along when a town moves. `ow_view.gd` (`OWView`): picture, mouse, tools. `more/overworld.gd` and `ow_panels.gd`: the
+  page and its tabs. Entrances are named by room and door, never by their place in the file. Encounter areas that overlap (only an adventure
+  has them) count as in the original: `main.gd _ow_zone_name` takes the last of the map, `_ow_zone` the lowest number.
+- **Choosing an adventure in the game (stage 4 of the second round, 2026-12-26):** `ui/adventure_select.gd` (`AdventureSelect`, extends
+  `FileSelect` for its frame and steering), `Main.Mode.ADVENTURES`. The row ADVENTURE on REGISTER opens it (`FileSelect.ROW_ADVENTURE`,
+  the user's order, 2026-12-26; above RANDO), and B on SELECT, which says so when all three slots are full. The file select waits hidden below
+  it with name, seeds and settings. A page of its own after the title is gone, also by the user's order: the way from the title to the file
+  select is the original's, frame by frame (`adventure_none.gd` has the numbers from before). `can_open()`: only where `mods` has an adventure
+  besides `example`, on a phone, or in an adventure; also after `--mod`, which `StartAgain` then leaves out; not after `ModInfo.fixed` options
+  (`--mods=`, a trial, a test, a program run with `-s`: tests must not touch what the player chose). A choice is a file,
+  `user://next_adventure.txt` (`ModInfo.choose`), and a new start (`core/start_again.gd`), because about 100 files keep tables and pictures
+  in `static var`. `ModFiles.boot` deletes the file before it loads anything (`take_choice`), then all is as with `--mod NAME`.
+  The starts after that play the same adventure from its title on (the user, 2026-12-26): `user://last_adventure.txt`. It is taken away in the
+  same place and written again by `ModInfo.it_runs` after 30 frames of the title or the file select, so an adventure that ends the program
+  does so once. `ModInfo.it_ends` writes it as well when the program is closed in good order before that, but not if the title never came (a
+  black window). Any choice forgets the one before. Starts with options that say what to play neither read nor change it.
+  `OS.set_restart_on_exit` works on Android too, whatever the manual says (tried with 4.7 on an emulator, API 37).
+- **Unpacking a zip (`core/unpacker.gd`):** reads the zip's own list and not with `ZIPReader`, which takes 47 s for 5,000 files and believes
+  every size it is told. A raw deflate gets a gzip head and tail, so the engine unpacks it and checks sum and size. Everything goes into
+  `mods/.unpacking` first. What may be in it is decided in one place, `Packer.belongs`. A new table of the game is allowed by itself.
+  `Packer.as_asked` gives every file the capital letters that the game asks for it with: a phone minds them, Windows does not.
+  Nothing that was not unpacked here is ever deleted: if there is no recycle bin (Windows then deletes for good and reports success, so
+  `_has_bin` looks for `$Recycle.Bin`), the old adventure stays as `NAME (old)`. A Mac writes `ö` as two letters; `ModFiles.joined` puts them
+  together in the zip, in the maps and where pictures are looked for.
+- **What belongs to what:** `partners.gd` (`Partners.of`: sentence, partners, places, what is missing) with the part `more/partners.gd` (frames,
+  the two clicks). `target_i` of `PushableRefresher` is a place in the list of the room, counted from 1: whoever takes rows away writes
+  `RoomBook.put_rows(p, room, Partners.renumber(RoomBook.rows(p, room), gone))`. Keys are counted in one place, `Checker.locks`.
+- **Pictures of the editor in the tests' work folders** were taken as below, with a job that holds Godot at low priority: it raises itself to
+  AboveNormal as soon as it has a window.
+- **Never hand a `TreeItem` to `call_deferred`:** when the list was filled anew before the call, the engine crashes (signal 11). Look the
+  entry up at the time of the call.
+- **`JumpReach` steps Link's own movement** with the tables of `Player`. When his movement changes, `jump_reach.gd` in `pass2` fails.
+- **A test "From here":** `core/trial_start.gd` reads `--link=` and `--back`, only with `--mod NAME --trial`. A room that shares its map with
+  others starts as itself there (`main.gd trial_room`); `--room=` alone still opens the room that owns the map.
 - **Example:** `mods/example`, made by `tools/make_example_mod.gd`; `make_release.py` puts it and `ZALiA Editor.bat` into the zip.
 - **Tests:** `godot/tests/sweep/pass2/mods_folder.gd` (starts the program itself), `editor_rooms.gd` (mouse and keys; all maps saved
   unchanged write nothing; two new rooms are played), `editor_kinds.gd` (all 245 kinds and versions are made by the game), `editor_values.gd` (menus, every page, the numbers in the game),
   `enemy_values.gd` (every enemy and trap outdoors and in the Great Palace: as in the original without a mod, with a mod its numbers).
+  Second round: `editor_hooks`, `editor_ground`, `editor_layers`, `editor_pieces`, `editor_reach`, `jump_reach`, `editor_music`, `editor_trial`,
+  `editor_pack`, `editor_tools`, `editor_small`, `editor_map`, `editor_checker`, `editor_texts`, `editor_partners`, `editor_together`,
+  `editor_ow_book`, `editor_ow_moves`, `editor_ow_view`, `editor_ow_entrances`, `editor_ow_areas`, `editor_ow_links`; the page and
+  the zip: `adventure_none`, `adventure_select`, `unpacker`. All of them: `run_tests.ps1 -Only editor,mods,jump,adventure,unpacker`.
 - **Seeing it without a screen:** a Godot started on a Windows desktop that is never shown draws normally if the script turns
   `RenderingServer.render_loop_enabled` off and calls `force_draw(false)`; then `get_root().get_texture().get_image()`.
+
+## 4p-2. Controllers (2026-12-25)
+The original reads the first controller only. An adapter with two sockets shows up as two, the empty one first. By the user's order the
+port follows the one on which a button is pressed while nothing is held on the present one (`GameInput.take_over`), and the page EDIT
+CONTROLS has CONTROLLER SLOT and AUTODETECT (`_Gamepad_Slot` in the preferences, 0 = AUTO). On that page all of them steer. A controller
+without a layout in the engine sends its buttons by number: `BUTTON n`, can be bound. Test: `pass2/gamepads.gd`.
+In `take_over` a button counts for two seconds after it went down, and not at all if it was down when its pad was first looked at: a
+switch or a jammed button must not keep the pad in the hands out.
+**On Android** 33 lines of Godot's own table (Xbox 360, PlayStation, 8BitDo and others) have Select on 15 alone, where Android sends 4:
+no magic, and no way to the rows of the REGISTER page. `core/android_pads.gd` puts it on both when the program starts, on Android only;
+`scripts/make_android_pads.py` makes it. Tried on the emulator with an Xbox 360 pad, not with real ones. Lines that have another button
+on 4 are right as they are: those pads count in another order.
 
 ## 4q. Bug sweep over the mods, the editor and the values (2026-12-25)
 Everything after the third pass (`907b3eb..3979e19`), six auditors, four repairers and one independent check: 54 faults, all repaired.
@@ -1005,6 +1071,11 @@ For tests: `--hard`, or `HardMode.forced`.
   Of the Maus and Wosus that come out of a source every fourth is a stronger one (`spawner.gd _stronger`).
 - **Guards:** one saved fact, row 800 of the room in the consumed list, holds the door (or the Raft) and is set by his death. They are
   not in the group "boss": no pinned view, no healing, no helpers. With shuffles Gooma stands in palace 5, because REFLECT may come late.
+  **Those who stand with them** (user, 2026-12-25, who had found the bosses too easy; `ItemGuard.ROOMS` "with", rows 801 on): Gooma a red Stalfos
+  and an orange Iron Knuckle, Horsehead two blue Stalfos, Helmethead two orange Iron Knuckles. Ordinary enemies: the door asks for the guard alone.
+- **Helpers of the first three bosses** (the same order): Horsehead two red Stalfos, then two orange Iron Knuckles; Helmethead two Anerus, then
+  two blue Stalfos; Rebonack two orange Iron Knuckles, then two red ones. All with the health of their kind. A boss whom the shuffle puts into
+  palace 1, 2 or 3 gets the same. The user on experience: the greater number of enemies makes up for the half pay, "which is nice".
 - **Healing:** one point a second without a pause; **Carock one in ten seconds** (user, 2026-12-25): only his own waves hurt him, two a
   time, and nobody returns thirty a minute. Attack level 1 beats no boss; Barba needs 4. Rebonack on his horse stays as he is (user, 2026-12-25): who jumps over
   him from the far edge of the screen finds him slow in the middle, and there one downward thrust follows the other. A scripted player
@@ -1021,6 +1092,37 @@ For tests: `--hard`, or `HardMode.forced`.
 - **Changed in Normal as well:** the Guma's bolo flew at half the original's speed (`Guma_update.gml:15`, `GOC1_create.gml:49`: 16, the
   port had 8, halved twice). Test in `like_the_original.gd`.
 - **Tests** in `pass2`: `hard_rules`, `hard_variants`, `hard_extras`, `hard_guards`, `hard_bosses`, `hard_shadow`.
+
+## 4s. Bug sweep over editor round 2, choosing adventures and the new Hard mode lists (2026-12-26)
+Everything after 4r (`e7aca35..665e46e`), seven auditors, four repairers, the lead and two independent checks (ten small faults more): about 50 faults, two of them serious ("Play from here"
+on a bridge, a door at the right edge that was dragged into the room). Reports: `_sweep_reports/DELTA3_VERIFIED_BUGS.md` (not in git).
+
+- **Changed in the game without an adventure:** with the controller slot on automatic, a pad with a jammed button no longer keeps the one in
+  the hands out (4p-2); in the second quest Helmethead's ceiling drips as in the original (`boss_helmethead.gd`).
+- **Doors at the edges:** `RoomBook.column` and `number_for` are the game's `_exit_clm` there and back. At the right edge only the place on
+  its page counts, so such a door never stands inside; `exit_area` and `arrival` want the size of the room, and `arrival` its view.
+- **"Look for problems"** asks what the game does (`RoomBook.door_faults`, `OWBook.walled_in`, `no_flute`). None of the 793 rooms of the
+  original and nothing on its overworld gets a line; the tests hold that, also with every room changed a little.
+- **High rooms:** a room is only seen above its lowest page if bit 1 of its view (`scene_view.json`, by tile) is not set. The editor takes it
+  away when a room is made higher than one page and in every new empty high room; tab Room has the mark for it. 113 rooms of the original
+  have it set although they are high: those stay as they are.
+- **Traps worth knowing:** a script that never lets a frame pass keeps every freed node (one was stopped at 3.2 GB half way); layers are told apart by their id,
+  not by their place in the list, as undo changes that; two runs of one test must not share a folder for their logs.
+- **What was only listed at first has been repaired by order of the user**:
+  - **Changed in the game without an adventure:** Carock of the second room (`_EastA_51`) holds the Pendant until he is dead (`Carock_init2.gml:12`);
+    it lay free before. A Rebonack who waits is not taken away when Link walks far back. The two gates of an arena take their places in
+    `dl_gob2` where GM makes them (`BossDirector.hold_gates`); nothing is to be seen of that.
+  - **Doors:** `RoomBook.stays_shut` knows who opens a door: something in the room (`_opens`) or the story by its name (`STORY`, compared with the
+    game by a test). `_is_cut_off` follows a hole up to where Link comes in, and is quiet if even the FAIRY's small shape gets through.
+    Whoever came in by a shut edge or a lift down gets out by it all the same (`main.gd _out_of_bounds_fail_safe`, as in GM):
+    `RoomBook.lets_back`, and in `Checker.ways` the entry `BY` + its name, which only what leads in by it leads to.
+  - **Overworld:** `OWBook.shut_in` walks on from a place until something gets Link on: an entrance, the raft, boots, hammer, flute.
+  - **Memory:** `ModProject` lets go of the maps of rooms beyond the last 100 (`MAPS`), only those that are as the program has them.
+    Whoever keeps what `data()` gave must not write into it later or compare it by object: the table is in `out/M.md`.
+  - **Skin:** `PCSkins.OWN_FILE` beside the saves of an adventure holds the name of the picture; the preferences keep the original's number.
+  - **Zips:** names that are not UTF-8 are read by code page 850, or by 437, 852 or 1252 if the adventure's own tables mention more of
+    them that way (`Unpacker._which_letters`); then the whole list is checked again. A ":" as second letter is a drive only with a slash.
+  - **RANDO:** `_is_of_the_palace`: only a palace's own ways out go to its new place.
 
 ## 5. Open decisions (user)
 

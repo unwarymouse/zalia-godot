@@ -143,6 +143,11 @@ func setup_pits(liquid: PackedInt32Array, w: int, h: int) -> void:
 	_light_tick(true)
 
 
+## Barba_init2.gml:1 Boss_init_2, its end: his gates. setup_pits() runs before he is in the room.
+func _ready() -> void:
+	director.hold_gates(self)
+
+
 # ---- dark-room mob material (residue R1 item 6) -----------------------------
 ## GM dims EVERY GOB in dark rooms: GO_add_palidx_set appends the PI_DRK1 set
 ## to each palette index unless GO_pal_qual_lit (state EXPLODE/DROP or the

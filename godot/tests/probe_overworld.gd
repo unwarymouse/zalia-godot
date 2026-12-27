@@ -4367,9 +4367,10 @@ func _sound_player_checks(m: Node) -> void:
 		"_EnemyDeath", "_WalkWater01", "_WalkWater02", "_OpenGUI", "_Secret", "_ItemDrop"]
 	var streams := {}
 	GameAudio.set_pitch(0.5)
+	for t in themes:                      # first all from the disk: on a busy computer the short ones ran out meanwhile
+		streams[GameAudio.resolve_stream(t)] = true
 	for t in themes:
 		GameAudio.play(t, m)
-		streams[GameAudio.resolve_stream(t)] = true
 	var on: Array = GameAudio._all_players().filter(func(p): return p.playing)
 	check(streams.size() > 8 and streams.keys().all(func(s): return on.any(func(p): return p.stream == s)),
 		"snd_ %d sounds at once, none cut off" % streams.size())

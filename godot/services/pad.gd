@@ -8,6 +8,7 @@ extends Node
 
 func _init() -> void:
 	Svc.pad = self
+	AndroidPads.mend()
 
 const R := GameInput.R
 const L := GameInput.L

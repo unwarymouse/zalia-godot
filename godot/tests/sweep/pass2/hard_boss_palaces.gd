@@ -1,14 +1,15 @@
 extends "hard_bosses.gd"
 ## OWN_ERRORS (script errors are checked at the end)
 ## HARD with shuffled bosses: the helpers are enemies of the palace the boss stands in (the user, 2026-12-25). Each of the
-## six arenas in each of the five other palaces, with the row the shuffle writes for it (rando_gen.gd, randomize_dungeon_boss).
+## six arenas in each of the five other palaces, with the row the shuffle writes for it (rando_gen.gd, randomize_dungeon_boss),
+## in both quests.
 ## After `--`: names of arenas, to run only those; "shuffle" for the file with every shuffle on.
 
 ## palace -> [at the start, at half health]
 const THERE := {
-	1: [["WosuA:2", "WosuA:2"], ["Bot_A:3", "Bot_A:3"]],
-	2: [["Bot_A:3", "Bot_A:3"], ["Bot_A:3", "StalA:12"]],
-	3: [["Myu_A:3", "Myu_A:3"], ["Mau_A:2", "Mau_A:2"]],
+	1: [["StalA01:8", "StalA01:8"], ["IrKnA01:16", "IrKnA01:16"]],
+	2: [["Aneru01:12", "Aneru01:12"], ["StalA:12", "StalA:12"]],
+	3: [["IrKnA01:16", "IrKnA01:16"], ["IrKnA02:24", "IrKnA02:24"]],
 	4: [["Myu_A:3", "Myu_A:3"], ["WizaA:1", "WizaA:1"]],
 	5: [["Aneru01:12", "Aneru01:12"], ["Myu_A:3", "Myu_A:3"]],
 	6: [["StalA:12", "StalA:12"], ["WizaA:1", "WizaA:1"]],
@@ -27,11 +28,11 @@ func expected(room: String, palace: int) -> Array:
 	return THERE[palace]
 
 
-func moved(room: String, palace: int) -> void:
-	var tag := "%s in palace %d" % [room, palace]
+func moved(room: String, palace: int, quest: int) -> void:
+	var tag := "%s in palace %d%s" % [room, palace, ", second quest" if quest == 2 else ""]
 	var want := expected(room, palace)
 	RandoData.overlay = {room + "_Dungeon_Num": palace, room + "_Dungeon_Area": "_Palc%s_" % "ABCDEF"[palace - 1]}
-	var b := await fight(room)
+	var b := await fight(room, quest)
 	if not eq("HARD", tag + ": the fight begins", b != null, true):
 		return
 	eq("HARD", tag + ": the palace", Player.current_dungeon, palace)
@@ -114,10 +115,16 @@ func run() -> void:
 	Player.xp_next = 9999
 	HardMode.forced = 1
 	var a := OS.get_cmdline_user_args()
-	for room in ARENAS.keys().filter(func(r: String) -> bool: return a.is_empty() or r in a):
-		for palace in THERE:
-			if palace != ARENAS[room]:
-				await moved(room, palace)
+	for quest in [1, 2]:
+		for room in ARENAS.keys().filter(func(r: String) -> bool: return a.is_empty() or r in a):
+			# Carock's room has another map in the second quest (PalcD_026), with a bridge of blocks that crumble over lava. Where
+			# Link stands on it, it breaks under a helper too, who falls to his death, as he should: "they stay" is not true there.
+			if quest == 2 and room == "_PalcD_D":
+				continue
+			for palace in THERE:
+				if palace != ARENAS[room]:
+					await moved(room, palace, quest)
+	SaveGame.quest_num = 1
 	RandoData.clear()
 	for room in ARENAS:
 		eq("HARD", room + ": not moved without a shuffle", HardBoss.moved_to(room), 0)

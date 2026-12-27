@@ -43,6 +43,7 @@ func run() -> void:
 	await frames(3)
 	eq("V05", "no error of the engine, and nothing left behind by the panels", [errors.all, int(Performance.get_monitor(Performance.OBJECT_ORPHAN_NODE_COUNT)) - orphans], [[], 0])
 	await changed_outside()
+	await let_go()
 	await damaged()
 	await pictures()
 	await colours()
@@ -136,7 +137,7 @@ func field(panel: int, word: String) -> Control:
 	var c: Array = ed._panels[panel]._box.get_children()
 	for i in c.size():
 		if c[i] is Label and c[i].text == word:
-			return c[i + 1]
+			return c[i + 1].get_child(0) if c[i + 1] is HBoxContainer else c[i + 1]    # the list, with a button beside it
 	return null
 
 
@@ -585,6 +586,89 @@ func changed_outside() -> void:
 	await come_back()
 	eq("V03", "a file is taken over while a number is being typed: both count", [p.at(path, ["layers", 0, "data", 12]), RoomBook.rows(p, "_WestA_3")[0].x], [90.0, 64.0])
 	eq("V25", "whether a map is there is known without reading it", [p.there(RoomBook.map_path("WestA_010")), p.there(RoomBook.map_path("WestA_999")), p._now.has(RoomBook.map_path("WestA_010"))], [true, false, false])
+
+
+# ------------------------------------------------------------------ maps that are not kept in memory (ModProject._forget)
+func maps_kept() -> int:
+	return ed.p._now.keys().filter(func(k: String) -> bool: return k.begins_with("res://data/rm_tile_data/")).size()
+
+
+func let_go() -> void:
+	await open_quiet("many")
+	var a := "rm_tile_data/WestA/WestA_003.json"
+	var path := RoomBook.map_path("WestA_003")     # of the room _WestA_3, not changed
+	var mine := RoomBook.map_path("WestA_004")     # changed
+	var maps := {}
+	for r: String in RoomBook.all(ed.p):
+		maps[map_file(r)] = true
+	var others: Array = maps.keys().filter(func(k: String) -> bool: return not k in [path, mine]).slice(0, 160)
+	var walk := func() -> void:
+		for k: String in others:
+			ed.p.data(k)
+	ed.open_room("_WestA_3")
+	ed.p.put(mine, ["layers", 0, "data", 5], 77)
+	walk.call()
+	eq("E6", "160 maps after the other: those that nobody has changed do not all stay in memory", [others.size(), maps_kept() < 110], [160, true])
+	eq("E6", "... and asked for again each is what the program has", others.filter(func(k: String) -> bool:
+		var want = built_in(k)
+		return not (ed.p.data(k) == want and ed.p.own(k) == want and not ed.p.is_mine(k) and ed.p.text_of(k) == "" and ed.p.there(k))), [])
+	eq("E6", "... the changed one is as it was left", [ed.p.at(mine, ["layers", 0, "data", 5]), ed.p.is_mine(mine), ed.p.unsaved()], [77.0, true, true])
+	# steps
+	ed.p.undo()
+	walk.call()
+	eq("E6", "... also when the change was taken back", [ed.p.data(mine) == built_in(mine), ed.p.unsaved()], [true, false])
+	ed.p.redo()
+	walk.call()
+	eq("E6", "... and done again, and saved", [ed.p.save(), on_disk("rm_tile_data/WestA/WestA_004.json", ["layers", 0, "data", 5])], ["", 77.0])
+	# in the middle of a step
+	ed.p.begin("Many")
+	var held: Dictionary = ed.p.data(path)
+	walk.call()
+	ed.p.put(path, ["layers", 0, "data", 5], 66)
+	eq("E6", "in the middle of a step none is let go: what was asked for before is what is written to", [is_same(held, ed.p.data(path)), held.layers[0].data[5]], [true, 66.0])
+	ed.p.commit()
+	ed.p.undo()
+	# drawn in the room that is open, after its map was let go
+	await open_quiet("many2")
+	ed.open_room("_WestA_3")
+	await tab(0)
+	var want: Dictionary = built_in(path)
+	var picker: TilePicker = ed._panels[0]
+	picker._choose_layer(0)
+	ed.view.wall_with = RoomView.Wall.NONE
+	picker._a = Vector2i(2, 1)
+	picker._b = picker._a
+	picker._take()
+	var bank: Array = RoomBook.banks(want).filter(func(b: Array) -> bool: return b[1] == picker.set_name_now())[0]
+	var at := on(Vector2i(6, 12))
+	walk.call()
+	eq("E6", "the map of the room that is open may be let go too", ed.p._now.has(path), false)
+	await click(at)
+	want.layers[0].data[12 * int(want.width) + 6] = float(bank[0] + 18)
+	walk.call()
+	eq("E6", "... drawn in it then: that one tile is another, and it stays", [ed.p.data(path) == want, ed.p.own(path) == built_in(path), ed.p.unsaved()], [true, true, true])
+	ed.save()
+	eq("E6", "... in its file as well", on_disk(a, ["layers"]) == want.layers, true)
+	await open_quiet("many2")
+	ed.p.data(path)
+	walk.call()
+	eq("E6", "opened again: what has a file in the adventure stays", [ed.p.data(path).layers == want.layers, ed.p.is_mine(path)], [true, true])
+	# another program writes a file for a map that was let go
+	await open_quiet("many3")
+	ed.open_room("_WestA_3")
+	await frames(3)
+	walk.call()
+	var gone: bool = not ed.p._now.has(path)
+	want.layers[0].data[6] = 99.0
+	put_file(a, JSON.stringify(want))
+	eq("E6", "another program writes a map that was let go: until that is taken over it is as it was", [gone, ed.p.data(path) == built_in(path), ed.view.map() == built_in(path)], [true, true, true])
+	walk.call()
+	await come_back()
+	eq("E6", "... then it is there, one step for undo, and it is said", [ed.p.data(path).layers == want.layers, ed.view.map().layers == want.layers, ed.p.is_mine(path), ed.p._undo.size(), "WestA_003.json" in ed._status.text, ed.p.unsaved()], [true, true, true, 1, true, false])
+	ed.p.undo()
+	eq("E6", "... which brings back the original", ed.p.data(path) == built_in(path), true)
+	ed.p.redo()
+	eq("E6", "... and the other one again", [ed.p.data(path).layers == want.layers, ed.p.unsaved()], [true, false])
 
 
 func damaged() -> void:

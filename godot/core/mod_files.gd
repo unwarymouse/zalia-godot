@@ -15,6 +15,10 @@ class_name ModFiles
 const DIRS := [["res://data/rm_tile_data/", "rm_tile_data/"], ["res://data/ow_tile_data/", "ow_tile_data/"],
 	["res://data/", "data/"], ["res://assets/", "assets/"]]
 const LOG_NAME := "mod_log.txt"
+## Letters with a sign, by the sign: the Finder of a Mac writes both one after the other. All that AdventureSelect.LIKE has
+const SIGNS := {"\u0300": "AÀEÈIÌOÒUÙ", "\u0301": "AÁCĆEÉIÍNŃOÓRŔSŚUÚYÝZŹ", "\u0302": "AÂEÊIÎOÔUÛ", "\u0303": "AÃNÑOÕ", "\u0304": "AĀEĒIĪOŌUŪ",
+	"\u0306": "AĂGĞ", "\u0307": "EĖIİZŻ", "\u0308": "AÄEËIÏOÖUÜYŸ", "\u030A": "AÅUŮ", "\u030B": "OŐUŰ", "\u030C": "CČDĎEĚLĽNŇRŘSŠTŤZŽ",
+	"\u0326": "SȘTȚ", "\u0327": "CÇGĢLĻNŅSŞTŢ", "\u0328": "AĄEĘIĮUŲ"}
 
 static var roots: PackedStringArray = []
 static var _known := {}        # res:// path -> [its files and their times, the text; "" = the built-in one counts]
@@ -136,6 +140,17 @@ class Fit:
 				wrong.append("%s%d%s" % [way, i, fault])
 		return out
 
+	## ow_exit_table.json: a place is [column, row], that of an exit has the way he faces behind it
+	func places(d: Dictionary) -> void:
+		if d.get("north_palace") is Array and d.north_palace.size() < 2:
+			_take_out(d, "north_palace", "", "has to have 2 numbers")
+		for part: String in ["rooms", "exits"]:
+			var most := 2 if part == "rooms" else 3
+			for k: String in d[part].keys() if d.get(part) is Dictionary else []:
+				var v = d[part][k]
+				if v != null and not (v is Array and v.size() >= most and v.all(func(x: Variant) -> bool: return kind(x) == NUMBER)):
+					_take_out(d[part], k, part + " > ", "has to have %d numbers" % most)
+
 	static func _row_fault(row: Dictionary, list: String) -> String:
 		for k: String in FIELDS[list]:
 			var v = row.get(k)
@@ -149,8 +164,9 @@ class Fit:
 		return ""
 
 
-static func boot() -> void:
-	var w := ModInfo.wanted(OS.get_cmdline_args() + OS.get_cmdline_user_args())
+static func boot(args := OS.get_cmdline_args() + OS.get_cmdline_user_args()) -> void:
+	var w := ModInfo.wanted(args)
+	ModInfo.take_choice(w, args)
 	var r := ModInfo.take(w)
 	if not OS.has_feature("editor"):
 		var here := ModInfo.beside()
@@ -195,7 +211,7 @@ static func _find_assets(dir: String, res: String) -> void:
 		return
 	for f in DirAccess.get_files_at(dir):
 		if f.get_extension().to_lower() in ModLoader.TYPES:
-			_assets[res.path_join(f).to_lower()] = dir.path_join(f)
+			_assets[_key(res.path_join(f))] = dir.path_join(f)
 	for d in DirAccess.get_directories_at(dir):
 		_find_assets(dir.path_join(d), res.path_join(d))
 
@@ -209,6 +225,10 @@ static func _files(path: String) -> PackedStringArray:
 				var f := root.path_join(d[1] + path.trim_prefix(d[0]))
 				if FileAccess.file_exists(f):
 					out.append(f)
+				elif not ModInfo.names.is_empty() and joined(path) != path:      # as it is after a zip
+					f = root.path_join(d[1] + joined(path).trim_prefix(d[0]))
+					if FileAccess.file_exists(f):
+						out.append(f)
 			break
 	return out
 
@@ -219,22 +239,39 @@ static func outside(path: String) -> String:
 	return f[-1] if not f.is_empty() else ""
 
 
+## A letter and a sign of its own behind it become the one letter that they are, as everybody else writes it.
+static func joined(t: String) -> String:
+	for sign: String in SIGNS:
+		if sign in t:
+			var pairs: String = SIGNS[sign]
+			for i in range(0, pairs.length(), 2):
+				t = t.replace(pairs[i] + sign, pairs[i + 1])
+				if pairs[i + 1] != "İ":        # its small letter is the one that has a dot anyway
+					t = t.replace(pairs[i].to_lower() + sign, pairs[i + 1].to_lower())
+	return t
+
+
+## A map or a table can write a name in one way and the disk in the other: they meet here.
+static func _key(path: String) -> String:
+	return joined(path).to_lower()
+
+
 static func asset(path: String) -> String:
-	return _assets.get(path.to_lower(), "")
+	return _assets.get(_key(path), "") if not _assets.is_empty() else ""
 
 
 ## A damaged picture or sound: from now on the built-in one
 static func drop_asset(path: String) -> void:
 	say("%s is damaged, the built-in one is used" % asset(path))
-	_assets.erase(path.to_lower())
+	_assets.erase(_key(path))
 
 
-## The names, without .png, of the pictures next to the program for this folder of res://assets
+## The names, without .png, of the pictures next to the program for this folder of res://assets, as the maps have them (_over)
 static func pictures_in(folder: String) -> PackedStringArray:
 	var out: PackedStringArray = []
 	for p: String in _assets:
-		if p.get_base_dir() == folder.to_lower() and p.ends_with(".png"):
-			out.append(_assets[p].get_file().get_basename())
+		if p.get_base_dir() == _key(folder) and p.ends_with(".png"):
+			out.append(joined(_assets[p].get_file().get_basename()))
 	return out
 
 
@@ -306,12 +343,15 @@ static func _over(path: String, f: String, so_far: String, own: String) -> Strin
 			return _refuse(f, fault, so_far)
 		if b != null and _bare(d) == _bare(b):
 			return so_far
+		t = joined(t)                          # its tilesets, as pictures_in has them
 	elif d is Dictionary and s != null:
 		if b != null:
 			d = changes(d, b)
 			var fit := Fit.new(b)
 			if path == "res://data/spawns.json":
 				fit.rooms(d, s)
+			if path == "res://data/ow_exit_table.json":
+				fit.places(d)
 			fit.table(d)
 			if not fit.wrong.is_empty():
 				refused[f] = "; ".join(fit.wrong.slice(0, 5)) + ("; and %d more" % (fit.wrong.size() - 5) if fit.wrong.size() > 5 else "")
@@ -375,7 +415,28 @@ static func map_fault(d) -> String:
 		# max() is null as soon as two entries cannot be compared: much quicker than a look at each of them
 		if l.get("type") == "tilelayer" and not l.data.is_empty() and Fit.kind(l.data.max()) != "a number":
 			return "layer '%s': there is something else than numbers in data" % l.get("name", "")
+		if l.get("type") == "objectgroup" and not (l.get("objects") is Array and l.objects.all(_is_thing)):
+			return "layer '%s': its list of objects is missing or damaged" % l.get("name", "")
 	return ""
+
+
+## The fields that the game reads of a thing on the overworld (scripts/ow_map_tables.gd _object)
+const THING_FIELDS := ["_RmName", "_AccessRm", "_AccessOw", "_Open", "_CutScene", "_Info", "_Raft", "_Solid"]
+
+
+## Is this an object as Tiled writes it? The fields of the game are words, numbers, yes or no. What somebody has added of
+## his own may be anything.
+static func _is_thing(o: Variant) -> bool:
+	if not (o is Dictionary and o.has("x") and o.has("y") and o.get("properties", []) is Array):
+		return false
+	for k in ["x", "y", "width", "height", "gid"]:
+		if o.has(k) and Fit.kind(o[k]) != "a number":
+			return false
+	var good := func(q: Variant) -> bool:
+		if not (q is Dictionary and q.get("name") is String and q.has("value")):
+			return false
+		return not q.name in THING_FIELDS or Fit.kind(q.value) in [Fit.WORD, Fit.NUMBER, Fit.KINDS[TYPE_BOOL]]
+	return o.get("properties", []).all(good)
 
 
 ## A table from outside with everything it does not have from the built-in one, table in table. A list counts

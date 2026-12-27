@@ -1,6 +1,7 @@
 class_name EditorMenu
 extends MenuBar
-## The menus at the top. The keys written in them are the ones of Editor._unhandled_key_input and RoomView.key.
+## The menus at the top. The keys written in them are the ones of Editor._unhandled_key_input and RoomView.key: written
+## here, a key does nothing by itself.
 
 var ed: Editor
 var menus := {}                                # title -> its PopupMenu
@@ -19,29 +20,28 @@ func _init(editor: Editor) -> void:
 		[],
 		["Open the folder of this adventure", func() -> void: OS.shell_open(ed.p.folder)],
 		["Look for new tile pictures", ed.new_pictures],
-		["Look for problems", ed.problems],
-		[],
-		["Quit", ed.quit]])
+		["Look for problems", ed.problems]])       # Quit: Editor._build
+	var none := {"off": func() -> bool: return ed.view_now() == null}
 	_menu("Edit", [
 		["Undo", ed.undo, "Ctrl+Z", {"off": func() -> bool: return not ed.p.can_undo()}],
 		["Redo", ed.redo, "Ctrl+Y", {"off": func() -> bool: return not ed.p.can_redo()}],
 		[],
-		["Cut", _key.bind(KEY_X, true), "Ctrl+X", {"off": ed.values_open}],
-		["Copy", _key.bind(KEY_C, true), "Ctrl+C", {"off": ed.values_open}],
-		["Paste", _key.bind(KEY_V, true), "Ctrl+V", {"off": ed.values_open}],
-		["Delete", _key.bind(KEY_DELETE, false), "Del", {"off": ed.values_open}],
-		["Select everything", _key.bind(KEY_A, true), "Ctrl+A", {"off": ed.values_open}]])
+		["Cut", _key.bind(KEY_X, true), "Ctrl+X", none],
+		["Copy", _key.bind(KEY_C, true), "Ctrl+C", none],
+		["Paste", _key.bind(KEY_V, true), "Ctrl+V", none],
+		["Delete", _key.bind(KEY_DELETE, false), "Del", none],
+		["Select everything", _key.bind(KEY_A, true), "Ctrl+A", none]])
 	var shown := func(what: String) -> Callable: return func() -> void: ed.show_what(what, not view.get(what))
-	var is_on := func(what: String) -> Dictionary: return {"on": func() -> bool: return view.get(what)}
+	var is_on := func(what: String) -> Dictionary: return {"on": func() -> bool: return view.get(what), "off": none.off}
 	_menu("View", [
 		["Walls", shown.call("show_walls"), "", is_on.call("show_walls")],
 		["Grid", shown.call("show_grid"), "", is_on.call("show_grid")],
 		["Entities", shown.call("show_things"), "", is_on.call("show_things")],
 		["Size of the screen", shown.call("show_view"), "", is_on.call("show_view")],
 		[],
-		["Larger", func() -> void: view.zoom_step(1)],
-		["Smaller", func() -> void: view.zoom_step(-1)],
-		["The whole room", view.fit]])
+		["Larger", func() -> void: ed.view_now().zoom_step(1), "", none],
+		["Smaller", func() -> void: ed.view_now().zoom_step(-1), "", none],
+		["All of it", func() -> void: ed.view_now().fit(), "", none]])
 	_menu("Room", [
 		["New room...", ed._ask_room],
 		["Copy this room", func() -> void: ed.make_room(RoomBook.area_of(view.room), view.room, true, Vector2i.ZERO)],
@@ -73,6 +73,18 @@ func _menu(title: String, list: Array) -> void:
 	var m := PopupMenu.new()
 	m.name = title
 	_do[title] = []
+	m.index_pressed.connect(func(i: int) -> void:
+		ed._commit_line()
+		_do[title][i].call())
+	m.about_to_popup.connect(refresh)
+	menus[title] = m
+	add_child(m)
+	add(title, list)
+
+
+## More entries at the end of a menu, `list` as for _menu
+func add(title: String, list: Array) -> void:
+	var m: PopupMenu = menus[title]
 	for e: Array in list:
 		if e.is_empty():
 			m.add_separator()
@@ -89,12 +101,6 @@ func _menu(title: String, list: Array) -> void:
 			for k: String in e[3]:
 				_state.append([m, i, k, e[3][k]])
 		_do[title].append(e[1])
-	m.index_pressed.connect(func(i: int) -> void:
-		ed._commit_line()
-		_do[title][i].call())
-	m.about_to_popup.connect(refresh)
-	menus[title] = m
-	add_child(m)
 
 
 static func _accelerator(key: String) -> Key:
@@ -120,4 +126,4 @@ func _key(k: Key, ctrl: bool) -> void:
 	ev.ctrl_pressed = ctrl and not OS.has_feature("macos")
 	ev.meta_pressed = ctrl and OS.has_feature("macos")
 	ev.pressed = true
-	ed.view.key(ev)
+	ed.view_now().key(ev)

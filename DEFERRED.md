@@ -1886,7 +1886,13 @@ folders; tables, pictures and sounds are an addition of the port. Not done:
 ## Mods folder and editor (2026-12-24)
 Decided by the user: inside `ZALiA.exe`, entities placed and their values edited, rooms changed and created, in three stages
 (`PORT_HANDOFF.md` 4p). An addition of the port; the original has neither. Not done:
-- [ ] **Overworld view (stage 2); texts, pictures and sounds, encounters (stage 3).** By hand until then (`docs/MODDING.txt`).
+- [ ] **Pictures and sounds.** By hand until then (`docs/MODDING.txt`). Texts: SHIPPED 2026-12-26, menu "Values". Overworld and
+  encounters: SHIPPED 2026-12-26, menu "Room", "Overworld".
+- [ ] **Overworld page: areas for encounters cannot be added or taken away,** only moved and resized. Boulders, docks and the River Devil
+  can only be moved. By hand in Tiled (`docs/MODDING.txt`, THE OVERWORLD BY HAND). The pit of the boulder circle and boulder 1 do not go
+  along with each other; the page says so at both.
+- [ ] **A missing number among the encounter areas** (`AREA_WestA_01` and `_03` without `_02`, only possible in Tiled): GM stops looking at
+  the gap (`Overworld_enc_inst_update.gml:175-195`), the port goes on. Restore: when a map needs it.
 - [x] ~~Values of enemies, Link and items~~ SHIPPED 2026-12-25: menu "Values", `data/balance.json`.
 - [ ] **Speed can be changed for four kinds only** (LowdA, MegmA, Stallakk, WosuA; Wheep only hovers). The others have several speeds as constants in
   their scripts, often part of their patterns. Restore: kind by kind, when somebody wants one.
@@ -1894,13 +1900,27 @@ Decided by the user: inside `ZALiA.exe`, entities placed and their values edited
 - **The numbers count for all areas.** The original has some enemies stronger in the Great Palace and the east; an adventure's number
   replaces all of them.
 - **Enemies that set their colour in init2 keep it** (Bubble, Blaze, Blooby, BoBoA, Boggnipp, Snaraa, fiery Moa; user, 2026-12-25).
-- [x] ~~Smasher traps cannot be dragged~~ DONE 2026-12-25 (delta sweep V18). The place that sets one off is still not drawn, and Blooby and
-  Eyenocc do not take along the places they keep in their extras.
+- [x] ~~Smasher traps cannot be dragged~~ DONE 2026-12-25 (delta sweep V18). The place that sets one off is drawn and chosen with a click
+  since 2026-12-26. Blooby and Eyenocc do not take along the places they keep in their extras.
 - [ ] **Tiled finds no tiles of pictures that only the adventure has:** the folder `tiled/` holds the program's own. Restore: the editor
   writes a `.tsx` for each PNG in `assets/tilesets` of the adventure.
 - [ ] **The X of the window while a list to choose from is open** gives an engine line in the log ("exclusive"); the question comes all the same.
-- [ ] **Hidden things of the original that need a partner** (challenges, switches with numbered blocks) can be placed, but the editor does
-  not explain which number belongs to which. Restore: with stage 3, or when somebody builds such a room.
+- [x] ~~Hidden things of the original that need a partner are not explained~~ SHIPPED 2026-12-26 (`editor/partners.gd`).
+- [ ] **The editor's map does not show the way from `_MazIs_BB` to `_MazIs_BC`** by its doors in the right order (`exit_sequence`); "Look for
+  problems" counts it. The only room of the original like that. Restore: a line of its own in `RoomMap.lines`.
+- [ ] **A block that is brought back always falls in the columns 23 and 24** (`PushableRefresher_update.gml`: XL 184). The editor says so
+  when the room is closed there. Restore: a column of its own in the row, as an addition for adventures.
+- **Jump reach knows no lifts, moving platforms, fairy or pushes by enemies,** and tries falls over an edge at full speed only. Beside
+  platforms a place can be one row off (5 of 2646 in the reviewer's runs).
+- **"Look for problems" is not a proof.** Keys are counted for a whole palace, not in the order in which they are found. Places where Link
+  may get stuck are looked for in changed rooms without lifts and moving things only, with the spell JUMP; `_MazIs_FB` of the original
+  gives an alarm too, and what the original's room gives is left out.
+- **Texts:** single parts cannot be added or taken away (copy a text that has them), nor can `A_skip` be changed on the page. The words of
+  the stone tablets and the hint to the circle of boulders are made by the program.
+- **Walls that come with the ground:** ground that is not in `tile_walls.json` keeps its wall when it is drawn over, and a copy made with
+  "nothing, only the picture" brings no wall when it is put down later. Five plain colour tiles of `ts_solid_color_1a_8x8` count as walls.
+- **A piece can lose a layer in another room** (389 of 3000 tried) where no fitting one is free; the line at the bottom says so.
+- **Packing gets slow with very many files** (1000: 2 s, 5000: 47 s), because every file is read back and compared.
 - **No new kinds of enemies with behaviour of their own**, and the scenes that stand in the program for some rooms (Zelda asleep, the
   ending, the stone heads) stay with those rooms. The editor says so in the tab Room.
 - **The randomizer is not meant for new adventures.** It needs the original's rooms, towns and palaces.
@@ -1917,8 +1937,10 @@ An addition of the port, ordered by the user (`PORT_HANDOFF.md` 4r). Known limit
   Bot and the giant Bubble, which split instead. A `MoblB` dashes only until Link has touched or struck it: its script never counts the
   pushback down (`Grunt_update.gml`), and a dash waits for that. A Gellzem that is brought dies after 22 frames, because it comes stunned.
 - **Shadow Link with 10 points of health or less** (one number in an adventure): his steps come by themselves, without a blow between.
-- [ ] **The second quest's drop source over Helmethead never comes** (`boss_helmethead.gd:128`: `_make_regular_enemy("SpDrA")` gives null; sources
-  are made in `_populate_spawns` only). Older than Hard mode, found in delta sweep 2. Restore: make the source as `_populate_spawns` does.
-- [ ] **`"lit": "yes"`** (a word) in a torch's row of an adventure is a script error (`main.gd`, the TorchA branch), and the rest of the room
-  is not made. Restore: take only true and false.
+- **Helmethead as a guest in Shadow Link's fight** (Hard, second quest) brings no drop source, which his own fight has there: nobody ordered it.
+- **In rooms with an item** GM makes the item first (`go_spawn_priorities.gml:11-57`), the port in the order of the rows. Nothing reads the
+  place of an item in `dl_gob2`.
+- [ ] **An item Link has by another way than this room** (start items of an adventure, "With all items", the same item in two rooms) is laid out
+  again; GM asks `item_acquired` (`go_spawn_priorities.gml:45`). In the original's own game both say the same.
+- [ ] **RANDO with shuffled bosses:** the boss's own door always leads to the palace's tile, also where an adventure has led it elsewhere (read only).
 - **A real fairy at a guard's door** is written but not tested: the setting shipped makes her a cucco.

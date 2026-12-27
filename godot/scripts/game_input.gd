@@ -72,9 +72,16 @@ const PAD_LT := 100
 const PAD_RT := 101
 
 ## The one pad that is read, -1 = none: the first to come while there is none. When it goes,
-## a pad that was there already does not take over (Input_System.gml:7-11, 40-47).
+## a pad that was there already does not take over by itself (Input_System.gml:7-11, 40-47), only by take_over().
 static var gamepad_slot := -1
 static var _pads: Array = []
+
+
+static var force_pads: Array = []              # test hook: these count as connected
+
+
+static func pads() -> Array:
+	return force_pads if not force_pads.is_empty() else Input.get_connected_joypads()
 
 
 ## `now`: the pads connected at this moment.
@@ -87,14 +94,80 @@ static func update_gamepad_slot(now: Array) -> void:
 	_pads = now
 
 
+## The port's own (user, 2026-12-25): a pad on which a button is pressed takes over if nothing is held on the one that is
+## read. The original stays with the first, and an adapter with two sockets shows an empty one as a pad of its own.
+static func take_over(now: Array) -> void:
+	if _pressed_lately(gamepad_slot):
+		return
+	for dev in now:
+		if dev != gamepad_slot and _pressed_lately(dev):
+			gamepad_slot = dev
+			return
+
+
+## A button counts there for two seconds after it went down, and not at all if the first look at its pad found it down:
+## the switch of a throttle, or a button that is stuck, stays down for good and must not keep the pad in the hands out.
+const PRESS_COUNTS := 120                      # looks, one a frame
+static var _looks := 0
+static var _down_since := {}                   # pad -> {button: the look that found it down}
+
+
+static func _look(now: Array) -> void:
+	_looks += 1
+	for dev in now:
+		var was: Dictionary = _down_since.get(dev, {})
+		var first := _looks if _down_since.has(dev) else _looks - PRESS_COUNTS
+		var down := {}
+		for b in BUTTONS:
+			if Input.is_joy_button_pressed(dev, b):
+				down[b] = was.get(b, first)
+		_down_since[dev] = down
+
+
+static func _pressed_lately(dev: int) -> bool:
+	return _down_since.get(dev, {}).values().any(func(since: int) -> bool: return _looks - since < PRESS_COUNTS)
+
+
+## Buttons only: the triggers of some pads never come to rest.
+static func _any_button(dev: int) -> bool:
+	return dev >= 0 and range(BUTTONS).any(func(b: int) -> bool: return Input.is_joy_button_pressed(dev, b))
+
+
+## The row CONTROLLER SLOT: this pad is read as long as it is there, whatever is pressed on others; -1 = AUTO
+static var slot_wanted := -1
+## On the page EDIT CONTROLS all pads steer: who chooses a slot must not lose the pad in their hands.
+static var every_pad := false
+
+
+static func choose_pad(now: Array) -> void:
+	update_gamepad_slot(now)
+	_look(now)
+	if slot_wanted in now:
+		gamepad_slot = slot_wanted
+	else:
+		take_over(now)
+
+
+## The pads on which a button is held, for AUTODETECT
+static func pads_pressed(now: Array) -> Array:
+	return now.filter(_any_button)
+
+
 static func pad_down(btn: int) -> bool:
-	update_gamepad_slot(Input.get_connected_joypads())
-	if gamepad_slot == -1:                     # Input_update1.gml: all GP_ values stay 0
+	var now := pads()
+	update_gamepad_slot(now)
+	if every_pad:
+		return now.any(pad_held.bind(btn))
+	return pad_held(gamepad_slot, btn)
+
+
+static func pad_held(dev: int, btn: int) -> bool:
+	if dev == -1:                              # Input_update1.gml: all GP_ values stay 0
 		return false
 	if btn == PAD_LT or btn == PAD_RT:
 		var ax := JOY_AXIS_TRIGGER_LEFT if btn == PAD_LT else JOY_AXIS_TRIGGER_RIGHT
-		return Input.get_joy_axis(gamepad_slot, ax) > 0.1
-	return Input.is_joy_button_pressed(gamepad_slot, btn)
+		return Input.get_joy_axis(dev, ax) > 0.1
+	return Input.is_joy_button_pressed(dev, btn)
 
 
 ## Input.GP_Other<n>_held
@@ -125,6 +198,16 @@ const GP_NAMES := {
 	JOY_BUTTON_LEFT_SHOULDER: "BUMP LEFT", JOY_BUTTON_RIGHT_SHOULDER: "BUMP RIGHT",
 	PAD_LT: "TRIG LEFT", PAD_RT: "TRIG RIGHT",
 }
+## A pad that the engine does not know sends its buttons by number, and some of them have no name above.
+const BUTTONS := 32
+
+
+static func gp_buttons() -> Array:
+	return GP_NAMES.keys() + range(BUTTONS).filter(func(b: int) -> bool: return not GP_NAMES.has(b))
+
+
+static func gp_name(btn: int) -> String:
+	return GP_NAMES.get(btn, "BUTTON %d" % (btn + 1))
 
 
 ## Input_update2a.gml:9-16. The keyboard cannot be remapped.
@@ -188,6 +271,7 @@ static func cursor_h() -> int:
 
 
 static func poll() -> void:
+	choose_pad(pads())
 	held_prev = held
 	_poll_pause()
 	_poll_magic()
@@ -248,6 +332,7 @@ static func gp_bind(slot: String, btn: int) -> bool:
 
 static func gp_set_defaults() -> void:
 	gp = GP_DEFAULTS.duplicate()
+	slot_wanted = -1
 
 
 ## Prefs plumbing (`_Input_Preferences`, save_game_pref.gml:31).

@@ -10,6 +10,12 @@ var G := {
 	"_PalcD_10": [BossRebonack, 12, 4, 200, "ItmA3", 9, 712, 5, 0, 712, 16],
 	"_PalcE_1A": [BossCarock, 8, 3, 250, "ItmA4", 8, 288, 4, 320, 576, 992],
 }
+## Who stands with him, [kind, version, x, y, health]: the user's order after playing, 2026-12-25
+const WITH := {
+	"_PalcA_8": [["StalA", 1, 560, 88, 8], ["IrKnA", 1, 800, 184, 16]],
+	"_PalcB_6": [["StalA", 2, 560, 80, 12], ["StalA", 2, 800, 80, 12]],
+	"_PalcC_12": [["IrKnA", 1, 608, 176, 16], ["IrKnA", 1, 816, 176, 16]],
+}
 const BIT := {"ItmA0": 1, "ItmA1": 2, "ItmA2": 4, "ItmA3": 8, "ItmA4": 16}
 const MAGIC_KEY := 0x400000
 
@@ -39,6 +45,7 @@ func item(o: String) -> ItemPickup:
 	return one(func(n: Node) -> bool: return n is ItemPickup and n.obj_name == o)
 
 
+const MATE := 801                   # the rows of those who stand with a guard
 const EXTRA := 900                  # the rows of HardExtras: a room without its guard gets more enemies as every room
 var added := 0                      # so many of them the last there() saw
 
@@ -89,13 +96,33 @@ func fresh() -> void:
 	Player.debug_invincible = false
 
 
-func into(room: String) -> void:
+## Most parts look at the guard, his door and his item: `alone` sends those with him away. They have a part of their own.
+func into(room: String, alone := true, way := "") -> void:
 	Player.xp_next = 9000                          # no level-up menu in between
 	Player.HP_MAX = 255                            # he lives through a blow of 96
 	Player.hp = Player.HP_MAX
-	enter(main, room, "", true)
+	enter(main, room, way, true)
 	settle(main)
+	if alone:
+		send_away()
 	await process_frame
+
+
+func is_mate(i: int) -> bool:
+	return i >= MATE and i < EXTRA
+
+
+func mates() -> Array:
+	return in_group("enemies").filter(func(n: Node) -> bool: return n is GameObj and is_mate(n.spawn_idx) and n.dstate == GameObj.DState.NORMAL)
+
+
+func send_away() -> void:
+	main._prxm_pending.assign(main._prxm_pending.filter(func(e: Dictionary) -> bool: return not is_mate(int(e.get("pi", 0)))))
+	for k in main._prxm_alive.keys():
+		var n: Variant = main._prxm_alive[k][1]
+		if is_instance_valid(n) and is_mate(n.spawn_idx):
+			main._prxm_alive.erase(k)
+			n.free()
 
 
 ## What the room has, [kind, version, x, y], waiting ones too
@@ -182,6 +209,7 @@ func run() -> void:
 		note("---------------- " + room)
 		await normal(room)
 		await stands_there(room)
+		await with_him(room)
 		await locked(room)
 		await fight(room)
 		await afterwards(room)
@@ -223,7 +251,10 @@ func stands_there(room: String) -> void:
 		enter(main, room, x.name, true)
 		var far := absi(guard().xl - main.player.xl)
 		eq("GUARD", "%s: by %s he comes in at least 128 px from the guard" % [room, x.name], far >= 128 + 16, true)
+		for r: Array in WITH.get(room, []):
+			eq("WITH", "%s: by %s he comes in at least 128 px from %s at %d" % [room, x.name, r[0], r[2]], absi(r[2] - main.player.xl) >= 128 + 16, true)
 		settle(main)
+		send_away()
 		await process_frame
 	g = guard()
 	var x0 := g.xl
@@ -231,6 +262,51 @@ func stands_there(room: String) -> void:
 	await play(400, Callable(), func() -> void: moved[0] = maxi(moved[0], absi(g.xl - x0)))
 	eq("GUARD", room + ": he moves; no pin, Link is free, the room's music", [moved[0] > 8, main._vlb_x, main.player.pc_lock, main._music_theme, in_group("gates").size()],
 		[true, -1, false, main._room_theme(), 0])
+
+
+## Those who stand with him: ordinary enemies. They have nothing to do with the door.
+func with_him(room: String) -> void:
+	var w: Array = G[room]
+	fresh()
+	# from the side of the way to his item; past those at the other door of palace 3 the view would be put, not walk
+	var way: Array = main.spawn_db.rooms[room].exits.filter(func(x: Dictionary) -> bool: return absi(int(x.spawn_x) * 8 - w[10]) < 32)
+	await into(room, false, str(way[0].name) if not way.is_empty() else "")
+	var want: Array = WITH.get(room, []).map(func(r: Array) -> Array: return r.slice(0, 4))
+	want.sort()
+	eq("WITH", room + ": who stands with him", there().filter(func(r: Array) -> bool: return r[0] in ["StalA", "IrKnA"]), want)
+	if want.is_empty():
+		return
+	put(660, 150)                       # the view over all of the chamber
+	var left := [9999]
+	var right := [0]
+	await play(900, func(i: int) -> int: return [GameInput.R, GameInput.L][(i / 60) & 1], func() -> void:
+		for e in mates():
+			left[0] = mini(left[0], e.xl)
+			right[0] = maxi(right[0], e.xl + 16))
+	var health: Array = WITH[room].map(func(r: Array) -> Array: return ["%s%02d" % [r[0], r[1]], r[4]])
+	var there_ := mates().map(func(e: GameObj) -> Array: return [e.combat_objver, e.max_hp])
+	health.sort()
+	there_.sort()
+	eq("WITH", room + ": both are there, with the health of their kind", there_, health)
+	eq("WITH", room + ": on their feet, in the chamber", [mates().all(func(e: GameObj) -> bool: return e.yt + 32 == ItemGuard.ROOMS[room].floor or e.vspd != 0), left[0] >= w[8], right[0] <= w[9] + 64], [true, true, true])
+	note("%s: those with him were at x %d..%d" % [room, left[0], right[0]])
+	var one_: GameObj = mates()[0]
+	Player.xp = 0
+	Player.xp_pending = 0
+	var due := (one_.xp_award + 1) >> 1
+	one_._drop_type = ""
+	GameObj.kill_count1 = 0
+	GameObj.kill_count2 = 0
+	one_.damage_gob(255, null, one_.xl)
+	one_.die_start()
+	await play(200)
+	eq("WITH", room + ": killed, it pays half; the guard still holds the door", [mates().size(), Player.xp + Player.xp_pending, holds(room)], [1, due, true])
+	var g := guard()
+	g.damage_gob(255, null, g.xl)
+	if g.dstate == GameObj.DState.NORMAL:
+		g.die_start()
+	await play(200)
+	eq("WITH", room + ": he is dead, the door is free, though one of them lives", [guard(), holds(room), mates().size()], [null, false, 1])
 
 
 ## Keys, the all-key and hands: nothing helps
@@ -551,6 +627,8 @@ func shuffled() -> void:
 	var rows := rows_of(main, "_PalcB_6")
 	var guarded := func() -> bool: return ItemGuard.change_rows(main, rows).any(func(r: Dictionary) -> bool: return r.has("guard"))
 	eq("SHUFFLE", "his room with its own scene: a guard", guarded.call(), true)
+	var counted := rows + [{"obj": "PushableRefresher", "ver": 1, "x": 0, "y": 0, "trigger": "PRIO", "target_i": 1}]
+	eq("GUARD", "what counts the rows of the room keeps them all: no guard", ItemGuard.change_rows(main, counted), counted)
 	SaveGame.file_settings["_Randomize_Scene"] = 1
 	RandoData.overlay = {"_SceneRando_Scene_Randomized_PalcB_6": "_PalcA_8"}
 	eq("SHUFFLE", "another scene in his room: no guard", [RandoData.scene_swap("_PalcB_6"), guarded.call()], ["_PalcA_8", false])

@@ -7,18 +7,32 @@ extends Control
 ##   TilePicker, EntityPanel, DoorPanel, RoomPanel, ModPanel: the tabs at the right
 ##   EditorMenu   the menus at the top                 ValuesPage  numbers of the game, in place of the room
 ##   VariantBook  the variants of enemies              VariantsPage  the page for them, one of ValuesPage
+##   more/        parts in files of their own (MORE). They hook in with EditorMenu.add, add_page, trial_args,
+##                RoomView.overlays and RoomView.pick.
 
 const FIRST_ROOM := "_WestA_00"
 const MINE := Color(0.55, 1, 0.6)              # what the mod has otherwise than the original
+const IN_USE := &"InUse"                       # a button of several of which one is chosen (choice): blue then
+const ALL_ITEMS := 65535                       # "With all items" at the top
 const PLAIN := Color()                         # for a list: the usual colour
+## editor/more/<name>.gd, a RefCounted with _init(editor: Editor). One whose file is not there is left out.
+## _init runs before a room is open: view.room is "".
+## Entries for the menu File have to be added in _init, or they land below Quit.
+## Who listens to p.changed is called before the view has read the change: its _walls and pictures are still the old ones.
+const MORE := ["reach", "pieces", "pack", "trial", "map", "texts", "partners", "overworld"]
 
 var p: ModProject
 var view: RoomView
 var chooser := EditorChooser.new()
-var connecting := ""                           # the door whose other side is looked for
+var connecting := "":                          # the door whose other side is looked for
+	set(v):
+		if v != connecting:
+			_wait = true                       # the tab Doors says it
+		connecting = v
 var _tabs := TabContainer.new()
 var _panels: Array[Control] = []
 var _modes: Array[int] = []
+var _wide := HBoxContainer.new()               # above the list of rooms: what shows more than one room
 var _find := LineEdit.new()
 var _area := OptionButton.new()
 var _mine := CheckBox.new()
@@ -34,8 +48,11 @@ var _then := Callable()
 var _titles := {}
 var menu: EditorMenu
 var values: ValuesPage
+var more := {}                                 # name -> the part, see MORE
+var pages := {}                                # name -> what else can stand in the place of the rooms
+var trial_args: Array[Callable] = []           # each says, as a PackedStringArray, what a start "From here" gets as well
 var _split := HSplitContainer.new()
-var _wait := false                             # what the tab and the values page show is older than the adventure
+var _wait := false                             # what the tab and the open page show is older than the adventure
 var _busy := false                             # they are being built
 var _enter := false                            # the last thing that was pressed was Enter
 var _focused := false                          # the window has the focus again: were files changed meanwhile?
@@ -51,6 +68,11 @@ func _ready() -> void:
 	OS.low_processor_usage_mode = true
 	get_tree().auto_accept_quit = false
 	Engine.max_fps = 60
+	for a in InputMap.get_actions():           # the controller belongs to the game that is tried out, but a window behind it hears it too
+		if str(a).begins_with("ui_"):
+			for e in InputMap.action_get_events(a):
+				if e is InputEventJoypadButton or e is InputEventJoypadMotion:
+					InputMap.action_erase_event(a, e)
 	set_anchors_preset(PRESET_FULL_RECT)
 	theme = _look()
 	var back := ColorRect.new()
@@ -63,8 +85,11 @@ func _ready() -> void:
 		if _then.is_valid():
 			_then.call())
 	_ask.canceled.connect(func() -> void: _then = Callable())
-	if ModInfo.edit_name == "":
+	var fault := _too_deep(ModInfo.edit_name)
+	if ModInfo.edit_name == "" or fault != "":
 		_start_page()
+		if fault != "":
+			say(fault)
 	else:
 		open_mod(ModInfo.edit_name)
 
@@ -77,6 +102,13 @@ static func _look() -> Theme:
 	box.fill(Color(1, 1, 1, 0.55))
 	box.fill_rect(Rect2i(1, 1, 14, 14), Color(0.1, 0.1, 0.12))
 	t.set_icon("unchecked", "CheckBox", ImageTexture.create_from_image(box))
+	# what is in use: the engine makes it only a little darker than the rest
+	t.set_type_variation(IN_USE, "Button")
+	for s: Array in [["pressed", Color(0.16, 0.42, 0.85)], ["hover_pressed", Color(0.17, 0.44, 0.9)]]:
+		var blue := ThemeDB.get_default_theme().get_stylebox("pressed", "Button").duplicate() as StyleBoxFlat
+		blue.bg_color = s[1]
+		t.set_stylebox(s[0], IN_USE, blue)
+		t.set_color("font_%s_color" % s[0], IN_USE, Color.WHITE)
 	return t
 
 
@@ -87,6 +119,14 @@ func button(text: String, then: Callable, tip := "") -> Button:
 	b.tooltip_text = tip
 	b.focus_mode = FOCUS_NONE
 	b.pressed.connect(then)
+	return b
+
+
+## One of several of which one is in use: that one is blue. Whoever makes it says which, with set_pressed_no_signal.
+func choice(text: String, then: Callable, tip := "") -> Button:
+	var b := button(text, then, tip)
+	b.toggle_mode = true
+	b.theme_type_variation = IN_USE
 	return b
 
 
@@ -188,16 +228,28 @@ func _start_page() -> void:
 
 
 func _open_from_start(n: String) -> void:
+	var fault := _too_deep(ModInfo._as_written(n, ModInfo.all()))
+	if fault != "":
+		say(fault)
+		return
 	var page := get_node("Start")
 	_status.get_parent().remove_child(_status)
 	page.queue_free()
 	open_mod(ModInfo._as_written(n, ModInfo.all()))
 
 
+## An adventure that was unpacked into a folder of its own inside of its folder. Opened like that it would be an empty one.
+static func _too_deep(n: String) -> String:
+	var folder := ModInfo.home().path_join(n)
+	var d := "" if n == "" or not DirAccess.dir_exists_absolute(folder) or ModInfo.is_adventure(folder) else ModInfo.one_deeper(folder)
+	return "The adventure lies one folder too deep: put what is in %s into %s." % [n.path_join(d), n] if d != "" else ""
+
+
 # ------------------------------------------------------------------ the editor itself
 func open_mod(n: String) -> void:
 	p = ModProject.new()
 	var fault := p.open(n)
+	RoomView.forget_walls()
 	EntityBook.load_all()
 	ModPanel.forget_tiles()                    # another adventure may have been open
 	view = RoomView.new()
@@ -243,6 +295,7 @@ func _build() -> void:
 	bar.add_child(VSeparator.new())
 	_top.items = CheckBox.new()
 	_top.items.text = "With all items"
+	_top.items.tooltip_text = "For Play from here: Link has 16 items, from the candle to the sword. The others are under Play, What Link has in a test."
 	_top.items.focus_mode = FOCUS_NONE
 	_top.play = button("Play from here", play_here, "F5, then click the place in the room")
 	_top.start = button("Play from the start", play, "F6")
@@ -281,11 +334,27 @@ func _build() -> void:
 	view.follow.connect(follow)
 	view.play_at.connect(_play_at)
 	view.pointed.connect(func(c: Vector2i) -> void: _where.text = "%s   %d, %d   %d %%" % [view.room, c.x, c.y, int(view.zoom * 100)])
+	for n: String in MORE:
+		var file := "res://editor/more/%s.gd" % n
+		if not ResourceLoader.exists(file):
+			continue
+		var part := load(file) as GDScript
+		if part != null and part.can_instantiate():
+			more[n] = part.new(self)
+		else:                                  # the editor works without it, and Quit is still added below
+			push_error("editor: the part %s has a script error and is left out" % n)
+	menu.add("File", [[], ["Quit", quit]])     # the last one, below what the parts have added
+	for e: Array in [["map", "Map", "All rooms of an area with the ways between them (M)"], ["overworld", "Overworld", "The land between the rooms (O)"]]:
+		if pages.has(e[0]):
+			var b := button(e[1], open_page.bind(e[0]), e[2])
+			b.size_flags_horizontal = SIZE_EXPAND_FILL
+			_wide.add_child(b)
 
 
 func _room_list() -> Control:
 	var box := VBoxContainer.new()
 	box.custom_minimum_size.x = 250
+	box.add_child(_wide)
 	_find.placeholder_text = "Search for a room"
 	_find.clear_button_enabled = true
 	_find.text_changed.connect(func(_t: String) -> void: _fill_rooms())
@@ -349,8 +418,13 @@ func _mark(i: int) -> void:
 
 
 func open_room(room: String) -> void:
-	_commit_line()
 	close_values()
+	_to_room(room)
+
+
+## The other room, whatever is in front
+func _to_room(room: String) -> void:
+	_commit_line()
 	if not RoomBook.exists(p, room):
 		say("There is no room %s." % room)
 		return
@@ -369,12 +443,21 @@ func open_room(room: String) -> void:
 
 
 func back() -> void:
+	if _past.any(func(r: String) -> bool: return RoomBook.exists(p, r)):
+		close_values()
+	_room_before()
+
+
+## Also when the open room is no longer there (undo of a new one). A page that is open stays as it is.
+func _room_before() -> void:
 	while not _past.is_empty():
 		var r: String = _past.pop_back()
 		if RoomBook.exists(p, r):
-			open_room(r)
+			_to_room(r)
 			_past.pop_back()
 			break
+	if not RoomBook.exists(p, view.room):
+		_to_room(RoomBook.all(p)[0])
 	refresh_top()
 
 
@@ -382,18 +465,17 @@ func back() -> void:
 func follow(exit_name: String) -> void:
 	var from := RoomBook.find_exit(p, exit_name) if exit_name != "" else []
 	var to = from[1].get("goto") if not from.is_empty() else null
-	if to == null:                             # the way back is not written down everywhere
-		for r in p.data(RoomBook.ROOMS).rooms:
-			for e in RoomBook.exits(p, r):
-				if e.get("goto") == exit_name and exit_name != "":
-					to = e.name
+	if to == null and not from.is_empty():     # the way back is not written down everywhere
+		to = RoomBook.way_back(p, exit_name)
 	var at := RoomBook.find_exit(p, str(to)) if to != null else []
 	if at.is_empty():
-		say("This door leads to the overworld." if to == "OW" else "This door leads nowhere.")
+		var world = pages.get("overworld")
+		if to != "OW" or world == null or not world.show_door(exit_name):
+			say("This door leads to the overworld." if to == "OW" else "This door leads nowhere.")
 		return
 	open_room(at[0])
 	view.sel_exit = at[1].name
-	view.look_at_px(RoomBook.exit_area(at[1]).get_center().clamp(Vector2.ZERO, Vector2(view._size * 8)))
+	view.look_at_px(RoomBook.exit_area(at[1], view._size).get_center().clamp(Vector2.ZERO, Vector2(view._size * 8)))
 	_tabs.current_tab = _modes.find(RoomView.Mode.DOORS)
 	_chosen()
 
@@ -419,7 +501,9 @@ func _chosen() -> void:
 
 func _changed(paths: Array) -> void:
 	if not RoomBook.exists(p, view.room):
-		open_room(RoomBook.all(p)[0])
+		_room_before()
+	if connecting != "" and RoomBook.find_exit(p, connecting).is_empty():
+		connecting = ""                        # its door was taken back
 	view.changed_here(paths)
 	_titles.clear()
 	if RoomBook.ROOMS in paths or _mine.button_pressed:
@@ -431,10 +515,11 @@ func _changed(paths: Array) -> void:
 		_refresh()
 
 
-## A button of the mouse is held, or a list of the tab or of the values page is open: to build them anew now would take
+## A button of the mouse is held, or a list of the tab or of the open page is open: to build them anew now would take
 ## away what is just being used. _process does it as soon as that is over.
 func _in_use() -> bool:
-	return Input.get_mouse_button_mask() != 0 or _has_open(_panels[_tabs.current_tab]) or values.visible and _has_open(values)
+	var page := page_now()
+	return Input.get_mouse_button_mask() != 0 or _has_open(_panels[_tabs.current_tab]) or page != null and _has_open(page)
 
 
 static func _has_open(c: Node) -> bool:
@@ -444,8 +529,8 @@ static func _has_open(c: Node) -> bool:
 	return false
 
 
-## The tab that is open and the values page as the adventure is now. A field with the focus that is built anew has it
-## again afterwards.
+## The tab and the page that are open as the adventure is now. A field with the focus that is built anew has it again
+## afterwards.
 func _refresh() -> void:
 	if _busy:                                  # a text that counts because its field is taken away
 		return
@@ -454,12 +539,13 @@ func _refresh() -> void:
 	var f := get_viewport().gui_get_focus_owner()
 	var part: Control = null
 	var at := -1
-	for c: Control in [_panels[_tabs.current_tab], values]:
-		if f is LineEdit and c.is_ancestor_of(f):
+	var page := page_now()
+	for c: Control in [_panels[_tabs.current_tab]] + ([page] if page != null else []):
+		if (f is LineEdit or f is TextEdit) and c.is_ancestor_of(f):
 			part = c
 			at = _fields(c).find(f)
-	if values.visible:
-		values.refresh()
+	if page != null:
+		page.refresh()
 	# The tab before as well: the number that was typed there last may count only now, and a tab that does not know of
 	# it goes on showing it after it was taken back.
 	if _tabs.get_previous_tab() >= 0:
@@ -469,7 +555,7 @@ func _refresh() -> void:
 		var now := _fields(part)
 		if at < now.size():
 			now[at].grab_focus()
-			if _enter:                         # done with typing: Ctrl+Z is for the adventure, not for this text
+			if _enter and now[at] is LineEdit: # done with typing: Ctrl+Z is for the adventure, not for this text
 				now[at].unedit()
 	_busy = false
 
@@ -478,7 +564,7 @@ func _refresh() -> void:
 static func _fields(c: Node) -> Array:
 	var out := []
 	for n in c.get_children(true):
-		if n is LineEdit:
+		if n is LineEdit or n is TextEdit:
 			out.append(n)
 		elif not n is Window:
 			out.append_array(_fields(n))
@@ -509,6 +595,8 @@ func refresh_top() -> void:
 	_top.back.disabled = _past.is_empty()
 	for t in ["show_walls", "show_grid", "show_things", "show_view"]:
 		_top[t].set_pressed_no_signal(view.get(t))
+		_top[t].disabled = view_now() == null
+		_top[t].tooltip_text = "Only in a room and on the overworld" if _top[t].disabled else ""
 	get_window().title = "%s%s - ZALiA editor" % ["* " if p.unsaved() else "", p.name]
 
 
@@ -561,10 +649,14 @@ const KEYS := """The wheel zooms. The middle button, or Space with the left one,
 Ctrl+Z, Ctrl+Y   undo, redo                Ctrl+S   save
 F5   play from a place that you click      F6   play from the start
 Ctrl+F   search for a room                 Alt+Left   the room before, if no entity is selected
+M   the map of the adventure               O   the overworld
+Esc   back to the room, stops "Look for problems"
 
 Tiles:   B draw, E erase, G fill, R box, I pick, S select, X and Y flip
 Copy tiles:   S, then Ctrl+C: the next click puts the copy down, also in another room
-Entities:   arrows move by a tile, with Alt by a pixel; Ctrl+C, Ctrl+V, Del"""
+Keep tiles:   S, then menu Edit, "Keep these tiles as a piece..."
+Entities:   arrows move by a tile, with Alt by a pixel; Ctrl+C, Ctrl+V, Del
+Overworld:   the tools as in a room; tab "Entrances": Del takes the entrance away, a double click opens its room"""
 
 
 func show_keys() -> void:
@@ -578,16 +670,63 @@ func show_keys() -> void:
 	d.popup_centered()
 
 
-# ------------------------------------------------------------------ numbers of the game
+# ------------------------------------------------------------------ pages in the place of the rooms
+## `page` needs a func refresh() -> void: called when it is opened, and when the adventure has changed while it is open.
+## With a func play_here() -> void it says itself what "Play from here" means. The page "overworld" also has
+## show_door(exit_name: String) -> bool: opens itself where Link comes out by this door, false = there is no place
+## to show (a door of an encounter).
+## The menus Edit and View are about its member `view`, if it has one: key(ev), zoom_step(d), fit().
+func add_page(n: String, page: Control) -> void:
+	page.visible = false
+	page.size_flags_vertical = SIZE_EXPAND_FILL
+	values.add_sibling(page)
+	pages[n] = page
+
+
+## The page that is open, null = the rooms
+func page_now() -> Control:
+	for page: Control in [values] + pages.values():
+		if page != null and page.visible:
+			return page
+	return null
+
+
+## What one draws in: the room, or the `view` of the page that is open. null = that page has none
+func view_now() -> Control:
+	var page := page_now()
+	return view if page == null else page.get("view")
+
+
+## One that is not there (its part may be missing) changes nothing.
+func open_page(n: String) -> void:
+	if not pages.has(n):
+		return
+	_rooms_away()
+	pages[n].visible = true
+	pages[n].refresh()
+	refresh_top()
+
+
+## The rooms, or the page that is open, go away for another page.
+func _rooms_away() -> void:
+	close_values()
+	_commit_line()
+	if view.play_pick or view.pick.is_valid():
+		say("Nothing was chosen.")             # the line at the bottom still asked for a click
+	view.play_pick = false
+	view.pick = Callable()
+	_split.visible = false
+
+
+## One of the pages is open, that of the values or another
 func values_open() -> bool:
-	return values != null and values.visible
+	return page_now() != null
 
 
+# ------------------------------------------------------------------ numbers of the game
 ## `page`: 0 Link, 1 enemies, 2 damage, 3 magic, 4 items, 5 variants; `obj`: the kind of enemy, or the variant, to show
 func open_values(page: int, obj := "") -> void:
-	_commit_line()
-	view.play_pick = false
-	_split.visible = false
+	_rooms_away()
 	values.visible = true
 	values.tabs.current_tab = page
 	if page == 5 and obj != "":
@@ -597,13 +736,17 @@ func open_values(page: int, obj := "") -> void:
 		values._fill()
 		values.show_obj(obj)
 	values.refresh()
+	refresh_top()
 
 
+## Closes any page
 func close_values() -> void:
-	if values_open():
+	var page := page_now()
+	if page != null:
 		_commit_line()
-		values.visible = false
+		page.visible = false
 		_split.visible = true
+		refresh_top()
 
 
 # ------------------------------------------------------------------ leaving
@@ -657,7 +800,7 @@ func _commit_line() -> void:
 	if f is LineEdit and f.get_parent() is SpinBox:
 		f.get_parent().apply()                 # by itself it takes its text over only in the next frame
 		f = get_viewport().gui_get_focus_owner()    # the field may have been built anew
-	if f is LineEdit:
+	if f is LineEdit or f is TextEdit:
 		f.release_focus()
 
 
@@ -668,7 +811,7 @@ func _input(ev: InputEvent) -> void:
 		_enter = ev is InputEventKey and ev.keycode in [KEY_ENTER, KEY_KP_ENTER]
 	if ev is InputEventMouseButton and ev.pressed and ev.button_index in [MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT, MOUSE_BUTTON_MIDDLE]:
 		var f := get_viewport().gui_get_focus_owner()
-		if f is LineEdit and not f.get_global_rect().has_point(ev.position):
+		if (f is LineEdit or f is TextEdit) and not f.get_global_rect().has_point(ev.position):
 			_commit_line()
 	elif ev is InputEventKey and ev.keycode in [KEY_LEFT, KEY_RIGHT, KEY_UP, KEY_DOWN] and get_viewport().gui_get_focus_owner() in [null, view]:
 		_unhandled_key_input(ev)               # else the engine takes an arrow to go from the room to the next field
@@ -713,7 +856,12 @@ func make_room(area: String, like: String, whole: bool, size_in_tiles: Vector2i)
 
 # ------------------------------------------------------------------ playing
 func play_here() -> void:
+	var page := page_now()
+	if page != null and page.has_method("play_here"):      # the overworld has places of its own
+		page.play_here()
+		return
 	close_values()
+	view.pick = Callable()
 	view.play_pick = true
 	view.grab_focus()
 	view.over.queue_redraw()
@@ -721,26 +869,38 @@ func play_here() -> void:
 
 
 func _play_at(c: Vector2i) -> void:
+	c = JumpReach.ground_at(view._walls, view._size, c)      # the game puts him just there, on a bridge as well
+	if c == JumpReach.OFF:
+		play_here()
+		say("There is no ground below this place. Click another one.")
+		return
 	play(["--room=" + view.room, "--play", "--spawncell=%d,%d" % [c.x, c.y]])
 
 
 ## Saves, then starts the game once more with this mod. Its saves are apart from those of a player.
-func play(more: Array = []) -> void:
+func play(more_args: Array = []) -> void:
 	if not save():
 		return
-	var args := trial(more)
+	for panel in _panels:                      # the game has music of its own
+		if panel is RoomPanel:
+			panel.silence()
+	var args := trial(more_args)
 	if OS.create_process(OS.get_executable_path(), args) < 0:
 		say("The game could not be started.")
 
 
-func trial(more: Array) -> PackedStringArray:
+## `more_args`: from which place, [] = from the start of the adventure, as a player begins it
+func trial(more_args: Array) -> PackedStringArray:
 	var args: PackedStringArray = []
 	if OS.has_feature("editor"):
 		args.append_array(["--path", ProjectSettings.globalize_path("res://")])
 	args.append_array(["--mod", p.name, "--trial", "--", "--home=" + ModInfo.home().get_base_dir()])
-	args.append_array(more)
-	if not more.is_empty() and _top.items.button_pressed:
-		args.append("--items=65535")
+	args.append_array(more_args)
+	if not more_args.is_empty():
+		if _top.items.button_pressed:
+			args.append("--items=%d" % ALL_ITEMS)
+		for f in trial_args:
+			args.append_array(f.call())
 	return args
 
 
@@ -777,7 +937,10 @@ func _unhandled_key_input(ev: InputEvent) -> void:
 	else:
 		if ev.keycode == KEY_ESCAPE:
 			connecting = ""
+		var asked := view._asked()
 		used = view.key(ev)
+		if asked and not view._asked() and ev.keycode == KEY_ESCAPE:
+			say("Nothing was chosen.")
 	if used:
 		get_viewport().set_input_as_handled()
 

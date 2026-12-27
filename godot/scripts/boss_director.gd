@@ -23,7 +23,8 @@ var arena_xr := 0
 var arena_w := 0
 var ground_y := 0
 var _gate_y := 0            # the boss's y when it was made: the gates are made there
-var gates: Array = []             # the ArenaGate pair
+var gates: Array = []             # the ArenaGate pair, from the seal on
+var _held: Array = []             # the pair before it: hold_gates()
 var cam_x_override := -1.0        # probe seam: fake camera centre (detached tests)
 ## Battle-music theme (Boss_init_1.gml:43: MusicBattle_THEME = STR_Boss+"01";
 ## per-boss inits override -- ShadowBoss_init2.gml:60-62 = "_ShadowBoss01/02").
@@ -146,6 +147,21 @@ func prepare_arena(boss: Node, view_yc: int = -1) -> void:
 	if arena_w > 0 or arena_x < 0:
 		return
 	_compute_arena(boss, view_yc)
+	if boss.is_inside_tree():
+		hold_gates(boss)
+
+
+## Boss_init_2.gml:41-50, its end: the two gates are made together with the boss, before his own things and before what the
+## room has behind him, and each takes a place in dl_gob2 (GameObject_create.gml:101-116). By its place an object reads the
+## random table (rand.gml). Until the seal they do nothing (SUB_STATE_OPEN), so as long they are his children and go with him.
+func hold_gates(boss: Node) -> void:
+	if not gates_enabled or quiet or not _held.is_empty():
+		return
+	for i in 2:
+		var g := ArenaGate.new()
+		boss.add_child(g)
+		GameObj.gm_slot_register(g, "ArenaGateA")
+		_held.append(g)
 
 
 ## Boss_init_2b.gml (whole file, X ONLY -- Y is never touched):
@@ -259,6 +275,7 @@ func _spawn_gates(boss: Node) -> void:
 	var mn := boss.get_parent()
 	if mn == null:
 		return
+	hold_gates(boss)                          # nobody has called prepare_arena(): only now
 	var wrld = mn.world if ("world" in mn) else null
 	for gx in [arena_xl - 8, arena_xr]:
 		# ArenaGateA_init2.gml: from the doorway's floor up to its lintel
@@ -268,7 +285,8 @@ func _spawn_gates(boss: Node) -> void:
 			gate_floor = ground_scan_up(boss, gx + 4, (((_gate_y >> 8) + 1) << 8) - 24)
 			door_top = (TileWorld.find_row_solid(wrld.solid, wrld.w, wrld.h, 1, gx >> 3,
 				(gate_floor >> 3) - 1, -1, 0, _gate_y >> 3) << 3) + 8
-		var g := ArenaGate.new()
+		var g: ArenaGate = _held.pop_front()
+		boss.remove_child(g)
 		g.setup(gx, door_top, gate_floor, wrld, boss)
 		g.z_index = 49
 		g.add_to_group("gates")

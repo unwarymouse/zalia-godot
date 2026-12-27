@@ -6619,6 +6619,17 @@ func _w2c_checks() -> void:
 	db.tick()
 	check(db._pos == 2 and db.snd_log.is_empty(), "dlg_ ZLDA2 t49: 'B' (36 + 13), silent")
 	db.close()
+	# The sign of Rauru (00_00_, init_data_dialogue.gml:525) begins with a blank, and
+	# update_Dialogue.gml cuts nothing: it is typed like a letter, with its sound, and stands there.
+	db.snd_log.clear()
+	db.open_text(" WELCOME<__ TO<_ RAURU")
+	for i in 36:
+		db.tick()
+	check(db._pos == 1 and db._lines_out[0] == " " and db.snd_log == PackedStringArray(["_OpenGUI", "_TypeChar"]),
+		"dlg_ sign t36: the blank in front is typed")
+	db.reveal_all()
+	check(db._lines_out == PackedStringArray([" WELCOME", "   TO", "  RAURU"]), "dlg_ sign: the blanks stand in front of the words")
+	db.close()
 	# Hylian tablet + BOOK: the translate beat runs AT ACTN0, no press
 	# (:567-574): H t36, Y t40, delay to t43, t44 -> ACTN0, t45 chord + timer
 	# 32 -> CSTR1; t77 CSTR1 (timer 0, built stays 5) -> DLG_0; t78 DLG_0 picks

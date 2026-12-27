@@ -993,6 +993,9 @@ func _ready() -> void:
 		# JSON parses every number as a float, and Array.has()/`in` use strict
 		# type comparison (32 in [32.0] == false), so coerce the biome tile masks
 		# to ints -- otherwise _ow_biome never matches and no encounter spawns.
+		for enc: String in ow_enc.get("rooms", {}):      # in the original all of them are there
+			if not spawn_db.get("rooms", {}).has(ow_enc.rooms[enc]):
+				ModFiles.say("ow_encounters.json: %s leads to the room %s, which does not exist" % [enc, ow_enc.rooms[enc]])
 		var bt: Dictionary = ow_enc.get("biome_tiles", {})
 		for b in bt:
 			bt[b] = PackedInt32Array(bt[b])
@@ -1088,7 +1091,8 @@ func _ready() -> void:
 	OptionsMenu.load_prefs()
 	OptionsMenu.apply_prefs(self)
 	OptionsMenu.boot_window()
-	get_window().title = ModInfo.text("title", "ZALiA")   # the project's own name is also the name of the save folder
+	var words := ModInfo.one_line(ModInfo.text("title"))
+	get_window().title = words if words != "" else "ZALiA"   # the project's own name is also the name of the save folder
 	OWSparkle.boot_shuffle()                   # Overworld_Create.gml:360-362
 	# GM g_Room_Start.gml:392-415 inits xpNext (f_init leaves it 0). Without this a
 	# fresh run's xp(0) >= xp_next(0) pops the level-up menu on frame 1.
@@ -1258,6 +1262,8 @@ func _ready() -> void:
 			var rtile := str(spawn_db.get("rooms", {}).get(rr, {}).get("tile", ""))
 			if rtile != "":
 				want = rtile
+				if TrialStart.is_test():
+					trial_room = rr              # several rooms may share the map
 				print("ROOM %s -> scene %s" % [rr, rtile])
 			else:
 				print("ROOM %s NOT FOUND in spawns.json rooms" % rr)
@@ -1265,6 +1271,8 @@ func _ready() -> void:
 			boot_items = int(a.get_slice("=", 1))
 		elif a.begins_with("--keys="):
 			boot_keys = int(a.get_slice("=", 1))
+		elif a.begins_with("--link=") or a == "--back":
+			TrialStart.take(a)                       # a test from the editor
 		elif a == "--cleanhud":
 			clean_hud = true
 		elif a.begins_with("--statedump="):
@@ -1359,7 +1367,9 @@ func _ready() -> void:
 	elif overworld:
 		_show_overworld()
 	else:
-		_show_scene(idx)
+		if TrialStart.is_test():
+			Player.items |= boot_items       # the room asks for them: raft, light, doors and music of Bulblin
+		_show_scene(idx, trial_room)
 
 	if ow_start.x >= 0:
 		_enter_ow_mode(ow_start)   # test hook: put the OW player on the map
@@ -1383,7 +1393,7 @@ func _ready() -> void:
 		for i in 30:  # settle a few frames so the player is grounded
 			await get_tree().physics_frame
 		# Debug HOME start: face left + entry-walk in from the right edge.
-		if want == HOME_SCENE and player != null:
+		if want == HOME_SCENE and player != null and not TrialStart.is_test():      # a test stands where it was put
 			player.x_scale = -1
 			player.entry_side = 1
 			player.entry_walk = ENTER_WALK
@@ -1568,7 +1578,8 @@ func _build_tile_for_room() -> String:
 	return t
 
 
-func _show_scene(i: int) -> void:
+## `room`: the one that is meant where several share the map, "" = the one that owns it
+func _show_scene(i: int, room := "") -> void:
 	if scenes.is_empty():
 		label.text = "NO SCENE DATA"
 		label.visible = true
@@ -1576,7 +1587,7 @@ func _show_scene(i: int) -> void:
 	if _menus != null:
 		_menus.drop_menu()
 	idx = wrapi(i, 0, scenes.size())
-	current_room = _room_for_scene(scenes[idx])
+	current_room = room if room != "" else _room_for_scene(scenes[idx])
 	_apply_backdrop()
 	_room_light_reset()
 	_swap(SceneLoader.build_scene(_build_tile_for_room(), current_room))
@@ -2240,9 +2251,10 @@ func _update_label(name_str: String) -> void:
 ## TITLE/FILE_SELECT are SceneDirector modes, not MenuDirector states — GM
 ## models them as ROOMS (rmB_Title / rmB_FileSelect, whole-frame owners with
 ## their own music and no sim; g_Step.gml:111-115 room-type dispatch).
-enum Mode { BOOT, TITLE, FILE_SELECT, SIDE_SCROLL, OVERWORLD }
+## ADVENTURES is the port's own page between the title and the file select (ui/adventure_select.gd).
+enum Mode { BOOT, TITLE, FILE_SELECT, SIDE_SCROLL, OVERWORLD, ADVENTURES }
 var mode := Mode.BOOT
-const _MODE_NAMES := ["BOOT", "TITLE", "FILE_SELECT", "SIDE_SCROLL", "OVERWORLD"]
+const _MODE_NAMES := ["BOOT", "TITLE", "FILE_SELECT", "SIDE_SCROLL", "OVERWORLD", "ADVENTURES"]
 
 
 ## The single choke point for mode changes — the SceneDirector's core. Every
@@ -2273,12 +2285,14 @@ var _gm_menus: Control = null        # in it: what a room change covers (_sync_b
 var _gm_top: Control = null          # and what it covers only while it is not in use: options, quit box
 var _title: TitleScreen = null
 var _fsel: FileSelect = null
+var _adventures: AdventureSelect = null
 var _boot_splash := -1               # obj_start splash frame; -1 = not armed
 var _pending_exit := ""              # deferred CONT re-entry (mirrors _death_cell)
 
 
 ## obj_start_Step.gml:4-11: 7 frames (DURATION1=$07, Create:52) — 0-2 clear
 ## $747474 (COLOR1 = p.C_GRY3), 3-6 clear p.C_BLK1, then goto_title_rm().
+## After a choice on the page of adventures the player has just come from the file select: there again.
 func _tick_boot() -> void:
 	if _boot_splash < 0:
 		return                        # fast-path boot: idle until _ready spawns
@@ -2287,7 +2301,12 @@ func _tick_boot() -> void:
 	_boot_splash += 1
 	if _boot_splash >= MenuDirector.BOOT_SPLASH_FRAMES:
 		_boot_splash = -1
-		goto_title()
+		if ModInfo.chosen:
+			_leave_run()
+			TitleScreen.mask_armed = false     # its bars are for the first title that one sees
+			_enter_file_select()
+		else:
+			goto_title()
 
 
 ## goto_title_rm.gml: reset counters/pc_lock/cutscene/game_end_state,
@@ -2296,6 +2315,24 @@ func _tick_boot() -> void:
 ## death/continue snapshots, build the TitleScreen node, pin the camera
 ## (TitleScreen_Create.gml:433-435).
 func goto_title() -> void:
+	_leave_run()
+	_title = TitleScreen.new()
+	add_child(_title)
+	# camera: set_camera_xy(rm_w_-viewW_(), rm_h-viewH()-3) = (16, -17);
+	# free limits — the view rides above the 512x256 title room
+	cam.limit_left = -100000
+	cam.limit_top = -100000
+	cam.limit_right = 100000
+	cam.limit_bottom = 100000
+	cam.offset = Vector2.ZERO
+	cam.position = Vector2(TitleScreen.CAM_XL + 240, TitleScreen.CAM_YT + 135)
+	cam.make_current()
+	_set_mode(Mode.TITLE)
+	_play_music("_Title")            # intro + body (Audio_Create.gml:1985)
+
+
+## The part of goto_title before the title itself: nothing is left of the room, or of the screen that was there.
+func _leave_run() -> void:
 	if _soak_killboss_frame >= 0:
 		print("SOAK_GOTO_TITLE from=%s" % current_room)
 	stop_music()
@@ -2328,24 +2365,18 @@ func goto_title() -> void:
 		current.queue_free()
 		current = null
 	world = null
-	if _fsel != null:
-		_fsel.queue_free()
-		_fsel = null
+	_free_screens()
 	label.text = ""
 	RenderingServer.set_default_clear_color(Color("#010101"))
-	_title = TitleScreen.new()
-	add_child(_title)
-	# camera: set_camera_xy(rm_w_-viewW_(), rm_h-viewH()-3) = (16, -17);
-	# free limits — the view rides above the 512x256 title room
-	cam.limit_left = -100000
-	cam.limit_top = -100000
-	cam.limit_right = 100000
-	cam.limit_bottom = 100000
-	cam.offset = Vector2.ZERO
-	cam.position = Vector2(TitleScreen.CAM_XL + 240, TitleScreen.CAM_YT + 135)
-	cam.make_current()
-	_set_mode(Mode.TITLE)
-	_play_music("_Title")            # intro + body (Audio_Create.gml:1985)
+
+
+func _free_screens() -> void:
+	for s in [_title, _adventures, _fsel]:
+		if s != null:
+			s.queue_free()
+	_title = null
+	_adventures = null
+	_fsel = null
 
 
 ## rmB_Title tick (g_Step_B1.gml:8-10 → update_TitleScreen). Start →
@@ -2354,15 +2385,35 @@ func _tick_title() -> void:
 	if _title == null:
 		return
 	GameObj.step_timer_b()           # g_Step.gml:76-79 asks for no room type
+	ModInfo.it_runs()
 	_title.tick()
 	if _title.start_pressed:
 		_enter_file_select()
 
 
+## The page of adventures over the file select, which waits below it with the name typed so far
+func _enter_adventures() -> void:
+	_fsel.hide()
+	_adventures = AdventureSelect.new()
+	_surface_ui.add_child(_adventures)
+	_adventures.open()
+	_set_mode(Mode.ADVENTURES)
+
+
+func _tick_adventures() -> void:
+	if _adventures == null:
+		return
+	GameObj.step_timer_b()
+	_adventures.tick()
+	if _adventures.leave:
+		_adventures.queue_free()
+		_adventures = null
+		_fsel.show()
+		_set_mode(Mode.FILE_SELECT)
+
+
 func _enter_file_select() -> void:
-	if _title != null:
-		_title.queue_free()
-		_title = null
+	_free_screens()
 	RenderingServer.set_default_clear_color(Color("#010101"))
 	_fsel = FileSelect.new()
 	_surface_ui.add_child(_fsel)
@@ -2382,6 +2433,7 @@ func _tick_file_select() -> void:
 	if _fsel == null:
 		return
 	GameObj.step_timer_b()           # g_Step.gml:76-79, the lives screen too
+	ModInfo.it_runs()
 	_fsel.tick()
 	if _fsel.run_ready:
 		_fsel.queue_free()
@@ -2393,6 +2445,12 @@ func _tick_file_select() -> void:
 		GameObj.g_room_start_draws()   # rmB_NextLife's g_Room_Start
 		Halloween.deal_town_music()
 		start_run_at(MenuDirector.continue_exit("", SaveGame.cont_town))
+	elif _fsel.adventures_wanted:
+		_fsel.adventures_wanted = false
+		_enter_adventures()
+	elif AdventureSelect.back_pressed() and _fsel.state == FileSelect.STATE_MAIN and not _fsel.covered \
+			and AdventureSelect.can_open():
+		_enter_adventures()          # B does nothing on this page of the original
 
 
 ## g_Room_Start.gml:214-238: `room == rmB_NextLife && coming_from ==
@@ -2466,7 +2524,9 @@ func force_continue_save() -> void:
 ## "A" room (side-scroll) while gui_state is NONE/PAUSE/LEVEL_UP (or a dialogue
 ## box is up) -> BOX; otherwise no open (a full menu owns gui_state).
 func _quit_ctx() -> int:
-	if mode == Mode.TITLE or mode == Mode.FILE_SELECT:
+	if mode == Mode.ADVENTURES and (_adventures.doing == AdventureSelect.Doing.PICKING or _adventures.quiet > 0):
+		return QuitAppMenu.Ctx.NONE
+	if mode == Mode.TITLE or mode == Mode.FILE_SELECT or mode == Mode.ADVENTURES:
 		return QuitAppMenu.Ctx.QUIT_APP
 	# the overworld is room_type "C" (rmC_Overworld_A): update:14 rejects it, so
 	# Escape and the pad combo do nothing there
@@ -2515,7 +2575,8 @@ func _physics_process(_delta: float) -> void:
 	_quest_timer_tick(Time.get_ticks_usec())
 	# g_Step.gml:17 update_game_window_1a, with the buttons of the last Input_update2
 	GameInput.poll_keys()
-	OptionsMenu.window_step(_menus)
+	if mode != Mode.ADVENTURES or _adventures.quiet == 0:
+		OptionsMenu.window_step(_menus)
 	# DEL engine pause (dev tool): halt the whole game tick. HitboxOverlay and
 	# DebugMenu are separate nodes and keep processing, so the hitbox viewer stays
 	# live and the crosshair still moves for a paused screenshot.
@@ -2564,6 +2625,8 @@ func _physics_process(_delta: float) -> void:
 			_tick_title()
 		Mode.FILE_SELECT:
 			_tick_file_select()
+		Mode.ADVENTURES:
+			_tick_adventures()
 		Mode.BOOT:
 			_tick_boot()   # splash when armed; else idle until _ready spawns
 	# fire-crackle service (GM Audio_update at g_Step:28 runs every frame,
@@ -2915,13 +2978,17 @@ func _tick_side_scroll() -> void:
 	if _death_cell.x >= 0:
 		var c := _death_cell
 		_death_cell = Vector2i(-1, -1)
+		var again := TrialStart.place(player)
+		if again != TrialStart.NOWHERE:
+			_go_on_at(again, c)
+			return
 		if not _exit_enter.is_empty():
 			_change_timer = CHANGE_ENTER + 1
 			_from_death = true                # coming_from DEAD
 			_enter_room(current_room, str(_exit_enter.name))
 			_from_death = false
 			return
-		_show_scene(idx)                      # a dev start in the middle of a room
+		_show_scene(idx, _death_room if trial_room != "" else "")   # a dev start in the middle of a room
 		if _death_room != "":
 			current_room = _death_room       # _show_scene reset it to the tile owner
 			_death_room = ""
@@ -3063,6 +3130,7 @@ func _tick_side_scroll() -> void:
 	if _pc_spawn_due:
 		_pc_spawn()                               # PC_update_1.gml:23-27
 	else:
+		TrialStart.watch(player)
 		player.tick(locked)
 		if player.did_1c:
 			world.tick_crumble(player)            # the PC_update_1c floor test
@@ -4500,14 +4568,16 @@ func _ow_area(cx: int, cy: int) -> String:
 	return z.left(-2) if z != "" else "_WestA_"
 
 
-## The same with the part's number ("_WestA_01"), "" outside every zone.
+## The same with the part's number ("_WestA_01"), "" outside every zone. GM writes the
+## zones into dg_area one over the other (init_data_1:535): the last one counts.
 func _ow_zone_name(cx: int, cy: int) -> String:
+	var out := ""
 	for z in ow_world.get("zones", []):
 		var zc := int(z.col)
 		var zr := int(z.row)
 		if cx >= zc and cx < zc + int(z.w) and cy >= zr and cy < zr + int(z.h):
-			return str(z.area) + str(z.zone)
-	return ""
+			out = str(z.area) + str(z.zone)
+	return out
 
 
 ## update_game_timers + update_og_rand on the overworld. timer_b (DURATION1 20)
@@ -4793,12 +4863,14 @@ func _encounter_target() -> Dictionary:
 
 
 ## :175-195 -- the `area` zone whose rect holds `c`, as "<area><zone>"; "" when
-## none does. (GM walks the zones 01.. in order; no two rects of an area overlap.)
+## none does. GM walks the zones 01.. in order: the lowest number counts.
 func _ow_zone(area: String, c: Vector2i) -> String:
+	var out := ""
 	for z in ow_world.get("zones", []):
 		if str(z.area) == area and Rect2i(int(z.col), int(z.row), int(z.w), int(z.h)).has_point(c):
-			return area + str(z.zone)
-	return ""
+			if out == "" or area + str(z.zone) < out:
+				out = area + str(z.zone)
+	return out
 
 
 func _enter_encounter(target: Dictionary) -> void:
@@ -5496,6 +5568,7 @@ var _debug_menu: DebugMenu                    # in-game debug overlay (BACKSLASH
 ##   entry, or the mechanism: fall/respawn/load) — shown on the bottom label.
 var dbg_light_override := -1
 var dbg_last_travel := ""
+var trial_room := ""                       # where a test from the editor was started ("From here")
 
 func death_refresh() -> void:
 	if scenes.is_empty() or player == null:
@@ -5634,6 +5707,23 @@ func _respawn_player_at(cell_x: int, cell_y: int) -> void:
 	_set_mode(Mode.SIDE_SCROLL)
 
 
+## --back, a test from the editor: after his death the same room again, but Link stands at `cell` and not where he came
+## in. `began`: where the test had put him, for a death after which there is no such place.
+func _go_on_at(cell: Vector2i, began: Vector2i) -> void:
+	var came := _exit_enter
+	_exit_pending = {}
+	_from_death = true                        # coming_from DEAD
+	_show_scene(idx, _death_room)
+	_death_room = ""
+	_room_start_pcrc()
+	_respawn_player_at(cell.x, cell.y)        # in by no exit: a lift he came by would wait outside for him
+	_from_death = false
+	_exit_enter = came
+	player.spawn_cell = began
+	player.iframes_timer = Player.IFRAMES_HIT     # an enemy may stand there
+	TrialStart.stands(player)
+
+
 ## World-space bbox of an enemy for the debug overlay (handles the varied
 ## enemy classes: GameObj-derived have xl/yt + WW/ww; others use position).
 func _enemy_rect(e) -> Rect2:
@@ -5704,7 +5794,12 @@ func _spawn_player() -> void:
 	if spawn_cell_override.x >= 0:
 		cx = spawn_cell_override.x
 		cy = spawn_cell_override.y
+		if TrialStart.is_test():               # Editor._play_at has found the ground, that of a bridge too
+			player.place_at(cx, cy)
+			placed = true
 	for row in range(cy, h):
+		if placed:
+			break
 		var pidx := row * w + cx
 		if pidx < 0 or pidx >= player.solid.size():
 			break                    # DEFERRED :749 belt-and-braces: never index past the grid
@@ -6078,8 +6173,9 @@ func _tick_prxm() -> void:
 		# datakey is not "_PRIO" (every PRXM row) GOB_despawns once
 		# in_despawn_dist. GOB2 rows (Blooby) have no far-despawn in GM.
 		if not GameObj.GOB1_OBJS.has(str(rec[0]["s"]["obj"])) \
-				or str(rec[0]["s"]["obj"]) in ["Thunderbird01", "ShadowLonk01"]:
-			continue      # Thunderbird_update* / ShadowBoss_update* never call GOB_update_2/2a (RebonackA_update.gml:75 does)
+				or str(rec[0]["s"]["obj"]) in ["Thunderbird01", "ShadowLonk01", "Rebonack01A"]:
+			continue      # Thunderbird_update* / ShadowBoss_update* never call GOB_update_2/2a, RebonackA_update.gml:73 only
+						  # with the whole of him in view, and not before the seal (:16-20)
 		var dims := GameObj.gm_dims(n)
 		# GOB_is_out_of_bounds_y.gml: fallen out of the room, the same way out
 		if int(n.yt) >= GmView.cam_yb_max() + 24 or (not stays_when_far(str(rec[0]["s"]["obj"]), n)
@@ -7811,7 +7907,8 @@ func _populate_spawns() -> void:
 		elif oname == "TorchA":
 			var torch := Torch.new()
 			torch.ver = int(s.ver)
-			torch.pre_lit = bool(s.get("lit", false))   # GM spawn "_Lit" prop
+			# GM spawn "_Lit" prop. An adventure may have a word there, which cannot be read as yes or no.
+			torch.pre_lit = typeof(s.get("lit")) in [TYPE_BOOL, TYPE_INT, TYPE_FLOAT] and bool(s.lit)
 			torch.BRIGHTNESS = int(s.get("brightness", 1))   # TorchA_init2.gml:5-10
 			torch.base_material = _meta_or_null(current, "bgr1_material")
 			torch.solid = player.solid                  # pedestal art snap
@@ -8435,7 +8532,7 @@ func _process(delta: float) -> void:
 	if player != null or ow_player != null:
 		return  # camera is pinned to the actor in _physics_process (GM: the OW
 				# view IS Link's position, ow_pc_xy — input must never pan it)
-	if mode == Mode.TITLE or mode == Mode.FILE_SELECT or mode == Mode.BOOT:
+	if mode in [Mode.TITLE, Mode.FILE_SELECT, Mode.ADVENTURES, Mode.BOOT]:
 		return  # B-room lanes own the camera; arrows are menu input
 	var right := Input.is_physical_key_pressed(KEY_D) or Input.is_physical_key_pressed(KEY_RIGHT)
 	var left := Input.is_physical_key_pressed(KEY_A) or Input.is_physical_key_pressed(KEY_LEFT)

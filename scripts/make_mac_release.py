@@ -28,7 +28,9 @@ YOUR FILES
 Saves:  ~/Library/Application Support/Godot/app_userdata/zalia-godot
 Mods:   the folder game/mods in there
 To get there: in the Finder, Go > Go to Folder, and paste the line above.
-A mod is started from the Terminal:  open -n ZALiA.app --args --mod NAME
+Unpack an adventure into that folder and choose it in the game: REGISTER YOUR NAME, row ADVENTURE. Or from the Terminal:
+open -n ZALiA.app --args --mod NAME
+The maps, tables and pictures to start from, which MODDING.txt describes, are in the Windows zip.
 """
 
 

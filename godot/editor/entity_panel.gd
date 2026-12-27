@@ -5,6 +5,7 @@ extends VBoxContainer
 const COLORS := {"ORG": "Orange", "RED": "Red", "BLU": "Blue", "PUR": "Purple"}
 const WAYS := {1: "Right", 2: "Left", 4: "Down", 8: "Up"}
 const WHEN := {"PRIO": "Always there", "PRXM": "Comes when it gets near", "CHALLENGE": "Comes with a fight"}
+const STRONG := "strong"
 
 var ed: Editor
 var view: RoomView
@@ -14,6 +15,8 @@ var _list := ItemList.new()
 var _objs: Array = []
 var _what := Label.new()
 var _box := GridContainer.new()
+var _belongs := Label.new()                    # what belongs to it, and what it lacks (Partners)
+var _choose: Button                            # ... and the way to choose it in the room
 var _shown := []                               # what the settings were last built for
 
 
@@ -52,6 +55,10 @@ func _init(editor: Editor, room_view: RoomView) -> void:
 	_box.columns = 2
 	_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(_box)
+	_belongs.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	add_child(_belongs)
+	_choose = ed.button("", func() -> void: ed.more.partners.choose())
+	add_child(_choose)
 	_fill()
 
 
@@ -82,6 +89,7 @@ static func _always(obj: String) -> String:
 
 
 func refresh() -> void:
+	view.over.queue_redraw()                   # what is said here is drawn there
 	if view.placing == "":
 		_list.deselect_all()
 	var rows := RoomBook.rows(view.p, view.room) if view.room != "" else []
@@ -94,7 +102,9 @@ func refresh() -> void:
 		_what.text = "%d entities in this room. Click one to change it." % rows.size()
 	else:
 		_what.text = EntityBook.title(str(one.get("obj", ""))) + _always(str(one.get("obj", "")))
-	var key := [view.room, view.sel.duplicate(), one.duplicate(true), view.placing, VariantBook.all(view.p).duplicate(true) if not one.is_empty() else {}]
+	_partners(one)
+	var key := [view.room, view.sel.duplicate(), one.duplicate(true), view.placing, VariantBook.all(view.p).duplicate(true) if not one.is_empty() else {},
+		[TextBook.entry(view.p, one.get("dialogue")).duplicate(), TextBook.row_fault(view.p, view.room, one)] if one.has("dialogue") else [], _can_be_strong()]
 	if key == _shown:
 		return
 	_shown = key
@@ -104,6 +114,25 @@ func refresh() -> void:
 	if one.is_empty() or view.placing != "":
 		return
 	_settings(one)
+
+
+## Below the settings: what belongs to it. Orange when something is missing
+func _partners(one: Dictionary) -> void:
+	var found := {}
+	if ed.more.has("partners"):
+		found = ed.more.partners.belongs()
+	elif not one.is_empty() and view.placing == "":
+		found = Partners.of(view.p, view.room, view.sel[0])
+	_belongs.text = found.get("text", "")
+	_belongs.visible = _belongs.text != ""
+	if found.get("lacks", false):
+		_belongs.add_theme_color_override("font_color", Color(1, 0.7, 0.4))
+	else:
+		_belongs.remove_theme_color_override("font_color")
+	var obj := str(one.get("obj", "")) if view.placing == "" else ""
+	_choose.visible = ed.more.has("partners") and obj in [Partners.REFRESHER, EntityBook.SMASHER]
+	_choose.text = "Choose the block..." if obj == Partners.REFRESHER else "Choose the place..."
+	_choose.disabled = obj == Partners.REFRESHER and Partners.all(RoomBook.rows(view.p, view.room), Partners.BLOCK).is_empty()
 
 
 func _add(label: String, c: Control) -> void:
@@ -124,6 +153,12 @@ func _put(row: Dictionary) -> void:
 
 func _now() -> Dictionary:
 	return RoomBook.rows(view.p, view.room)[view.sel[0]]
+
+
+## Only a room for encounters is ever entered in a strong one, and there the game asks every entity, whatever its kind
+## (main.gd _populate_spawns).
+func _can_be_strong() -> bool:
+	return RoomBook.number(view.p.at(RoomBook.ROOMS, ["rooms", view.room], {}), "encounter") != 0
 
 
 func _settings(row: Dictionary) -> void:
@@ -153,10 +188,16 @@ func _settings(row: Dictionary) -> void:
 		r.trigger = v
 		_put(r)))
 	var fields: Array = k.get("sets", {}).keys()
-	for f in row:
+	if _can_be_strong() and not STRONG in fields:
+		fields.append(STRONG)
+	elif not _can_be_strong():
+		fields.erase(STRONG)
+	for f in row:                              # what is set can always be taken away
 		if EntityBook.fields.has(f) and not f in fields:
 			fields.append(f)
 	for f: String in fields:
+		if f == Partners.TARGET and ed.more.has("partners"):
+			continue                           # a place in the list says nothing: the button below is for that
 		if not f in k.get("hide", []) and not (f == "pal" and other.has("pal")):
 			_field(row, k, f)
 	for m: String in k.get("marks", []):
@@ -199,12 +240,24 @@ func _field(row: Dictionary, k: Dictionary, f: String) -> void:
 			var all := []
 			var d: Dictionary = view.p.data("res://data/dialogue.json")
 			for id: String in d:
-				all.append([id, "%s   %s" % [id, EntityBook.plain(d[id])]])
+				all.append([id, "%s   %s" % [id, TextBook.words(d[id])]])
 			ed.chooser.ask("What this person says", all, set_it, value))
 		b.clip_text = true
 		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		b.tooltip_text = "Text %s" % str(value)
-		_add(title, b)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var line := HBoxContainer.new()
+		line.add_child(b)
+		if ed.more.has("texts") and not TextBook.entry(view.p, value).is_empty():
+			line.add_child(ed.button("Edit...", func() -> void: ed.more.texts.open(str(value)), "The page \"Texts\""))
+		_add(title, line)
+		var fault := TextBook.row_fault(view.p, view.room, row)
+		if fault != "":
+			var l: Label = ed.label(fault)
+			l.name = "text_fault"
+			l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			l.add_theme_color_override("font_color", Color(1, 0.7, 0.4))
+			_add("", l)
 	elif f == "dir" and known.all(func(v: Variant) -> bool: return absi(int(v)) == 1):
 		_add(title, ed.options([[null, "As usual"], [1, "Right"], [-1, "Left"]], int(value) if value != null else null, set_it))
 	elif f == "dir":
@@ -272,5 +325,5 @@ func _number(title: String, value: Variant, set_it: Callable, always := false) -
 
 
 func _text(id: Variant) -> String:
-	var t = view.p.at("res://data/dialogue.json", [id]) if id != null else null
-	return EntityBook.plain(t) if t != null else "(choose)"
+	var e := TextBook.entry(view.p, id)
+	return TextBook.words(e) if not e.is_empty() else ("(choose)" if id == null else "%s (not there)" % id)

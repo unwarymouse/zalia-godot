@@ -136,3 +136,4 @@ func run() -> void:
 		if tl != "" and not tl in scenes:
 			missing.append("tile file %s (%s)" % [tl, r])
 	eq("PATH", "rooms: %d, sheets: %d, missing" % [scenes.size(), sheets.size()], missing, [])
+	eq("G7-04", "script errors", errs.take(), [])

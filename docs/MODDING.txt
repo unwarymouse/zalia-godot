@@ -1,31 +1,52 @@
 CHANGING ZALiA
 ==============
 
-There are two ways:
+To play what others have made, see PLAYING AN ADVENTURE. There are two ways to make something yourself:
 
 - An adventure of its own in the folder mods, made with the editor. This is the easier way.
 - Files next to ZALiA.exe that take the place of the game's own, changed with any program you like.
+
+
+PLAYING AN ADVENTURE
+
+Unpack its zip into the folder mods next to ZALiA.exe, start the game and choose REGISTER YOUR NAME. The line ADVENTURE there
+says which one is played. Go to it with Select (T on the keyboard) and press Start (Enter): a page shows the original game and
+every adventure in mods. Choose one with Start: the game closes, starts again with it and shows its file select. B on the
+controller, or Backspace, goes back without choosing.
+
+If you unpack a zip yourself, there has to be a file mods\NAME\mod.json, not mods\NAME\NAME\mod.json. If you choose a
+folder without an adventure in it, the page says so, and the one chosen last is not started then. Its saves stay.
+
+With three saved games REGISTER YOUR NAME cannot be chosen. Then press B, or Backspace, on the page SELECT.
+
+"ADD AN ADVENTURE (ZIP)", the last line of the page, unpacks a zip for you. If an adventure of that name is there already,
+the game asks first. Then the old one goes into the recycle bin; where there is none, it stays in mods as "testmod (old)".
+On a phone it is gone for good. Its saves stay in any case.
+
+The page opens as soon as mods has an adventure in it besides "example". On a phone it always does.
+
+An adventure has its own saves. Settings and keys are the same for all. The next time you start the game, it begins with the
+title of the adventure that you chose last. To play the original again, choose ZALIA on the page.
+
+Take adventures only from people you trust. The game takes nothing out of a zip but tables, maps, pictures and sounds, and
+writes only into the folder mods. But it has not been checked against everything that somebody could make to do harm.
 
 
 YOUR OWN ADVENTURE
 
     ZALiA.exe --edit testmod      opens the editor, and makes mods\testmod if it is not there
     ZALiA.exe --edit              shows a list of your adventures ("ZALiA Editor.bat" does the same)
-    ZALiA.exe --mod testmod       plays it
+    ZALiA.exe --mod testmod       plays it at once
     ZALiA.exe --mod example       plays the small example that comes with the game
 
-Everything belongs into one folder, which you can zip and give to others:
+Everything belongs into one folder. The editor packs it for others, see GIVING IT TO OTHERS:
 
     mods\testmod\mod.json         title, author, and the door where a new game starts
     mods\testmod\data, rm_tile_data, ow_tile_data, assets
                                   as described below; only what is different from the game
 
-An adventure has its own saves. Settings and keys are the same for all. Files that lie loose next to
-ZALiA.exe do not count when you start with --mod, so that it is the same for everybody. You can name
-several: ZALiA.exe --mod one --mod two. The later one goes over the earlier one.
-
-Take adventures only from people you trust. The game has not been checked against files that somebody made to do
-harm.
+Files that lie loose next to ZALiA.exe do not count in an adventure, so that it is the same for everybody. With --mod
+you can name several: ZALiA.exe --mod one --mod two. The later one goes over the earlier one.
 
 mod.json can also say where Link goes on after a game over, by town or palace:
 
@@ -45,20 +66,150 @@ Right:   five tabs.
 
 Tiles       Choose a layer, choose tiles (drag for several), draw. The game shows the layers behind
             Link and in front of him; "Walls" is what he can stand on. What he sees and what is a
-            wall are two things: a new piece of ground needs both.
+            wall are two things, but a tile behind Link brings its wall along and takes it away again
+            when you erase it or draw over it. "Into the walls goes" says which:
+              as the original has it   a wall if this tile mostly is one in the original's rooms
+              always a wall / always a platform   for tiles that the original does not use so
+              nothing, only the picture           the walls stay as they are
+            Switch "Walls" on (at the top) to see what is really there.
             B draw, E erase, G fill, R box, I or right button: take the tile under the mouse.
-            S select, then Ctrl+C: the next click puts the copy down, also in another room.
+            S select, then Ctrl+C: the next click puts the copy down, also in another room. Ctrl+V brings
+            the copy back after you have chosen another tile. The other room may have its layers at other
+            depths; the line at the bottom says what has moved, and
+            what found no place.
             X and Y turn the brush over.
 Entities    Click a kind, then the place. Shift+click puts down several. Click one in the room to
             change its settings, drag it to move it, Del deletes it. Alt: single pixels.
             "Variant" makes an enemy a special one of its kind, see VARIANTS OF ENEMIES.
+            Click a floor switch, a puzzle, a locked door, a shop keeper, a lift, a smasher or the stone that brings
+            a pushed block back: violet frames and lines show what belongs to it, and a sentence below the settings says
+            what it does. Orange: something is missing, and what. "Choose the block..." and "Choose the
+            place..." wait for a click in the room; Esc stops.
 Doors       Where the room is left, and where Link comes in. "By clicking": then open the other room
             and click its door. Double click on a door goes through it. A lift comes with its cage.
-Room        Name, size, music, colour, light. Some of the game's rooms share their tiles; the tab says so
-            and can give the room its own.
-Adventure   Title, author, start. "Look for problems" lists doors that lead nowhere and the like.
+            Link leaves by the right and the left edge when he walks out: such a door stands beside the room. For
+            a way out inside the room make a "Door", on the ground. A lift and a way out below need a hole through
+            all of the ground, down to the lowest row. Where the picture of the room does not go, Link cannot arrive:
+            he comes in at its edge. A door that you shut stays shut, unless something in the room or the story of
+            the original opens it. But if Link came in at an edge of the room, or by a lift that goes down, he gets
+            out there again, shut or not.
+Room        Name, size, music, colour, light. "Play" beside the music lets you hear it, as loud as in the
+            game. (If you have chosen another music set in the options, the game plays the track of that
+            set.) Some of the game's rooms share their tiles; the tab says so and can give the room its own.
+            A room 64 tiles high or higher has the mark "The picture follows Link upwards". Without it only the
+            lowest part of the room is ever seen. It is set by itself when you make a room of 32 tiles higher.
+Adventure   Title, author, start. "Look for problems", see below.
             Own tiles: a PNG of 128 x 128 pixels in assets\tilesets of your adventure, then "Look for
             new tile pictures".
+
+THE MAP OF THE ADVENTURE (menu "Room", key M)
+
+All rooms of one area as small pictures, with lines between their doors. The room that was open stands in the middle.
+An arrow in a line means that it goes that way only. Two rooms that are joined usually stand side by side; where that
+cannot be, the line is long.
+A click on a room makes its ways bright, a click on a door tells you where it leads, a double click opens the room.
+Drag from one door to another to connect the two: the line at the bottom says what will happen and which ways
+are cut. One Ctrl+Z takes it back.
+The wheel zooms. M or Esc goes back to the room.
+
+THE OVERWORLD (menu "Room", key O, or the button above the rooms)
+
+The whole map, with four tabs. The wheel zooms, the middle button moves the map. F5, then a click: the game starts there.
+O or Esc goes back to the room.
+
+Ground      Choose a ground on the right and draw it. "With wall": Mountain and Water bring their wall along, other
+            ground takes it away. "Walls only" shows where Link cannot walk as red stripes and changes only that. "Water
+            for the boots" is water that he can cross once he has them. The right button takes the ground that is there.
+            If an entrance ends up in a wall, the line at the bottom says so.
+Entrances   Drag a town, a cave, a boulder or a dock to move it. Where Link comes out goes along, and so does what the
+            story and the warp flute know of the place. The line at the bottom says why a tile is not possible, and
+            when Link could not walk away from there. The yellow arrows show where Link stands when he leaves by a door;
+            they can be dragged too.
+            A new cave: "New entrance", click a tile, then choose "A new room" or a room that is there already. The new
+            room has a floor and two edges that lead back to the map. Ctrl+Z takes back cave and room together.
+Encounters  The coloured rectangles are areas. Drag one to move it, or its edges to make it larger or smaller. The table
+            says for each ground which room a monster leads to: click a room to choose another one, a copy to change,
+            or no room. Without a room, and where there is no area, monsters appear all the same, but nothing happens
+            when they catch Link. On a road none appear; one that comes from beside it leads Link into the room for
+            roads. Where two areas lie on each other, the one whose colour you see counts: Western Hyrule before all
+            others, Death Mountain only before Maze Island.
+            In a room for encounters, the setting "Only in strong encounters" of an entity decides which monster brings
+            it. If no enemy in the room has it, the strong monster leads into an empty room.
+Names       Choose a name and draw. The pause menu shows it in an encounter on the map, and it chooses the music of
+            the overworld, which begins anew when Link comes out onto the map, not when he walks from one name into
+            another. A note sign means music of its own, if the music set has it (options, AUDIO SET): ISABELLE
+            CHIMING, the five sets called Nomaph, and WYNG do. In the others, among them ZELDA II (NES), the set of a
+            new player, all of the overworld sounds the same. For ZELDA II (NES) you can give these names files of
+            their own in data\music.json (_Overworld_DeathMountain and so on; "intro": null if your file has no other
+            one that begins). A town or a room behind an entrance has its own name: tab Room, "Name in the pause
+            menu".
+
+"Go there" at a door to the overworld opens the map where Link comes out. If the map does not say where that is, it asks
+you to click the place. "Look for problems" also names what is wrong with the overworld, such as an entrance to a room
+that you have deleted. The option ALTERNATE OVERWORLD GRAPHICS shows the original map, not your changes.
+
+LOOK FOR PROBLEMS (menu "File", or the tab "Adventure")
+
+Five lists. A click on a line opens the room or the place.
+Doors, maps, entities       What is missing or does not fit together, a door that Link cannot get in at, a lift or a way
+                            out below over ground that is closed, also further up, a place where he comes in in a wall,
+                            a woman whose quest the game does not have.
+Rooms nobody gets to        No way leads there from the start of the adventure, or only a door that is shut and that
+                            nothing in its room opens.
+Keys                        A palace has more locked doors than keys. The order in which Link finds them is not looked at.
+Overworld                   Entrances, docks, areas and encounters that do not work as they stand, and places where Link
+                            comes out and cannot walk away.
+Link may get stuck          Places in rooms you have changed that he can reach, but not leave again, even with the spell
+                            JUMP. The click shows the place with a red box. It takes some seconds for each room; Esc stops
+                            it. Rooms with lifts and other things that move are left out. It says "may" because it can be
+                            wrong: look at the place, and try it with F5.
+
+PIECES (menu "Edit")
+
+Select tiles, then "Keep these tiles as a piece..." and give it a name: a corner, a pillar, a house. "Pieces..."
+shows them all; "Use" makes one the brush, and each click puts it down. Pieces belong to you and not to one
+adventure, so you have them in every one. They are not packed with an adventure, and Undo does not bring back a
+piece that you deleted.
+
+WHERE LINK CAN JUMP (menu "View", "Jump reach of Link...")
+
+Click a place. The yellow box is Link. The lines are his widest jumps, the bright ones with a run-up. Green is where
+one step, one fall or one jump can end. It follows while you draw. "... with the spell JUMP" shows the same with
+the spell. A line that ends in deep water ends there because Link drowns. Lifts, moving platforms, the fairy and
+enemies that push him are not in it. The same entry takes it away.
+
+TRYING A PLACE (menu "Play")
+
+"From here" (F5), then a click: the game starts at that place, or on the ground below it, in the room that is open.
+"What Link has in a test..." says with what: levels, containers, lives, palace keys, sword skills, spells and items.
+The first check mark there switches it on; without it Link has what a new game of the adventure gives him. "Goes on
+where he died" puts him back on the last safe ground as long as he has lives, "Cannot be hurt" is for looking around.
+All this counts for F5 only, not for "From the start", and is not part of the adventure.
+
+WHAT PEOPLE AND SIGNS SAY (menu "Values", "Texts")
+
+Left all texts of the game with the rooms where they are said, and a search. Right the words, and beside them the box
+as the game will show it. The box has room for 4 lines of 11 letters; what does not fit is named below the field.
+Letters become capitals. In the tab Entities, "Edit..." beside the text of a person leads here too.
+
+Longer pause   at the end of a line: the game waits for half a second before it goes on.
+Quiet blank    a blank without the sound of typing. Signs move their words to the middle with it.
+
+Some texts have parts, A, B and so on: what a shop keeper offers, and what he says when Link has too few points. Above
+each part stands when it is said. "New text" makes one with a single part; for a shop keeper take a text of another one and
+press "Copy". Then choose your text for the person in the tab Entities. "As in the original" takes a change back.
+
+GIVING IT TO OTHERS (menu "File", "Pack as a zip to share...")
+
+Saves, and makes mods\testmod.zip beside the folder of your adventure. Only what the game reads goes in, and readme.txt,
+credits.txt and license.txt if you have put them there; the line at the bottom names what stayed out. Whoever gets it
+unpacks it into their own folder mods, or lets the game do it, and chooses it there, see PLAYING AN ADVENTURE;
+"how to play testmod.txt" in the zip says so.
+There is room for 5,000 files with 500 MB, one file at most 100 MB. The names of a file and its folders together can have
+150 letters. A file with ":" in its name stays out. Whether you write Data or data does not matter if the game unpacks the
+zip; for those who unpack it by hand on a phone the names have to be as in this guide.
+If a name has letters such as ø or ł, make the zip here: other programs do not always write down which letters they mean.
+Pictures and sounds go in as they are, with whatever your drawing program wrote into them (sometimes your name).
 
 THE NUMBERS OF THE GAME (menu "Values")
 
@@ -119,6 +270,8 @@ Fireballs, flames, axes, bolos and maces go through his plain shield.
 Ctrl+Z, Ctrl+Y  undo, redo          F5  play from a place that you click
 Ctrl+S          save                F6  play from the start
 Ctrl+F          search for a room   Alt+Left  the room before, if no entity is selected
+M               the map             O         the overworld
+Esc             back to the room, stops "Look for problems"
 
 F5 and F6 save first. These trials have their own saves. The version before the last save is kept as
 .bak. You can change the files of your adventure in other programs while the editor is open: it takes them over
@@ -126,8 +279,8 @@ when you come back. If you had changed the same file here, the editor's version 
 with .outside behind its name. A file that cannot be read is never lost either: it is kept as .damaged, and the
 line at the bottom says what is wrong with it.
 
-The overworld, texts and pictures cannot be changed in the editor yet; the rest of this file says how to do
-it by hand, in the folder of your adventure.
+Pictures and sounds cannot be changed in the editor yet; the rest of this file says how to do it by hand, in the
+folder of your adventure.
 
 Tiled finds the tiles of the rooms that the editor has saved, as long as the adventure is in the folder mods next
 to ZALiA.exe. If you copy a map into your adventure yourself, copy the folder tiled into it as well.
@@ -154,7 +307,8 @@ data\               Tables as text: enemies, items, texts, music, colours, what 
 mods\               Adventures, see above.
 assets\             Empty at first. Put pictures, sounds and music here, see below.
 assets_original.zip The game's own pictures and sounds, to start from.
-custom_playercharacter_graphics\   Up to 4 skins for Link: Name_Author.png
+custom_playercharacter_graphics\   Up to 4 skins for Link: Name_Author.png. Each adventure remembers the skin that was
+                                   chosen in it, by this name; the original keeps its own.
 custom_dungeon_graphics\           Up to 4 sets of palace tiles: Name_Author.png, for the randomizer
 tiled\              The tiles for Tiled. The game does not read this folder.
 
@@ -182,9 +336,14 @@ spikes and so on. In Map Properties, the Tile Layer Format must stay CSV and Inf
 
 A new tileset goes to assets\tilesets\ as a picture of 128 x 128 pixels.
 Who stands in a room and where its doors lead is not in the map but in data\spawns.json.
+There, "target_i" of PushableRefresher (it brings a pushed block back) is the place of its block in the
+list of the room, counted from 1. The editor keeps it right when things are deleted; by hand you do.
 
 
-THE OVERWORLD
+THE OVERWORLD BY HAND
+
+The editor does most of this, see THE OVERWORLD above. Only by hand: the sparkles (_Hidden_Exits_Help), _Scene_OWRC,
+and one more area, dock or boulder.
 
 Open ow_tile_data\OvrwA_00.json in Tiled. Everything in it counts, not only the ground. Start the
 game again to see a change. The map has to stay 256 x 256 tiles, and the names of the layers have
@@ -203,7 +362,7 @@ _Monster              The River Devil.
 CHANGE_01, ...        Water that Link can cross with the boots.
 _Hidden_Exits_Help    The sparkles of the option MARK HIDDEN OVERWORLD EXITS.
 AREA_WestA_01, ...    Rectangles: which encounters happen there (data\ow_encounters.json).
-AREA_NAMES            The name in the pause menu, which also picks the music. One marker for each
+AREA_NAMES            The name in the pause menu during an encounter; it also picks the music. One marker for each
                       name, from the green frame in the 11th row on: NORTH CASTLE FIELD, NORTH CASTLE
                       WOODS, NORTH CASTLE LAKE, RAURU WOODS, TANTARI DESERT, PARAPA DESERT, RUTO
                       MOUNTAINS, SARIA FIELD, SARIA WOODS, SARIA BAY, SARIA CEMETERY, MORUGE SWAMP,
@@ -316,4 +475,8 @@ GOOD TO KNOW
   give another world. Start a new game, or keep a copy of your saves.
 - The randomizer knows its towns and palaces from the map, so it works when you have moved them. It
   needs all of them.
+- Seven rooms have another map in the second quest: PalcB_016 (the second one is PalcB_019), PalcD_025 (PalcD_026),
+  PalcE_006 (PalcE_026), PalcE_018 (PalcE_029), PalcF_033 (PalcF_019), PalcG_029 (PalcG_065) and TownA_063
+  (TownA_072). What you draw in one of these rooms counts in both quests. If the second quest is to have a map of its
+  own there, change the file of the second one as well, or name another one in data\quest2_files.json.
 - How enemies behave and the rules of the game are program code. They cannot be changed this way.

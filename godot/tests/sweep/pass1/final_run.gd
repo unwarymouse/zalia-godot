@@ -202,7 +202,7 @@ func run() -> void:
 	for i in 3:
 		await press(JUMP)
 		await press(RIGHT)
-	for i in 3:                                  # RANDO, the port's DIFFICULTY, END
+	for i in 4:                                  # the port's ADVENTURE, RANDO, the port's DIFFICULTY, END
 		await press(KEY_T)
 	eq("NEW", "the cursor is on END", m._fsel.register_cursor, FileSelect.ROW_DONE)
 	await press(START)

@@ -103,6 +103,8 @@ var _atk3_timer := PackedInt32Array()   # per-column countdown (14)
 var udp_seen := false              # can_draw_self: off at every step (g_Step_A2.gml:7), on in udp
 var udp_tex: Texture2D
 var udp_xs := 1                    # xScale
+var _item := []                    # what version 2 holds: [object, version, room, row, id, own_place]
+var _item_sought := false
 
 static var _tex := {}
 
@@ -160,6 +162,8 @@ var _anchored := false
 
 func _ready() -> void:
 	var mn := get_parent()
+	if ver == 2 and mn != null:
+		_catch_item()
 	if _anchored or mn == null or solid.is_empty() or director.arena_x < 0:
 		return
 	var pc = mn.get("player") if "player" in mn else null
@@ -198,14 +202,63 @@ func anchor_spawn(pc_x: int, view_yc: int) -> void:
 	position = Vector2(xl, yt)
 
 
+## Carock_init2.gml:12 NPC_catch_item(): version 2 takes the item of his room, the first there is, and keeps it until he is dead.
+## GM makes the items of a room before all else (go_spawn_priorities.gml:11-57), here most stand behind him in the list: those he takes
+## at his first step, which comes before the first picture that shows the things of the room (Main._go_spawn_enter_room).
+## An item Link has already is not made at all there (:45): it goes, and he takes the next. Only a kind with a bit of its own can be
+## that. A doll, a key, a bag, a jar, a piece of a container counts by its row (data_spawn.gml:48-127), and a row that is taken is not
+## in the room, here as there.
+func _catch_item() -> void:
+	for n in get_parent().get_children():
+		if not n is ItemPickup or n.is_queued_for_deletion():
+			continue
+		var it := n as ItemPickup
+		if it.collected:
+			return
+		it.remove_from_group("enemies")
+		it.hide()
+		it.queue_free()
+		if Player.items & int(ItemPickup.registry().get(it.obj_name, {}).get("bit", 0)) == 0:
+			_item = [it.obj_name, it.ver, it.scene_key, it.spawn_i, it.rando_item_id, it.own_place]
+			return
+
+
+## GameObjectB_step.gml:61-72, the end of his death: the item falls out of where he was, with its spawn key and its id, so that it counts
+## as the room's own. A boss drops no key before it (:36, g.mod_NoBossKeyDrop = 1).
+func _drop_item() -> void:
+	if _item.is_empty() or get_parent() == null:
+		return
+	var it := ItemPickup.make(_item[0], _item[1])
+	it.is_drop = true
+	DropFall.attach(it, self)                       # vspd = 0
+	it.place_px(xl + (WW >> 1) - 4, yt + (HH >> 1) - 16)
+	it.settle(solid, solid_w, solid_h)              # Item_init_2.gml, before it has its key again: a fairy hovers over the floor
+	it.scene_key = _item[2]
+	it.spawn_i = _item[3]
+	it.rando_item_id = _item[4]
+	it.own_place = _item[5]
+	it.add_to_group("enemies")
+	it.add_to_group("spawned")
+	GameObj.gm_slot_register(it, _item[0])
+	get_parent().add_child(it)
+	GameAudio.play("_ItemDrop", it)
+	_item = []
+
+
 func tick(player: Player) -> void:
 	if dead:
 		return
+	if ver == 2 and not _item_sought and get_parent() != null:
+		_item_sought = true
+		if _item.is_empty():
+			_catch_item()
 	udp_seen = false
 	var dying := _boss_pending or (cur_hp <= 0 and dstate == DState.NORMAL)
 	if boss_death_tick() if is_boss else death_tick():      # an item guard dies as no boss
 		if dying and ver == 2:
 			_update_2()
+		if _death_done:
+			_drop_item()
 		position = Vector2(xl, yt)
 		queue_redraw()
 		return

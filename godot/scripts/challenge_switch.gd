@@ -6,7 +6,7 @@ extends Node2D
 ##    doorway OPENS; releasing re-closes it (complete toggles both ways).
 ##    The doorway starts CLOSED — its data_exit row is authored open=0
 ##    (extracted + enforced game-wide since session 21; this object toggles
-##    the runtime state via Main.closed_exits).
+##    the runtime state via Main.closed_exits and Main.opened_exits).
 ##  - ver 1 (MazIs_160/170): a LockedDoor (198, ver 3) stands at the
 ##    challenge's spot; all plates pressed ONCE latches complete until
 ##    a file is loaded (f.dm_challenges) and opens the door.
@@ -49,7 +49,7 @@ var scene_key := ""
 var spawn_i := -1
 var st: int = St.IDLE
 var timer := 0
-var main_ref: Node = null           # owns closed_exits (ver 3)
+var main_ref: Node = null           # owns closed_exits and opened_exits (ver 3)
 var exit_name := ""                 # the exit-0 doorway (ver 3)
 var exit_rect := Rect2()            # doorway px rect (draw anchor)
 var locked_door: LockedDoor = null  # ver 1
@@ -95,11 +95,12 @@ func adopt_exit(nm: String, rect: Rect2) -> void:
 func _set_exit_open(open: bool) -> void:
 	if main_ref == null or exit_name == "":
 		return
-	if "closed_exits" in main_ref:
-		if open:
-			main_ref.closed_exits.erase(exit_name)
-		else:
-			main_ref.closed_exits[exit_name] = true
+	if open:
+		main_ref.closed_exits.erase(exit_name)
+		main_ref.opened_exits[exit_name] = true    # its own flag says shut
+	else:
+		main_ref.opened_exits.erase(exit_name)
+		main_ref.closed_exits[exit_name] = true
 
 
 func _plates() -> Array:

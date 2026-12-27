@@ -26,7 +26,7 @@ func _go() -> void:
 	var b := RoomBook.new_room(p, "WestA", CAVE, true)
 	p.put(ModProject.MOD, ["start"], a + "20")
 	RoomBook.connect_exits(p, a + "10", b + "20")
-	RoomBook.set_exit(p, b, b + "10", {"goto": "OW"})
+	RoomBook.set_exit(p, b, b + "10", {"goto": "_WestA_0020"})      # into the North Castle, and out into the world from there
 	RoomBook.put_exits(p, a, RoomBook.exits(p, a).map(func(e: Dictionary) -> Dictionary:
 		return e.merged({"goto": a + "20"}, true) if e.num == 32 else e))
 	var ground := RoomBook.floor_at(RoomBook.map(p, a), 20) * 8

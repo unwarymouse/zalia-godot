@@ -112,10 +112,11 @@ func anchor_spawn(pc_x: int, view_yc: int) -> void:
 	# CLM-CLMS1-1 / CLM+CLMS1-1 / CLM+CLMS2-1 with CLMS1=7 CLMS2=21,
 	# ds_list_shuffle + COUNT=1). CEILING_Y = first solid row scanned UP from
 	# above GROUND_Y at the arena column, +1, <<3 (init2:28-30; not-found
-	# default (rm_rows-32)+6).
-	if SaveGame.quest_num > 1 and not director.quiet:
+	# default (rm_rows-32)+6). It goes with him, as every source (GameObj.boss_death_tick). As a guest in Shadow Link's
+	# fight on Hard, which has no gates of his, he brings none.
+	if SaveGame.quest_num > 1 and not director.quiet and director.gates_enabled:
 		var mn := get_parent()
-		if mn != null and mn.has_method("_make_regular_enemy"):
+		if mn != null and "scenes" in mn:
 			var acx := director.arena_x >> 3
 			var crow := solid_h - 32 + 6           # find_row_solid default
 			for r in range(clampi(((yt + HH) >> 3) - 1, 0, solid_h - 1), -1, -1):
@@ -125,10 +126,17 @@ func anchor_spawn(pc_x: int, view_yc: int) -> void:
 			crow += 1                              # ... + 1 (init2:29)
 			var cols := [acx - 22, acx - 8, acx + 6, acx + 20]
 			GmEngineRng.shuffle(cols)             # ds_list_shuffle (engine rng), COUNT 1 -> [0]
-			var e = mn._make_regular_enemy("SpDrA", 1, int(cols[0]) << 3, crow << 3, {})
-			if e != null:
-				e.add_to_group("spawned")
-				mn.add_child(e)
+			var sp := Spawner.new()                # as main._populate_spawns makes one of a row
+			sp.kind = "drop"
+			sp.solid = solid
+			sp.solid_w = solid_w
+			sp.solid_h = solid_h
+			sp.place_px(int(cols[0]) << 3, crow << 3)
+			sp.setup_drip_overdraw(mn.scenes[mn.idx], {}, Player.current_dungeon)
+			GameObj.gm_slot_register(sp, "SpDrA")    # behind his two gates: by this place it reads the random table (rand.gml)
+			sp.add_to_group("spawners")
+			sp.add_to_group("spawned")
+			mn.add_child(sp)
 
 
 func tick(player: Player) -> void:

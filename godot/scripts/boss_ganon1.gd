@@ -178,6 +178,7 @@ func _init() -> void:
 	cs_lft = [Vector2i(0, 34), Vector2i(0, 101)]
 	set_vitals(24, 0)        # HP_IDX $0D -> dl_HP[13] = 24, VESTIGIAL (init1:17)
 	is_boss = true
+	director.gates_enabled = false   # obj 36: never gated (Boss_init_2)
 	floor_hp = LAYER_HPS.duplicate()
 	if _tex_moai == null:
 		_tex_moai = load("res://assets/enemies/spr_Moai_1a_0.png") \

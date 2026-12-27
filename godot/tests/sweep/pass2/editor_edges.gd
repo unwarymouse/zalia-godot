@@ -38,6 +38,7 @@ func run() -> void:
 	await narrower_rooms()
 	await no_map()
 	await hand_written_room()
+	layer_without_a_name()
 	await always_there()
 	await played()
 	ed.queue_free()
@@ -143,7 +144,7 @@ func by_hand() -> void:
 	RoomBook.delete_room(p, r)
 	eq("V25", "a deleted room takes the colour with it that stands under its own name", p.at(RoomBook.SKY, [r]), null)
 	eq("V38", "a tileset that is inside the map counts by its name, as in the game", RoomBook.banks({"tilesets": [{"firstgid": 257, "source": "../x/ts_B.tsx"}, {"name": "ts_A"}]}), [[1, "ts_A"], [257, "ts_B"]])
-	eq("V17", "a door with nothing written has the place that the game gives it", [RoomBook.exit_area({}), RoomBook.arrival({})], [Rect2(0, 0, 16, 16), Rect2(-8, 0, 16, 32)])
+	eq("V17", "a door with nothing written has the place that the game gives it", [RoomBook.exit_area({}), RoomBook.arrival({})], [Rect2(0, 0, 16, 16), Rect2(0, 0, 16, 32)])
 	put_file("hand", "mod.json", "{\"title\": \"Mine\"}")
 	put_file("hand", "data/spawns.json", HAND)
 	p = ModProject.new()
@@ -618,6 +619,24 @@ func hand_written_room() -> void:
 	undo_all()
 
 
+## ModFiles.map_fault lets such a map through, and the game leaves the layer out (scene_loader.gd)
+func layer_without_a_name() -> void:
+	var p := ed.p
+	var m: Dictionary = RoomBook.map(p, "_WestA_3").duplicate(true)
+	var walls := RoomBook.walls_of(m)
+	m.layers[1].erase("name")
+	p.put(RoomBook.map_path(RoomBook.tile(p, "_WestA_3")), [], m)
+	errs.take()
+	eq("E5", "a layer without a name: the walls are found behind it", [ModFiles.map_fault(m), RoomBook.walls_of(m) == walls, errs.take()], ["", true, []])
+	eq("E5", "... it is none that is drawn, and gets no company", [RoomBook.is_drawn(m.layers[1]), RoomBook.layer_place(m, "BG0101") >= 0, errs.take()], [false, true, []])
+	var higher := RoomBook.resized(m, int(m.width), int(m.height) + 8)
+	eq("E5", "... the room gets another size", [RoomBook.walls_of(higher).slice(8 * int(m.width)) == walls, errs.take()], [true, []])
+	var r := RoomBook.new_room(p, "WestA", "_WestA_3", false, Vector2i(64, 32))
+	eq("E5", "... and lends its tiles to a new one", [RoomBook.walls_layer(RoomBook.map(p, r)) == RoomBook.walls_layer(m), errs.take()], [true, []])
+	eq("E5", "... whose water is looked for", [Partners.waterfalls(p, "_WestA_3"), errs.take()], [[], []])
+	undo_all()
+
+
 # ------------------------------------------------------------------ what the panels say
 func say_of(obj: String) -> String:
 	var panel: EntityPanel = ed._panels[1]
@@ -698,6 +717,13 @@ func played() -> void:
 	for e: Dictionary in RoomBook.exits(ed.p, TALL):
 		doors[e.name] = e.goto
 	await resize(TALL, -32)
+	var high := []                             # two rooms of 64 rows, into which he falls from the top
+	for on: bool in [true, false]:
+		var r := RoomBook.new_room(ed.p, "WestA", "_WestA_3", false, Vector2i(64, 64))
+		RoomBook.set_exit(ed.p, r, r + "20", {"goto": "OW", "spawn_x": 20, "spawn_y": 6})
+		if not on:
+			ed.p.put(RoomBook.VIEW, [RoomBook.tile(ed.p, r)], 1)
+		high.append(r)
 	await press(KEY_S, true)
 	ModFiles.set_roots([mod_dir])
 	ModInfo.edit = false
@@ -727,5 +753,66 @@ func played() -> void:
 		ways[d] = m.dbg_last_travel.get_slice("entry ", 1)
 	doors.erase("_EastA_5480")
 	eq("V15", "%s 32 rows lower, played: every door of the sides leads where it led" % TALL, ways, doors)
+	var seen := high.map(func(r: String) -> Array:
+		enter(m, r, r + "20")
+		step(m, 20)
+		var first := GmView.yt
+		step(m, 200)
+		return [first < 100, m.player.yt > 300, GmView.yt])
+	eq("E6", "a new room of 64 rows: the picture is up there with him and comes down with him; with the mark off it stays", seen, [[true, true, 234], [false, true, 234]])
+	as_the_game_counts(m)
 	m.queue_free()
 	await frames()
+
+
+## Where the doors stand and where Link comes in, for all of the original and for doors that are written and moved to
+## any column: RoomBook against main.gd exit_rect and _set_pc_spawn_xy
+func as_the_game_counts(m: Node) -> void:
+	var p := ModProject.new()
+	p.open("counts")
+	var game := func(e: Dictionary, size: Vector2i, view: int) -> Array:
+		GmView.room_start(size.x * 8, size.y * 8, view)
+		m._exit_enter = e
+		var box: Rect2i = m.exit_rect(e)
+		m._set_pc_spawn_xy(false)
+		GmView.snap(m.player.spawn_xl + 8, m.player.spawn_yt + 16)
+		m._set_pc_spawn_xy(false)
+		return [Rect2(box.position, Vector2(int(e.w), int(e.h)) * 8), Rect2(m.player.spawn_xl, m.player.spawn_yt, 16, 32)]
+	var off := [[], []]
+	var n := 0
+	for r: String in RoomBook.all(p):
+		var size := RoomMap.size_of(p, r)
+		m.current_room = r
+		for e: Dictionary in RoomBook.exits(p, r):
+			if int(e.type) & 4:                # he comes in where he left the other room
+				continue
+			var there: Array = game.call(e, size, int(m.scene_view.get(RoomBook.tile(p, r), 1)))
+			n += 1
+			if RoomBook.exit_area(e, size) != there[0]:
+				off[0].append([e.name, there[0]])
+			if RoomBook.arrival(e, size, RoomBook.view_of(p, r)) != there[1]:
+				off[1].append([e.name, there[1]])
+	eq("G4-01", "%d doors of the original stand where the game has them" % n, off[0], [])
+	eq("G4-08", "... and Link comes in there", off[1], [])
+	off = [[], [], []]
+	for wide: int in [32, 64, 96, 128]:
+		var size := Vector2i(wide, 64)
+		for way: int in [RoomBook.Way.LEFT, RoomBook.Way.RIGHT, RoomBook.Way.DOOR]:
+			for view in 4:
+				for x in range(-40, wide + 72, 5):
+					var e := {"num": RoomBook.FIRST[way], "type": RoomBook.TYPE[way], "x": x, "y": 10, "w": 2, "h": 4, "spawn_x": x + 1, "spawn_y": x}
+					var there: Array = game.call(e, size, view)
+					if RoomBook.exit_area(e, size) != there[0]:
+						off[0].append([wide, way, x, there[0]])
+					if RoomBook.arrival(e, size, view) != there[1]:
+						off[1].append([wide, way, view, x, there[1]])
+					# moved by hand: it goes as far as the game lets it
+					for by: int in [-7, 3]:
+						var to: Rect2 = game.call(e.merged(RoomBook.moved_exit(e, Vector2i(by, 1), wide), true), size, view)[0]
+						var beside := (wide - (2 if wide == 64 else 0)) * 8
+						var want: float = there[0].position.x + by * 8
+						if to.position != Vector2(clampf(want, beside, beside + 31 * 8) if way == RoomBook.Way.RIGHT else want, 88):
+							off[2].append([wide, way, x, by, to])
+	eq("G4-01", "doors written in any column, in rooms of 1 to 4 pages", off[0], [])
+	eq("G4-08", "... and Link's places", off[1], [])
+	eq("G4-01", "... moved: a right door stays on the page beside the room", off[2], [])

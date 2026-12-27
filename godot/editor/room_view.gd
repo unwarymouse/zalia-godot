@@ -12,26 +12,46 @@ signal pointed(cell: Vector2i)
 
 enum Mode { TILES, THINGS, DOORS, LOOK }
 enum Tool { PAINT, ERASE, FILL, BOX, PICK, SELECT }
+enum Wall { NONE, USUAL, WALL, PLATFORM }
 const TILE := 8
 const SCREEN := Vector2(480, 270)              # what the game shows at once
 const ZOOMS := [0.5, 1.0, 2.0, 3.0, 4.0, 6.0, 8.0]
 const WALL_COLORS := {1: Color(1, 0.25, 0.2, 0.45), 2: Color(1, 0.85, 0.2, 0.45)}
+const FAR := 1000                              # _way_off: one of these weighs more than all smaller differences of a brush
 
 var p: ModProject
 var room := ""
 var mode := Mode.TILES
 var tool := Tool.PAINT
-var layer := -1                                # the one that is drawn on
-var off_layers := {}                               # layer -> true
+var layer := -1:                               # the one that is drawn on
+	set(i):
+		layer = i
+		if i >= 0 and i < _ids.size():
+			_wanted.erase(_ids[i])
+			_wanted.append(_ids[i])
+var off_layers := {}:                          # layer -> true
+	set(those):
+		off_layers = those
+		_off_gone = []
 var show_walls := false
 var show_grid := true
 var show_things := true
 var show_view := false                         # the part of the room that fits on the screen
 var brush := {}                                # {w, h, parts: {layer or -1 = the chosen one: [codes]}}
+var wall_with := Wall.USUAL                    # what a tile behind Link brings along into the walls
 var placing := ""                              # the kind of entity that a click brings
 var sel: Array[int] = []                       # rows
 var sel_exit := ""
 var play_pick := false
+## func(cell: Vector2i): gets the next click, counted as in play_at. It survives a change of room, so the function has to
+## look at view.room.
+var pick := Callable():
+	set(then):
+		pick = then
+		pick_box = true
+## Does the box in Link's size follow the mouse until then? Whoever asks for something else sets this after `pick`.
+var pick_box := true
+var overlays: Array[Callable] = []             # each func(view: RoomView), draws last on `over`
 
 var zoom := 2.0
 var pan := Vector2(20, 20)
@@ -43,6 +63,9 @@ var _ghost := Node2D.new()                     # the brush as it would look here
 var _ghost_of := []
 var _drawn: Array[TileMapLayer] = []
 var _layer_of: Array[int] = []                 # of each in _drawn
+var _ids := []                                 # which layer each number means (_id_of), in the picture that is shown
+var _wanted := []                              # the layers that were chosen in this room, the last one last
+var _off_gone := []                            # hidden ones that are taken away: hidden again if they come back
 var _banks := []
 var _walls := PackedInt32Array()
 var _size := Vector2i.ZERO                     # in tiles
@@ -50,11 +73,15 @@ var _drag := ""                                # what the held button does
 var _from := Vector2.ZERO
 var _now := Vector2.ZERO
 var _work := {}                                # layer -> its tiles during a stroke
+var _raws := {}                                # tile -> its number in this map, also during a stroke
 var _last := Vector2i(-1, -1)
 var _box := Rect2i()                           # selected tiles
 var _shift := Vector2.ZERO                     # how far the selected ones are dragged
+var _clip_tiles := {}                          # copied tiles, as `brush`
 var _clip: Array = []                          # copied entities
+var _clip_of := []                             # [the list they were copied out of, their places in it]
 var _quiet := false
+static var _usual := {}                        # data/tile_walls.json
 
 
 func _init() -> void:
@@ -91,6 +118,9 @@ func open(project: ModProject, new_room: String) -> void:
 		off_layers.clear()
 		_box = Rect2i()
 		layer = -1
+		_ids = []
+		_wanted = []
+		_off_gone = []
 	rebuild()
 	if other:
 		fit()
@@ -127,15 +157,53 @@ func rebuild() -> void:
 	_banks = RoomBook.banks(m)
 	_walls = RoomBook.walls_of(m)
 	_size = Vector2i(int(m.width), int(m.height))
+	_box = _box.intersection(Rect2i(Vector2i.ZERO, _size))    # the room may have become smaller
 	back.size = _size * TILE
 	back.color = Color(str(p.at(RoomBook.SKY, [room], p.at(RoomBook.SKY, [tile], "#010101"))))
+	_same_layers(m)
 	if layer < 0 or layer >= m.layers.size():
-		layer = _layer_of[-1] if not _layer_of.is_empty() else -1
+		_fall_to(_layer_of[-1] if not _layer_of.is_empty() else -1)
 	show_layers()
 	_place_world()
 
 
+## Another layer, without anybody having chosen it: if the one before it comes back, that one counts again.
+func _fall_to(i: int) -> void:
+	var wanted := _wanted
+	_wanted = []
+	layer = i
+	_wanted = wanted
+
+
+## Undo, redo and a new order of the layers give them other numbers: the chosen one and the hidden ones stay the same
+## layers. If the chosen one is gone, it is the one that was chosen before it, -1 = none of those is left.
+func _same_layers(m: Dictionary) -> void:
+	var ids := range(m.layers.size()).map(_id_of.bind(m))
+	if ids == _ids:
+		return
+	if not _ids.is_empty():
+		var off := _off_gone + off_layers.keys().filter(func(i: int) -> bool: return i < _ids.size()).map(func(i: int) -> Array: return _ids[i])
+		off_layers.clear()
+		for id: Array in off:
+			if id in ids:
+				off_layers[ids.find(id)] = true
+		_off_gone = off.filter(func(id: Array) -> bool: return not id in ids)
+		var now := [_ids[layer]] if layer >= 0 and layer < _ids.size() else []
+		var left := (now + _wanted).filter(func(id: Array) -> bool: return id in ids)
+		_fall_to(ids.find(left[-1]) if not left.is_empty() else -1)
+	_ids = ids
+
+
+## What tells the layer `i` from the others whatever its name and place: its number in the file, and which one of that
+## number it is; without one its name. As text: a map written by hand may have words among the numbers, and the two cannot
+## be compared. 5, the word "5" and the name "5" are three.
+static func _id_of(i: int, m: Dictionary) -> Array:
+	var what := func(l: Dictionary) -> String: return var_to_str(l.get("id", [l.get("name")]))
+	return [what.call(m.layers[i]), range(i).filter(func(k: int) -> bool: return what.call(m.layers[k]) == what.call(m.layers[i])).size()]
+
+
 func show_layers() -> void:
+	_ghost_of = []                             # the brush may go to other layers now, or these have other colours
 	for i in _drawn.size():
 		_drawn[i].visible = not off_layers.has(_layer_of[i])
 	over.queue_redraw()
@@ -238,15 +306,22 @@ func _draw_over() -> void:
 		Mode.THINGS:
 			if _drag == "band":
 				over.draw_rect(Rect2(_from, _now - _from).abs(), Color(1, 1, 0, 0.8), false, 1.0)
-			elif placing != "" and _drag == "" and not play_pick:
+			elif placing != "" and _drag == "" and not _asked():
 				_draw_row(EntityBook.new_row(placing, _snap(to_room(_now)), _step()), 0.6)
-	if play_pick:
+	if _asked() and pick_box:
 		over.draw_rect(_box_of(_link_at(_now)), Color(0.3, 1, 0.3, 0.7))
+	for f in overlays:
+		f.call(self)
+
+
+## The next click says a place and does nothing to the room.
+func _asked() -> bool:
+	return play_pick or pick.is_valid()
 
 
 func _show_ghost() -> void:
 	var c := cell(_now)
-	_ghost.visible = mode == Mode.TILES and tool == Tool.PAINT and _drag == "" and not play_pick and _in_room(c) and not brush.is_empty()
+	_ghost.visible = mode == Mode.TILES and tool == Tool.PAINT and _drag == "" and not _asked() and _in_room(c) and not brush.is_empty()
 	if not _ghost.visible:
 		return
 	_ghost.position = c * TILE
@@ -256,26 +331,35 @@ func _show_ghost() -> void:
 	_ghost_of = now
 	for n in _ghost.get_children():
 		n.free()
-	for part in brush.parts:
-		var i := _target(part)
-		if not i in _layer_of:
-			continue
-		var b := []
+	for l in pictures_of(brush):
+		_ghost.add_child(l)
+
+
+## A brush as it looks in this room, a node for each of its layers that the room has. Who asks puts them somewhere or
+## frees them.
+func pictures_of(b: Dictionary) -> Array[TileMapLayer]:
+	var out: Array[TileMapLayer] = []
+	var to := targets(b.get("parts", {}))
+	var parts := to.keys().filter(func(k: Variant) -> bool: return to[k] in _layer_of)
+	parts.sort_custom(func(x: Variant, y: Variant) -> bool: return to[x] < to[y])
+	for part in parts:
+		var sets := []
 		var data := []
-		for code: Array in brush.parts[part]:
+		for code: Array in b.parts[part]:
 			if code.is_empty():
 				data.append(0)
 				continue
-			var at := b.find_custom(func(e: Array) -> bool: return e[1] == code[0])
+			var at := sets.find_custom(func(e: Array) -> bool: return e[1] == code[0])
 			if at < 0:
-				at = b.size()
-				b.append([1 + 256 * at, code[0]])
-			data.append((b[at][0] + int(code[1])) | int(code[2]))
-		if b.is_empty():
+				at = sets.size()
+				sets.append([1 + 256 * at, code[0]])
+			data.append((sets[at][0] + int(code[1])) | int(code[2]))
+		if sets.is_empty():
 			continue
-		var l := SceneLoader._paint_layer({"data": data}, b, TileDB.scene_set, brush.w, brush.h, false, {"cells": 0, "skipped_cells": 0, "flips": 0})
-		l.material = colors_of(i)
-		_ghost.add_child(l)
+		var l := SceneLoader._paint_layer({"data": data}, sets, TileDB.scene_set, b.w, b.h, false, {"cells": 0, "skipped_cells": 0, "flips": 0})
+		l.material = colors_of(to[part])
+		out.append(l)
+	return out
 
 
 func _draw_walls() -> void:
@@ -341,20 +425,18 @@ func _draw_things() -> void:
 
 func _draw_exits() -> void:
 	for e: Dictionary in RoomBook.exits(p, room):
-		var a := RoomBook.exit_area(e)
-		var b := RoomBook.arrival(e)
 		var mine: bool = e.get("name", "") == sel_exit and sel_exit != "" and mode == Mode.DOORS
-		if mine and _drag == "exit":
-			a.position += _shift
 		if mine and _drag in ["exit", "arrival"]:
-			b.position += _shift
+			e = e.merged(RoomBook.moved_exit(e, Vector2i(_shift / TILE), _size.x, _drag == "exit"), true)
+		var a := RoomBook.exit_area(e, _size)
+		var b := RoomBook.arrival(e, _size, RoomBook.view_of(p, room))
 		var c := Color.YELLOW if mine else Color(0.35, 1, 0.45)
 		var box := _box_of(a)
 		over.draw_rect(box, Color(c, 0.18))
 		over.draw_rect(box, c, false, 2.0 if mine else 1.0)
 		over.draw_rect(_box_of(b), Color(c, 0.35))
 		var to = e.get("goto")
-		var t: String = "%s  →  %s" % [str(e.get("name", "")).right(2), "overworld" if str(to) == "OW" else ("?" if to == null else str(to))]
+		var t: String = str(e.get("name", "")).right(2) + "  (only in)" if RoomMap.only_in(e) else "%s  →  %s" % [str(e.get("name", "")).right(2), "overworld" if str(to) == "OW" else ("?" if to == null else str(to))]
 		var at := Vector2(clampf(box.position.x, 4, maxf(4, size.x - 170)), clampf(box.position.y - 4, pan.y + 14, size.y - 8))
 		_text(at, t + ("" if RoomBook.number(e, "open", 1) else "  (shut)"), c)
 
@@ -362,6 +444,8 @@ func _draw_exits() -> void:
 func _draw_brush() -> void:
 	if _box.has_area():
 		over.draw_rect(_box_of(Rect2(_box.position * TILE, _box.size * TILE)), Color(0.4, 0.9, 1), false, 2.0)
+	if pick.is_valid():                        # the next click draws nothing
+		return
 	var c := cell(_now)
 	match tool:
 		Tool.BOX when _drag == "box":
@@ -385,6 +469,8 @@ func _gui_input(ev: InputEvent) -> void:
 		accept_event()
 	elif ev is InputEventMouseMotion:
 		pointed.emit(cell(_now))
+		if _drag == "pan" and not ev.button_mask & (MOUSE_BUTTON_MASK_LEFT | MOUSE_BUTTON_MASK_MIDDLE):      # a window got the letting go
+			_drag = ""
 		if _drag == "pan":
 			pan += ev.relative
 			_place_world()
@@ -412,8 +498,11 @@ func _button(ev: InputEventMouseButton) -> void:
 				_drag = ""
 		MOUSE_BUTTON_RIGHT:
 			if ev.pressed and _drag == "":
-				if play_pick or placing != "":
+				if _asked() or placing != "":
+					if _asked():
+						said.emit("Nothing was chosen.")
 					play_pick = false
+					pick = Callable()
 					placing = ""
 					chosen.emit()
 				elif mode == Mode.TILES:
@@ -435,10 +524,16 @@ func _button(ev: InputEventMouseButton) -> void:
 func _press(ev: InputEventMouseButton) -> void:
 	_from = ev.position
 	_shift = Vector2.ZERO
-	if play_pick:
+	if _asked():
+		var foot := _link_at(ev.position)
+		var there := Vector2i(foot.position.x / TILE, foot.end.y / TILE)
+		var then := pick
+		pick = Callable()                      # before the call: it may ask for the next place
 		play_pick = false
-		var at := _link_at(ev.position)
-		play_at.emit(Vector2i(at.position.x / TILE, at.end.y / TILE))
+		if then.is_valid():
+			then.call(there)
+		else:
+			play_at.emit(there)
 		return
 	match mode:
 		Mode.TILES:
@@ -471,7 +566,7 @@ func _release() -> void:
 			_fill_box(_cells(_from, _now))
 		"select":
 			_box = _cells(_from, _now).intersection(Rect2i(Vector2i.ZERO, _size))
-			said.emit("%d x %d tiles selected. Ctrl+C copies, Del empties them." % [_box.size.x, _box.size.y])
+			said.emit("%d x %d tiles selected. Ctrl+C copies them of all layers that are shown, Del empties them in the chosen one." % [_box.size.x, _box.size.y])
 		"things":
 			if _shift != Vector2.ZERO:
 				var rows := RoomBook.rows(p, room).duplicate()
@@ -489,11 +584,12 @@ func _release() -> void:
 			if _shift != Vector2.ZERO:
 				var d := Vector2i(_shift / TILE)
 				var e: Dictionary = RoomBook.find_exit(p, sel_exit)[1]
-				var new := {"spawn_x": RoomBook.number(e, "spawn_x") + d.x, "spawn_y": RoomBook.number(e, "spawn_y") + d.y}
-				if was == "exit":
-					new.merge({"x": RoomBook.number(e, "x") + d.x, "y": RoomBook.number(e, "y") + d.y})
+				var new := RoomBook.moved_exit(e, d, _size.x, was == "exit")
+				var why := RoomBook.held_back(e, d.x, new, map(), RoomBook.view_of(p, room))
 				RoomBook.set_exit(p, room, sel_exit, new)
 				chosen.emit()
+				if why != "":
+					said.emit(why)
 	_shift = Vector2.ZERO
 
 
@@ -526,6 +622,7 @@ func key(ev: InputEventKey) -> bool:
 	match ev.keycode:
 		KEY_ESCAPE:
 			play_pick = false
+			pick = Callable()
 			placing = ""
 			_box = Rect2i()
 			sel.clear()
@@ -575,21 +672,32 @@ func key(ev: InputEventKey) -> bool:
 	return true
 
 
-func copy() -> void:
+## False = there was nothing to copy: the copy from before stays
+func copy() -> bool:
 	match mode:
 		Mode.TILES:
 			if not _box.has_area():
 				said.emit("Select tiles first (tool Select, key S).")
-				return
-			brush = _taken(_box)
+				return false
+			var taken := _taken(_box)
+			if taken.parts.is_empty():
+				said.emit("There is nothing in these tiles of the layers that are shown.")
+				return false
+			brush = taken
+			_clip_tiles = brush.duplicate(true)    # `flip` turns the brush itself
 			tool = Tool.PAINT
-			said.emit("Copied: %d x %d tiles of all layers that are shown. A click puts them down." % [_box.size.x, _box.size.y])
+			said.emit("Copied: " + _in_words(brush))
 			_box = Rect2i()
 			chosen.emit()
 		Mode.THINGS:
+			if sel.is_empty():
+				said.emit("Select entities first: click one, or drag a box around several.")
+				return false
 			var rows := RoomBook.rows(p, room)
 			_clip = sel.map(func(i: int) -> Dictionary: return rows[i].duplicate(true))
+			_clip_of = [rows.duplicate(true), sel.duplicate()]
 			said.emit("%d copied. Ctrl+V puts them down at the mouse." % _clip.size())
+	return true
 
 
 func cut() -> void:
@@ -597,20 +705,39 @@ func cut() -> void:
 		said.emit("A door cannot be cut. Del takes it away.")
 		return
 	var r := _box
-	copy()
+	if not copy():
+		return
 	if mode == Mode.THINGS:
 		delete_selected()
 	elif mode == Mode.TILES and r.has_area():
 		_begin_work()
-		for i: int in _seen():
-			for y in range(r.position.y, r.end.y):
-				for x in range(r.position.x, r.end.x):
-					_set_cell(i, Vector2i(x, y), [])
+		var walls := RoomBook.walls_layer(map())
+		for i: int in _seen():                 # what the copy has goes away, and no more
+			var codes: Array = brush.parts.get(_key_of(map(), i), [])
+			for n in codes.size():
+				var c := r.position + Vector2i(n % r.size.x, n / r.size.x)
+				if not codes[n].is_empty():    # ground that is hidden stays, so its wall does
+					_set_cell(i, c, _mark(_ground_at(c)) if i == walls and layer != walls else [])
 		_end_stroke("Cut")
-		said.emit("Cut: %d x %d tiles of all layers that are shown. A click puts them down." % [r.size.x, r.size.y])
+		said.emit("Cut: " + _in_words(brush))
 
 
+static func _in_words(b: Dictionary) -> String:
+	return "%d x %d tiles of all layers that are shown%s. A click puts them down." % [b.w, b.h, ", with their walls" if b.parts.has("SOLIDS") else ""]
+
+
+## Entities are put down at the mouse. Copied tiles are in the hand already, and come back into it if another tile was
+## chosen since.
 func paste() -> void:
+	if mode == Mode.TILES:
+		if _clip_tiles.is_empty():
+			said.emit("Copy tiles first: tool Select (key S), then Ctrl+C.")
+			return
+		_box = Rect2i()
+		brush = _clip_tiles.duplicate(true)
+		tool = Tool.PAINT
+		chosen.emit()
+		said.emit("Copied tiles go down with the next click.")
 	if mode != Mode.THINGS or _clip.is_empty():
 		return
 	var all := EntityBook.area(_clip[0])
@@ -622,23 +749,19 @@ func paste() -> void:
 	for row in _clip:
 		sel.append(rows.size())
 		rows.append(EntityBook.moved(row, EntityBook.place(row) + by))
-	_put_rows("Paste", rows)
+	_put_rows("Paste", Partners.adopt(rows, sel, _clip_of[0], _clip_of[1]))
 
 
 func delete_selected() -> void:
 	match mode:
 		Mode.TILES:
-			if _box.has_area():
+			if _box.has_area() and _can_draw():
 				_begin_work()
 				_put_cells(_box, func(_x: int, _y: int) -> Array: return [])
 				_end_stroke("Empty")
 		Mode.THINGS:
 			if not sel.is_empty():
-				var rows := []
-				var all := RoomBook.rows(p, room)
-				for i in all.size():
-					if not i in sel:
-						rows.append(all[i])
+				var rows := Partners.renumber(RoomBook.rows(p, room), sel)
 				sel.clear()
 				_put_rows("Delete", rows)
 		Mode.DOORS:
@@ -701,9 +824,9 @@ func _press_doors(ev: InputEventMouseButton) -> void:
 	var hit := ""
 	var what := "exit"
 	for e: Dictionary in RoomBook.exits(p, room):
-		var there := RoomBook.exit_area(e).grow(2).has_point(at) and not ev.shift_pressed
+		var there := RoomBook.exit_area(e, _size).grow(2).has_point(at) and not ev.shift_pressed
 		var n := str(e.get("name", ""))
-		if (there or RoomBook.arrival(e).has_point(at)) and n != "" and (hit == "" or n == sel_exit):
+		if (there or RoomBook.arrival(e, _size, RoomBook.view_of(p, room)).has_point(at)) and n != "" and (hit == "" or n == sel_exit):
 			hit = n
 			what = "exit" if there else "arrival"
 	if hit != "" and ev.double_click:
@@ -721,16 +844,25 @@ func _cells(a: Vector2, b: Vector2) -> Rect2i:
 	return Rect2i(mini(c.x, d.x), mini(c.y, d.y), absi(c.x - d.x) + 1, absi(c.y - d.y) + 1)
 
 
+## Is a layer chosen that is shown? If not, it is said.
+func _can_draw() -> bool:
+	if layer < 0 or layer >= map().layers.size() or not (layer in _layer_of or layer == RoomBook.walls_layer(map())):
+		said.emit("Choose a layer first.")
+	elif off_layers.has(layer):
+		said.emit("This layer is not shown. Show it first to draw on it.")
+	else:
+		return true
+	return false
+
+
 func _press_tiles(ev: InputEventMouseButton) -> void:
 	var c := cell(ev.position)
 	if tool == Tool.SELECT:
 		_drag = "select"
 	elif tool == Tool.PICK:
 		_pick(c)
-	elif layer < 0 or layer >= map().layers.size() or not (layer in _layer_of or layer == RoomBook.walls_layer(map())):
-		said.emit("Choose a layer first.")
-	elif off_layers.has(layer):
-		said.emit("This layer is not shown. Show it first to draw on it.")
+	elif not _can_draw():
+		return
 	elif tool != Tool.ERASE and brush.get("parts", {}).is_empty():
 		said.emit("Choose a tile first.")
 	elif (tool in [Tool.BOX, Tool.FILL] or tool == Tool.PAINT and brush.parts.has(-1)) and _part().is_empty():
@@ -749,8 +881,9 @@ func _press_tiles(ev: InputEventMouseButton) -> void:
 
 ## What the brush has for the chosen layer, [] = nothing. Into the walls go only the two marks for them.
 func _part() -> Array:
-	for part in brush.get("parts", {}):
-		if _target(part) == layer:
+	var to := targets(brush.get("parts", {}))
+	for part in to:
+		if to[part] == layer:
 			var codes: Array = brush.parts[part]
 			if layer != RoomBook.walls_layer(map()) or codes.all(_is_mark):
 				return codes
@@ -764,6 +897,7 @@ static func _is_mark(code: Array) -> bool:
 func _begin_work() -> void:
 	p.begin("Tiles")
 	_work = {}
+	_raws = {}
 
 
 func _data(i: int) -> Array:
@@ -776,8 +910,12 @@ func _data(i: int) -> Array:
 func _set_cell(i: int, c: Vector2i, code: Array) -> void:
 	if not _in_room(c) or i == RoomBook.walls_layer(map()) and not _is_mark(code):
 		return
-	var raw := RoomBook.raw(p, path(), code)
+	if not _raws.has(code):                    # asking the map takes longer than all the rest
+		_raws[code] = RoomBook.raw(p, path(), code)
+	var raw: int = _raws[code]
 	_data(i)[c.y * _size.x + c.x] = raw
+	if _banks.size() != map().tilesets.size():
+		_banks = RoomBook.banks(map())
 	if i == RoomBook.walls_layer(map()):
 		_walls[c.y * _size.x + c.x] = code[1] & 255 if not code.is_empty() else 0
 		return
@@ -785,39 +923,172 @@ func _set_cell(i: int, c: Vector2i, code: Array) -> void:
 	if raw == 0:
 		node.erase_cell(c)
 		return
-	if _banks.size() != map().tilesets.size():
-		_banks = RoomBook.banks(map())
 	var one := SceneLoader._paint_layer({"data": [raw]}, _banks, TileDB.scene_set, 1, 1, false, {"cells": 0, "skipped_cells": 0, "flips": 0})
 	node.set_cell(c, one.get_cell_source_id(Vector2i.ZERO), one.get_cell_atlas_coords(Vector2i.ZERO), one.get_cell_alternative_tile(Vector2i.ZERO))
 	one.free()
 
 
+## Another adventure may have a table of its own.
+static func forget_walls() -> void:
+	_usual = {}
+
+
+## What this tile is in the original: 1 wall, 2 platform, 0 neither, or it has it both ways (data/tile_walls.json)
+static func usual(code: Array) -> int:
+	if code.is_empty():
+		return 0
+	if _usual.is_empty():
+		_usual = JSON.parse_string(ModFiles.read("res://data/tile_walls.json"))
+	return int(_usual.get(TileDB.ALIASES.get(code[0], code[0]), {}).get(str(int(code[1])), 0))
+
+
+func _is_behind(i: int) -> bool:
+	return str(map().layers[i].name).begins_with("BG")
+
+
+## The tile of a layer at `c`, as the stroke has it by now
+func _code_at(i: int, c: Vector2i) -> Array:
+	var data: Array = _work[i] if _work.has(i) else map().layers[i].data
+	return RoomBook.code(_banks, int(data[c.y * _size.x + c.x]))
+
+
+## The kind of the ground at `c`: that of the layer behind Link that is nearest to him, a hidden one as well; 0 = none
+func _ground_at(c: Vector2i) -> int:
+	var out := 0
+	for i in _layer_of:
+		var kind := usual(_code_at(i, c)) if _is_behind(i) else 0
+		out = kind if kind != 0 else out
+	return out
+
+
+static func _mark(kind: int) -> Array:
+	return [RoomBook.MARKER, kind, 0] if kind != 0 else []
+
+
+## A tile on this layer, with its wall. A copy has its walls with it, so its tiles bring none of their own.
+func _paint(i: int, c: Vector2i, code: Array, copied := false) -> void:
+	var walls := RoomBook.walls_layer(map())
+	if wall_with == Wall.NONE or walls < 0 or not _is_behind(i) or not _in_room(c):
+		_set_cell(i, c, code)
+		return
+	var was := _code_at(i, c)
+	_set_cell(i, c, code)
+	var kind := 0
+	if not copied and not code.is_empty():
+		kind = 1 if wall_with == Wall.WALL else (2 if wall_with == Wall.PLATFORM else usual(code))
+	if kind == 0:
+		if _walls[c.y * _size.x + c.x] == 0:   # no wall comes and none is here: ground may lack it on purpose, as a passage
+			return
+		# the old one goes if the tile before can have brought it, and that of the ground still here is left
+		if usual(was) == 0 and (was.is_empty() or copied or wall_with == Wall.USUAL):
+			return
+		kind = _ground_at(c)
+	_set_cell(walls, c, _mark(kind))
+
+
 func _put_cells(r: Rect2i, code_at: Callable) -> void:
 	for y in range(r.position.y, r.end.y):
 		for x in range(r.position.x, r.end.x):
-			_set_cell(layer, Vector2i(x, y), code_at.call(x, y))
+			_paint(layer, Vector2i(x, y), code_at.call(x, y))
 
 
-## The layer of this map that a part of the brush belongs to, -1 = none
-func _target(part: Variant) -> int:
-	if part is int:
-		return layer
-	var m := map()
-	var what := str(part).get_slice("\n", 0)
-	var which := str(part).get_slice("\n", 1).to_int() if "\n" in part else 0
-	var n := which
-	for i in m.layers.size():
-		if m.layers[i].name == what or what == "SOLIDS" and i == RoomBook.walls_layer(m):
-			if n == 0:
-				return i
-			n -= 1
-	n = which
-	for i in _layer_of:                        # another room calls it otherwise: the same place before or behind Link
-		if str(m.layers[i].name).left(4) == what.left(4):
-			if n == 0:
-				return i
-			n -= 1
-	return -1
+## The layer of this room for each part of a brush, -1 = none, never one for two. The walls go to the walls, and what was
+## taken from the list to the chosen layer. A layer of the copy goes to the one with its name, else to one at the same
+## place before or behind Link, else to the nearest on that side of him: rooms number their depths differently. Hidden ones
+## come last, and one that is water or spikes takes only the same.
+func targets(parts: Dictionary) -> Dictionary:
+	var names: Array = map().layers.map(func(l: Dictionary) -> String: return str(l.name))
+	var free: Array = _layer_of.duplicate()
+	var to := {}
+	var rest := []                             # the layers of a copy
+	for part in parts:
+		to[part] = layer if part is int else (RoomBook.walls_layer(map()) if part == "SOLIDS" else -1)
+		free.erase(to[part])
+		if part is String and part != "SOLIDS":
+			rest.append(part)
+	for whole: bool in [true, false]:
+		for part: String in rest.filter(func(k: String) -> bool: return to[k] < 0):
+			var what := part.get_slice("\n", 0) if whole else part.left(4)
+			var like := range(names.size()).filter(func(i: int) -> bool:
+				return names[i] == what if whole else names[i].left(4) == what and _suits(names[i], part) and not off_layers.has(i))
+			var which := part.get_slice("\n", 1).to_int() if "\n" in part else 0
+			if which < like.size() and like[which] in free:
+				to[part] = like[which]
+				free.erase(to[part])
+	for side: String in ["BG", "FG"]:
+		to.merge(_share_out(rest.filter(func(k: String) -> bool: return to[k] < 0 and k.begins_with(side)),
+			free.filter(func(i: int) -> bool: return names[i].begins_with(side)), _way_off.bind(to)), true)
+	return to
+
+
+## How badly the layer `i` fits a part, -1 = not at all; `to` = the parts that have their place already. What counts
+## first: that it is to be seen; then that it is not before what it was behind, or behind what it was before; then that it
+## does what the other one did; then the depth; then the colours.
+func _way_off(part: String, i: int, to: Dictionary) -> int:
+	var n := str(map().layers[i].name)
+	if not _suits(n, part):
+		return -1
+	var keys := to.keys()
+	var crossed := 0
+	for k in keys:
+		if k is String and k.left(2) == part.left(2) and to[k] >= 0 and (keys.find(k) < keys.find(part)) != (to[k] < i):
+			crossed += 1
+	var out := 0
+	for less: int in [int(off_layers.has(i)), crossed, int(_does(n) != _does(part)), absi(n.substr(2, 2).to_int() - part.substr(2, 2).to_int()), int(_colours(n) != _colours(part))]:
+		out = out * FAR + less
+	return out
+
+
+## Can a layer with the name `n` take this part? One that does something only takes what did the same: Link would drown in
+## a bush that lies in the water.
+static func _suits(n: String, part: String) -> bool:
+	return _does(n) == [] or _does(n) == _does(part)
+
+
+## The words in the name of a layer, or of a part, that are more than a description: water, spikes ... (SceneLoader)
+static func _does(n: String) -> Array:
+	return Array(n.get_slice("\n", 0).replace(",", " ").split(" ", false)).filter(func(w: String) -> bool:
+		return ["LIQUID", "SPIKE", "BREAK_", "HIDDEN", "BURNABLE", "VISIBLE_00", "CHAIN0"].any(func(k: String) -> bool: return w.begins_with(k)))
+
+
+## Which of the four sets of colours a layer has, and in which order (Palette.layer_palette)
+static func _colours(n: String) -> Array:
+	n = n.get_slice("\n", 0)
+	return [posmod(n.substr(4, 2).hex_to_int() - 1, 4), n.get_slice("PERMUT_", 1).get_slice(" ", 0).trim_suffix(",") if "PERMUT_" in n else ""]
+
+
+## Shares out `free` to `parts`, both from back to front: to as many as can be, in the same order, and of all ways the one
+## with the least off(part, layer) in all.
+static func _share_out(parts: Array, free: Array, off: Callable) -> Dictionary:
+	var lost := FAR ** 5                       # _way_off has five steps
+	var next := []                             # [off in all, part -> layer] of the parts after this one, by the first layer left
+	for b in free.size() + 1:
+		next.append([0, {}])
+	for a in range(parts.size() - 1, -1, -1):
+		var now := next.duplicate()
+		now[-1] = [next[-1][0] + lost, next[-1][1]]
+		for b in range(free.size() - 1, -1, -1):
+			var ways := [now[b + 1], [next[b][0] + lost, next[b][1]]]
+			var o: int = off.call(parts[a], free[b])
+			if o >= 0:
+				ways.push_front([next[b + 1][0] + o, next[b + 1][1].merged({parts[a]: free[b]})])
+			now[b] = ways.reduce(func(x: Array, y: Array) -> Array: return y if y[0] < x[0] else x)
+		next = now
+	return next[0][1]
+
+
+## What to say of a brush that is shared out like this: layers that have another depth here than where they come from, and
+## those that will not be seen
+func remarks(to: Dictionary) -> String:
+	var here := to.keys().filter(func(k: Variant) -> bool: return k is String and to[k] >= 0)
+	var moved := here.filter(func(k: String) -> bool: return str(map().layers[to[k]].name).left(4) != k.left(4)).size()
+	var unseen := here.filter(func(k: String) -> bool: return off_layers.has(to[k])).size()
+	var out: PackedStringArray = []
+	if moved > 0:
+		out.append("1 layer lies at another depth here." if moved == 1 else "%d layers lie at another depth here." % moved)
+	if unseen > 0:
+		out.append("1 layer lands on a hidden one." if unseen == 1 else "%d layers land on hidden ones." % unseen)
+	return " ".join(out)
 
 
 ## What the part of a copy is called that comes from this layer: its name, and which one of that name it is
@@ -830,21 +1101,29 @@ static func _key_of(m: Dictionary, i: int) -> String:
 
 func _stamp(c: Vector2i) -> void:
 	if tool == Tool.ERASE:
-		_set_cell(layer, c, [])
+		_paint(layer, c, [])
 		return
 	var lost := 0
-	for part in brush.parts:
-		var i := _target(part)
+	var walls := RoomBook.walls_layer(map())
+	var to := targets(brush.parts)
+	for part in brush.parts:                   # the walls are the last one (_seen), so they count
+		var i: int = to[part]
 		if i < 0:
 			lost += 1
 			continue
+		if wall_with == Wall.NONE and i == walls and layer != walls:
+			continue                               # copied when the walls were wanted
 		for y in brush.h:
 			for x in brush.w:
 				var code: Array = brush.parts[part][y * int(brush.w) + x]
 				if not code.is_empty() or part is int and brush.w * brush.h == 1:
-					_set_cell(i, c + Vector2i(x, y), code)
+					_paint(i, c + Vector2i(x, y), code, part is String)
+	var news := remarks(to)
 	if lost > 0:
-		said.emit("%d layers of the copy do not exist in this room and are left out." % lost)
+		news = ("1 layer of the copy does not exist in this room and is left out. " if lost == 1
+			else "%d layers of the copy do not exist in this room and are left out. " % lost) + news
+	if news != "":
+		said.emit(news.strip_edges())
 
 
 func _stroke_to(c: Vector2i) -> void:
@@ -897,7 +1176,7 @@ func _fill(c: Vector2i) -> void:
 	var seen := {c: true}
 	while not todo.is_empty():
 		var at: Vector2i = todo.pop_back()
-		_set_cell(layer, at, _pattern(part, c, at.x, at.y))
+		_paint(layer, at, _pattern(part, c, at.x, at.y))
 		for d: Vector2i in [Vector2i.LEFT, Vector2i.RIGHT, Vector2i.UP, Vector2i.DOWN]:
 			var n := at + d
 			if _in_room(n) and not seen.has(n) and int(data[n.y * _size.x + n.x]) == was:
@@ -928,11 +1207,23 @@ func _pick(c: Vector2i) -> void:
 		return
 
 
-## The layers that are to be seen, the walls as well if they are
+## The layers that a copy is made of: those that are shown, and last the walls, unless only the picture is wanted
 func _seen() -> Array:
 	var walls := RoomBook.walls_layer(map())
-	return range(map().layers.size()).filter(func(i: int) -> bool:
-		return show_walls or layer == walls if i == walls else i in _layer_of and not off_layers.has(i))
+	var out: Array = _layer_of.filter(func(i: int) -> bool: return not off_layers.has(i))
+	if walls >= 0 and (layer == walls or wall_with != Wall.NONE):
+		out.append(walls)
+	return out
+
+
+## Does the tile of this layer at `c` go into a copy? Always, but for a wall that is not shown: that of hidden ground
+## stays where it is, else the copy would have a wall that nobody sees.
+func _goes_along(i: int, c: Vector2i) -> bool:
+	var walls := RoomBook.walls_layer(map())
+	if i != walls or show_walls or layer == walls:
+		return true
+	var ground := _layer_of.filter(func(k: int) -> bool: return _is_behind(k) and usual(_code_at(k, c)) != 0)
+	return ground.is_empty() or ground.any(func(k: int) -> bool: return not off_layers.has(k))
 
 
 ## The tiles in `r` of all layers that are shown
@@ -944,7 +1235,7 @@ func _taken(r: Rect2i) -> Dictionary:
 		var some := false
 		for y in range(r.position.y, r.end.y):
 			for x in range(r.position.x, r.end.x):
-				codes.append(RoomBook.code(_banks, int(m.layers[i].data[y * _size.x + x])))
+				codes.append(_code_at(i, Vector2i(x, y)) if _goes_along(i, Vector2i(x, y)) else [])
 				some = some or not codes[-1].is_empty()
 		if some:
 			parts[_key_of(m, i)] = codes

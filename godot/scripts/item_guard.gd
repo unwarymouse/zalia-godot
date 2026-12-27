@@ -8,19 +8,25 @@ extends EnemyVariant
 ## dead guard never leaves a shut door behind and a living one never has an open door.
 
 const ROW := 800                    # his number in the room's rows: far above every row of the table
+const WITH_ROW := 801               # and those of the ones who stand with him
 const DOOR_FLASH := 16
 
 ## The item rooms of the original, and who stands there. "x", "y": the item's own row; "door": x of the
 ## key door; "out": the side of the door Link comes from. "keep": he never leaves these x. They end 32 px
 ## before the step at the way in, 128 px before the place where Link arrives, and for Helmethead 32 px
 ## before the Raft's block: from those edges a blade does not reach him.
+## "with": who stands with him, [kind, version, x, y] (the user's order after playing, 2026-12-25). Ordinary enemies, not
+## guards: the door asks for his death alone. The Stalfos hang under the ceiling as everywhere until Link is near.
 const ROOMS := {
 	"_PalcA_8": {"item": "ItmA0", "x": 144, "y": 184, "door": 288, "out": 1, "floor": 216, "keep": [320, 864],
-		"who": {"obj": "Gooma01", "x": 676, "y": 168, "arena_x": 560}, "hp": 16, "attack": 2, "xp": 50},
+		"who": {"obj": "Gooma01", "x": 676, "y": 168, "arena_x": 560}, "hp": 16, "attack": 2, "xp": 50,
+		"with": [["StalA", 1, 560, 88], ["IrKnA", 1, 800, 184]]},
 	"_PalcB_6": {"item": "ItmA1", "x": 144, "y": 176, "door": 288, "out": 1, "floor": 208, "keep": [320, 864],
-		"who": {"obj": "Horsehead01", "x": 680, "y": 160, "arena_x": 560}, "hp": 24, "attack": 3, "xp": 100},
+		"who": {"obj": "Horsehead01", "x": 680, "y": 160, "arena_x": 560}, "hp": 24, "attack": 3, "xp": 100,
+		"with": [["StalA", 2, 560, 80], ["StalA", 2, 800, 80]]},
 	"_PalcC_12": {"item": "ItmA2", "x": 240, "y": 176, "floor": 208, "keep": [352, 864],
-		"who": {"obj": "Helmethead01", "x": 744, "y": 176, "arena_x": 624}, "hp": 36, "attack": 3, "xp": 150, "shot": 2},
+		"who": {"obj": "Helmethead01", "x": 744, "y": 176, "arena_x": 624}, "hp": 36, "attack": 3, "xp": 150, "shot": 2,
+		"with": [["IrKnA", 1, 608, 176], ["IrKnA", 1, 816, 176]]},
 	"_PalcD_10": {"item": "ItmA3", "x": 864, "y": 176, "door": 712, "out": -1, "floor": 208, "keep": [160, 704],
 		"who": {"obj": "Rebonack01A", "x": 544, "y": 176, "arena_x": 384}, "hp": 12, "attack": 4, "xp": 0},
 	"_PalcE_1A": {"item": "ItmA4", "x": 144, "y": 176, "door": 288, "out": 1, "floor": 208, "keep": [320, 576],
@@ -58,6 +64,8 @@ static func change_rows(main: Node, rows: Array) -> Array:
 	var room := str(main.get("current_room"))
 	if not ROOMS.has(room) or not holds(room) or RandoData.scene_swap(room) != room:
 		return rows
+	if rows.any(func(r: Dictionary) -> bool: return r.has("target_i")):      # counts the rows as they are (an adventure's)
+		return rows
 	var at := _plan(room)
 	var out: Array = []
 	var found := 0
@@ -84,6 +92,11 @@ static func change_rows(main: Node, rows: Array) -> Array:
 	var g: Dictionary = at.who.duplicate()
 	g.merge({"ver": 1, "trigger": "PRIO", "guard": "boss", "_sdk": room + "_GUARD", "_pr": room, "_pi": ROW, "_ovr": false})
 	out.append(g)
+	var n := 0
+	for w: Array in at.get("with", []):
+		out.append({"obj": w[0], "ver": w[1], "x": w[2], "y": w[3], "trigger": "PRXM", "_sdk": "%s_GUARD%02X" % [room, n],
+			"_pr": room, "_pi": WITH_ROW + n, "_ovr": false})
+		n += 1
 	return out
 
 

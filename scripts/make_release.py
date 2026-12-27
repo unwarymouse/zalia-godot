@@ -29,7 +29,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 GODOT = os.path.join(ROOT, "godot")
 TILESETS = os.path.join(GODOT, "assets", "tilesets")
 # not for editing: pictures packed as text, or lists that the game fills up by itself
-SKIP_TABLES = {"wall_data.json", "tilesets_manifest.json", "entity_kinds.json", "entity_pictures.json", "entity_values.json"}
+SKIP_TABLES = {"wall_data.json", "tile_walls.json", "tilesets_manifest.json", "entity_kinds.json", "entity_pictures.json", "entity_values.json"}
 SKIP_ASSETS = {"music", "sounds_all", "icon", "editor"}
 
 

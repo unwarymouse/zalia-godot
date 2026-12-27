@@ -11,7 +11,7 @@ class_name PCSkins
 ## palette shader swaps as GM's PI_PC1 pal-swap does.
 ##
 ## The current skin persists as prefs `_PC_Sprite_Set` (save_game_pref.gml:10,
-## loaded/clamped like PC_init.gml:146-163).
+## loaded/clamped like PC_init.gml:146-163). An adventure has one of its own: OWN_FILE.
 ##
 ## SUPERSEDED: "built-in skins define NO per-skin palette (all 44 PC_init calls
 ## pass 3 args)". The calls pass none, but p_Draw_1.gml:72-138 reads three from
@@ -38,6 +38,51 @@ static var _pals := {}             # [skin, tier] -> its W R B
 const CUSTOM_DIR_NAME := "custom_playercharacter_graphics"
 const CUSTOM_MAX := 4              # PC_init.gml:129 `_i < 4`
 static var _custom_scanned := false
+
+
+## The preferences are the same for all adventures and keep the skin by its number, which in an adventure with skins of its own is that of
+## one the original does not have. So they keep the original's, and each adventure (--mod) remembers the one that was chosen in it
+## beside its saves: {"skin": the name of the picture, as the folder can change, or the number of one that comes with the game,
+## "from": the folder of the adventure it lies in, as two that run together can have pictures of the same name}
+const OWN_FILE := "skin.json"
+static var _of_original := 0       # `_PC_Sprite_Set` while an adventure runs
+
+
+## `n` = `_PC_Sprite_Set`. An adventure in which none was chosen yet, or whose picture is gone, has the skin of the original.
+static func from_prefs(n: int) -> void:
+	current = clampi(n, 0, maxi(0, count() - 1))                # PC_init.gml:156-159
+	if ModInfo.names.is_empty():
+		return
+	_of_original = n
+	var file := SaveGame.read_json(SaveGame.dir + OWN_FILE)
+	var own = file.get("skin")
+	var found := -1
+	for i in count():
+		var custom: bool = _reg[i].get("custom", false)
+		if str(_reg[i].path).get_file() == str(own) if custom else own is float and int(own) == i:
+			if found < 0 or _from(_reg[i]) == str(file.get("from")):      # without "from", or if it is gone: the first one
+				found = i
+	if found >= 0:
+		current = found
+
+
+## The folder that has the folder with this picture in it
+static func _from(r: Dictionary) -> String:
+	return str(r.path).get_base_dir().get_base_dir().get_file()
+
+
+static func to_prefs() -> int:
+	return current if ModInfo.names.is_empty() else _of_original
+
+
+## The player has chosen `current`.
+static func remember() -> void:
+	if ModInfo.names.is_empty() or count() == 0:                # an adventure can have an empty list of skins
+		return
+	var r: Dictionary = _registry()[current]
+	var own := {"skin": str(r.path).get_file(), "from": _from(r)} if r.get("custom", false) else {"skin": current}
+	if not SaveGame._write(SaveGame.dir + OWN_FILE, JSON.stringify(own).to_utf8_buffer(), false, false):
+		push_error("%s could not be written" % (SaveGame.dir + OWN_FILE))   # no notice: no game is lost
 
 
 static func _custom_dir() -> String:

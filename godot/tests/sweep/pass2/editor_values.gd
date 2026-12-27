@@ -311,6 +311,21 @@ func another() -> void:
 	eq("VAL", "the list of adventures is there again", [is_instance_valid(old), now != null and now.has_node("Start")], [false, true])
 	if now == null:
 		return
+	# "Extract all" of Windows puts the folder of a zip into another one of that name
+	ModProject.write(place + "/mods/deep/deep/mod.json", "{}")
+	now._open_from_start("deep")
+	eq("VG-1", "an adventure one folder too deep: said, not opened as an empty one", [now.has_node("Start"), "put what is in deep/deep into deep" in now._status.text, FileAccess.file_exists(place + "/mods/deep/mod.json")],
+		[true, true, false])
+	ModInfo.edit_name = "deep"
+	var by_name: Editor = load("res://editor/editor.tscn").instantiate()
+	get_root().add_child(by_name)
+	eq("VG-1", "... also with --edit deep", [by_name.has_node("Start"), "one folder too deep" in by_name._status.text, FileAccess.file_exists(place + "/mods/deep/mod.json")], [true, true, false])
+	by_name._open_from_start("second")         # from there one that works can be opened
+	await frames(3)
+	eq("VG-1", "... and the list is there to choose another one", by_name.p.name, "second")
+	by_name.queue_free()
+	await process_frame
+	ModInfo.edit_name = ""
 	now._open_from_start("second")
 	await frames(3)
 	eq("VAL", "... and another one opens, without the numbers of the first", [now.p.name, now.p.at(B, ["enemies"]), now.p.at(C, ["attack_damage", 1])], ["second", {}, 2.0])

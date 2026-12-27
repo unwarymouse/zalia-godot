@@ -19,12 +19,13 @@ const NOWHERE := Vector2i(-1, -1)
 ## A helper: "obj" and "ver"; "hp" its health (missing: what the kind has); "way" it comes in: "drop" from the
 ## ceiling, "fade" in where it stands, "fly" in from the side, "cross": it flies through the view by itself; "ends": only on the ground at the arena's two ends;
 ## "size": of its body, if not 16x16; "bots": the health of the Bots a big one bursts into.
-const WOSU := {"obj": "WosuA", "ver": 1, "hp": 2, "size": Vector2i(16, 32)}
 const BOT := {"obj": "Bot_A", "ver": 1, "hp": 3}
 const MYU := {"obj": "Myu_A", "ver": 1, "hp": 3}
 const MYU2 := {"obj": "Myu_A", "ver": 1, "hp": 6}
-const STALFOS := {"obj": "StalA", "ver": 2, "hp": 12, "size": Vector2i(16, 32)}
-const MAU := {"obj": "Mau_A", "ver": 1, "hp": 2, "way": "fly"}
+const STALFOS := {"obj": "StalA", "ver": 2, "hp": 12, "size": Vector2i(16, 32)}          # blue
+const STALFOS_RED := {"obj": "StalA", "ver": 1, "size": Vector2i(16, 32)}
+const KNUCKLE := {"obj": "IrKnA", "ver": 1, "size": Vector2i(16, 32)}                     # orange
+const KNUCKLE_RED := {"obj": "IrKnA", "ver": 2, "size": Vector2i(16, 32)}
 const ANERU := {"obj": "Aneru01", "ver": 1, "hp": 12}
 const WIZARD := {"obj": "WizaA", "ver": 1, "hp": 1, "way": "fade", "size": Vector2i(16, 32)}
 const WIZARD_ENDS := {"obj": "WizaA", "ver": 1, "hp": 1, "way": "fade", "size": Vector2i(16, 32),
@@ -35,10 +36,11 @@ const BIG_BOT := {"obj": "BoBoA", "ver": 1, "bots": 4, "size": Vector2i(32, 32)}
 ## Who comes to whom: enemies of the palace the boss is at home in, at the start and at half health. No Bubbles:
 ## they drain the magic without which Carock and Thunderbird cannot be beaten.
 ## Ganon and Shadow Link are not here: they do not heal and call nobody.
+## Horsehead, Helmethead and Rebonack: the user's lists of 2026-12-25, who had found them too easy.
 const CALLS := {
-	"BossHorsehead": [[WOSU, WOSU], [BOT, BOT]],
-	"BossHelmethead": [[BOT, BOT], [STALFOS, BOT]],
-	"BossRebonack": [[MYU, MYU], [MAU, MAU]],
+	"BossHorsehead": [[STALFOS_RED, STALFOS_RED], [KNUCKLE, KNUCKLE]],
+	"BossHelmethead": [[ANERU, ANERU], [STALFOS, STALFOS]],
+	"BossRebonack": [[KNUCKLE, KNUCKLE], [KNUCKLE_RED, KNUCKLE_RED]],
 	"BossCarock": [[MOA, MOA], [WIZARD, WIZARD]],    # the Moas: the user's order
 	"BossCarock2": [[MOA, MOA], [MYU, MYU]],         # his walls of fire begin at half health as well
 	"BossGooma": [[ANERU, ANERU], [MYU, MYU]],
@@ -49,9 +51,9 @@ const CALLS := {
 ## "enemies fit the palace they are in"). A boss whom no shuffle has moved has his row above, the ones before the
 ## Cross and before Thunderbird too: his helpers live there as well.
 const PALACES := {
-	1: [[WOSU, WOSU], [BOT, BOT]],
-	2: [[BOT, BOT], [STALFOS, BOT]],
-	3: [[MYU, MYU], [MAU, MAU]],
+	1: [[STALFOS_RED, STALFOS_RED], [KNUCKLE, KNUCKLE]],
+	2: [[ANERU, ANERU], [STALFOS, STALFOS]],
+	3: [[KNUCKLE, KNUCKLE], [KNUCKLE_RED, KNUCKLE_RED]],
 	4: [[MYU, MYU], [WIZARD, WIZARD]],
 	5: [[ANERU, ANERU], [MYU, MYU]],
 	6: [[STALFOS, STALFOS], [WIZARD, WIZARD]],
@@ -191,7 +193,7 @@ func flash(boss: CanvasItem, frames: int) -> void:
 	_flashes[boss.get_instance_id()] = frames
 
 
-## Brings the helpers of `list` (see WOSU) into the arena of `boss`: the first at the end further from Link, the
+## Brings the helpers of `list` (see BOT) into the arena of `boss`: the first at the end further from Link, the
 ## next at the other. One that finds no place or no free slot does not come. Gives back those that came.
 func call_helpers(main: Node, player: Player, boss: Node, list: Array) -> Array[GameObj]:
 	var came: Array[GameObj] = []

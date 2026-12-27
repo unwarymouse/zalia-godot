@@ -666,14 +666,9 @@ const PALETTE_AREAS := ["_WestA_", "_DthMt_", "_EastA_", "_MazIs_", "_TownA_", "
 
 
 ## The tile file of a room in this quest (Rando_randomize_palettes.gml:185-200).
-static var _q2_files := {}         # data/quest2_files.json (lazy)
 static func room_file(spawn_db: Dictionary, room: String, quest: int) -> String:
 	var tile := str(spawn_db.get("rooms", {}).get(room, {}).get("tile", ""))
-	if quest != 2:
-		return tile
-	if _q2_files.is_empty():
-		_q2_files = SceneLoader.load_json("res://data/quest2_files.json")
-	return str(_q2_files.get(tile, tile))
+	return SceneLoader.second_map(tile) if quest == 2 else tile
 
 
 func randomize_palettes(spawn_db: Dictionary) -> void:
@@ -2146,6 +2141,7 @@ static func ow_world_db() -> Dictionary:
 ## access_room, entrance}. owrc = (row << 8) | col (GM pcrc packing,
 ## update_change_room_1a:80-81); "entrance" = the first access_rm exit =
 ## GM's `_Dungeon_Entrance<num>` (the OW-side exit into the palace).
+## An adventure can lead further ways into a palace, which come behind its own on the map, and a cave can share its tile.
 static func _palace_cells() -> Dictionary:
 	var out := {}
 	var cells: Dictionary = ow_world_db().get("cells", {})
@@ -2154,16 +2150,16 @@ static func _palace_cells() -> Dictionary:
 		var acc: Array = wc.get("access_rm", [])
 		var first := ""
 		for a in acc:
-			if a != null and str(a) != "":
+			if str(a).begins_with("_Palc"):
 				first = str(a)
 				break
-		if not first.begins_with("_Palc"):
+		if first == "":
 			continue
 		var area := first.substr(0, 7)                # "_PalcA_"
 		var p := str(k).split(",")
 		var owrc := (int(p[1]) << 8) | int(p[0])
 		for d in DUNGEONS:
-			if str(d.area) == area:
+			if str(d.area) == area and not out.has(str(d.name)):
 				out[str(d.name)] = {"owrc": owrc, "access_rm": acc,
 					"access_room": wc.get("access_room", []),
 					"entrance": first}
@@ -2189,6 +2185,21 @@ static func _exit_goto(spawn_db: Dictionary, exit_name: String) -> String:
 const RANDO_SAFE := "_PalcG_3600"
 
 
+## Is this way out of a palace's area one of the palace itself, whose tile is `home`? In the original all are, and they come out on
+## that tile, but for the one behind the last boss, which leads to a room (:542). An adventure can lead more of them out: to a cave
+## of its own, to another place on the map, into a room. Those stay what they are. It can also put Link beside the palace instead of
+## on it, by up to two tiles as the original does elsewhere: unless a cave leads in by that door, that is still the palace.
+## `lands`: where he comes out by a door (ow_exit_table.json). `caves`: the doors by which another tile than the palace's leads in.
+static func _is_of_the_palace(x: Dictionary, home: Vector2i, lands: Dictionary, caves: Dictionary) -> bool:
+	if not _goto_is_ow(str(x.get("goto", ""))):
+		return str(x.name) == str(DUNGEONS[6].boss) + "10"
+	var at = lands.get(str(x.name))
+	if at == null:
+		return false
+	var off := (Vector2i(int(at[0]), int(at[1])) - home).abs()
+	return off == Vector2i.ZERO or maxi(off.x, off.y) <= 2 and not caves.has(str(x.name))
+
+
 ## S4a (:363-568): palace <-> OW-location shuffle. The palace INTERIORS
 ## stay; identity/OWRC/exit wiring moves. RANDO_SAFE exits keep theirs (:531).
 func randomize_dungeon_locations(spawn_db: Dictionary) -> void:
@@ -2197,6 +2208,14 @@ func randomize_dungeon_locations(spawn_db: Dictionary) -> void:
 	var shuffled := DUNGEONS.duplicate()
 	_shuffle(shuffled)                                     # :386
 	var pc := _palace_cells()
+	var lands: Dictionary = SceneLoader.load_json("res://data/ow_exit_table.json").get("exits", {})
+	var own := pc.values().map(func(c: Dictionary) -> int: return c.owrc)
+	var caves := {}
+	for k: String in ow_world_db().get("cells", {}):
+		var p := k.split(",")
+		if not (int(p[1]) << 8 | int(p[0])) in own:
+			for a in ow_world_db().cells[k].get("access_rm", []):
+				caves[str(a)] = true
 	for i in order.size():
 		var d1: Dictionary = order[i]                      # canonical slot
 		var d2: Dictionary = shuffled[i]                   # content now here
@@ -2207,6 +2226,7 @@ func randomize_dungeon_locations(spawn_db: Dictionary) -> void:
 		var c1: Dictionary = pc.get(str(d1.name), {})
 		var c2: Dictionary = pc.get(str(d2.name), {})
 		var owrc1 := int(c1.get("owrc", -1))
+		var owrc2 := int(c2.get("owrc", -1))
 		var ent2 := str(c2.get("entrance", ""))            # :480-481
 		# per-room identity rows for area2 (:482-494; `_Dungeon_Name` is
 		# WRITE-ONLY in GM — kept for GM row shape)
@@ -2220,27 +2240,29 @@ func randomize_dungeon_locations(spawn_db: Dictionary) -> void:
 		# OW hole rewires (:495-509): owrc1's cell now opens into area2.
 		# Port slots 0..3 = move_dir bits R=1/L=2/D=4/U=8 (main._DIR_SLOT);
 		# GM stores at the ^12-FLIPPED bit for vertical dirs (:503-507).
+		# :501 wants both exits; every palace of the original has all four. In an adventure some sides can be shut: those of
+		# the place count, or nobody gets in there, and where area2 has no door for a side it is its first one.
 		var acc1: Array = c1.get("access_rm", [])
 		var acc2: Array = c2.get("access_rm", [])
 		for j in 4:
-			var bit := 1 << j
-			var slot := j                                  # bit order == slot order
-			var e3 = acc1[slot] if slot < acc1.size() else null
-			var e4 = acc2[slot] if slot < acc2.size() else null
-			if e3 == null or e4 == null or str(e3) == "" or str(e4) == "":
-				continue                                   # :501 both must exist
-			var kbit := bit ^ 12 if (bit & 12) else bit    # :503-506
-			set_sd("%s%s_Exit" % [hex_even(owrc1), "%02X" % kbit], str(e4))
+			var side: int = [0, 1, 3, 2][j]
+			var e3 = acc1[side] if side < acc1.size() else null
+			var e4 = acc2[j] if j < acc2.size() else null
+			if not str(e3).begins_with(str(d1.area)) or ent2 == "":
+				continue
+			set_sd("%s%s_Exit" % [hex_even(owrc1), "%02X" % (1 << side)],
+				str(e4) if str(e4).begins_with(str(d2.area)) else ent2)
 		# interior entrance exits of area2 (:510-537): every exit whose goto
 		# leaves the area (the data_exit:106-112 census rule) returns to
-		# owrc1's OW cell now
+		# owrc1's OW cell now, but for those that an adventure has added
 		for rm in spawn_db.get("rooms", {}):
 			if not str(rm).begins_with(str(d2.area)):
 				continue
 			for x in spawn_db.rooms[rm].get("exits", []):
 				var g := str(x.get("goto", ""))
 				if g == "" or (g != "OW" and g.substr(0, 7) == str(d2.area)) \
-						or str(x.name) == RANDO_SAFE:
+						or str(x.name) == RANDO_SAFE \
+						or not _is_of_the_palace(x, Vector2i(owrc2 & 255, owrc2 >> 8), lands, caves):
 					continue
 				set_sd(str(x.name) + "_goto_reen", "_OvrwA_" + hex_even(owrc1))
 				set_sd(str(x.name) + "_OWRC", owrc1)       # :533-534

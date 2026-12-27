@@ -39,6 +39,24 @@ static var _q2_files := {}
 static var _q2_loaded := false
 
 
+## The map of the second quest for this one; itself if it has none. An adventure that has changed the first map and left the
+## second as it is means the room as it was drawn, in both quests; but not if its own quest2_files.json names another second map.
+static func second_map(scene_name: String) -> String:
+	const LIST := "res://data/quest2_files.json"
+	if not _q2_loaded:
+		_q2_loaded = true
+		_q2_files = load_json(LIST)
+	var second := str(_q2_files.get(scene_name, scene_name))
+	if second == scene_name or not _is_changed(scene_name) or _is_changed(second):
+		return second
+	return scene_name if JSON.parse_string(ModFiles.read(LIST)).get(scene_name) == second else second
+
+
+static func _is_changed(scene_name: String) -> bool:
+	var path := scene_json_path(scene_name)
+	return ModFiles.outside(path) != "" and ModFiles.text(path) != ModFiles.read(path)
+
+
 ## `room`: whose rows count (GM's _scene_used).
 static func quest_tile_file(scene_name: String, room := "") -> String:
 	# RANDO override first (g_Room_Start:344-345: `val(f.dm_rando[dk],
@@ -49,12 +67,9 @@ static func quest_tile_file(scene_name: String, room := "") -> String:
 		var fq := 1
 		var key := scene_name
 		if SaveGame.quest_num > 1:
-			if not _q2_loaded:
-				_q2_loaded = true
-				_q2_files = load_json("res://data/quest2_files.json")
 			if room != "" and RandoData.rd(room + "_FileName_Quest02") != null:
 				key = room
-			if _q2_files.has(scene_name) or RandoData.rd(key + "_FileName_Quest02") != null:
+			if second_map(scene_name) != scene_name or RandoData.rd(key + "_FileName_Quest02") != null:
 				fq = 2
 		if room != "" and RandoData.rd(room + "_FileName_Quest%02X" % fq) != null:
 			key = room
@@ -63,12 +78,7 @@ static func quest_tile_file(scene_name: String, room := "") -> String:
 			if str(rando) != scene_name:               # evidence print (R5 S5
 				print("RANDO tile file %s -> %s" % [scene_name, rando])  # streets)
 			return str(rando)
-	if SaveGame.quest_num <= 1:
-		return scene_name
-	if not _q2_loaded:
-		_q2_loaded = true
-		_q2_files = load_json("res://data/quest2_files.json")
-	return str(_q2_files.get(scene_name, scene_name))
+	return scene_name if SaveGame.quest_num <= 1 else second_map(scene_name)
 
 
 ## Build a side-scroll scene. Returns a Node2D (name "Scene") with:

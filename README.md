@@ -23,18 +23,22 @@ game, get it [from HoverBat](https://hoverbat.itch.io/ziiaol).
 
 **Added by this port**
 
-- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies, guards in front of palace items, bosses that heal and call
-  helpers, a fight with Shadow Link in several phases, half the experience from kills, one life. With or without the randomizer. On
-  Normal the game stays like the original.
-- **Adventures of your own** in the folder `mods`, and an **editor** inside the program for rooms, enemies, doors and the numbers of the
-  game. It can also make variants of enemies, such as a Stalfos that shoots.
+- **Hard mode** (DIFFICULTY on the REGISTER page): more and stronger enemies. On Normal the game stays like the original.
+- **Adventures** in the folder `mods`, which you choose when you register a name, and an **editor** inside the program for rooms,
+  enemies, doors, the overworld, texts and the numbers of the game. It shows a map of the rooms, looks for problems, and can also make
+  variants of enemies, such as a Stalfos that shoots.
 - **Files next to the program** take the place of the built-in ones, in the way of classic Doom mods. Whatever is missing comes from the
   program.
 - SELF-HEALING on the DEV TOOLS page, and safer saves: a damaged file is marked, and the game tells you when saving failed.
 
 ## Playing
 
-Get the zip from the [releases page](https://github.com/unwarymouse/zalia-godot/releases), unpack it and start `ZALiA.exe`. Only Windows has been built and tested.
+Everything is on the [releases page](https://github.com/unwarymouse/zalia-godot/releases). Only the Windows version has been tested;
+those for Android and Mac have started in test environments, but are otherwise untested.
+
+- **Windows:** unpack the zip and start `ZALiA.exe`.
+- **Android:** open the `.apk` on the phone and allow the installation. You need a controller, there are no buttons on the screen.
+- **Mac:** unpack the zip and read `MAC.txt` first; the Mac asks before it starts an app from outside the App Store.
 
 | | Keyboard | Controller |
 |---|---|---|
@@ -48,14 +52,19 @@ Get the zip from the [releases page](https://github.com/unwarymouse/zalia-godot/
 | Sounds, music on or off | N, M | |
 
 The buttons of the controller can be changed in the options, the keys cannot, as in the original.
+With several controllers, or an adapter that shows up as several, the game follows the one you press a button on;
+CONTROLLER SLOT and AUTODETECT on the page EDIT CONTROLS keep it to one.
 
-Saves are in `%APPDATA%\Godot\app_userdata\zalia-godot`.
+On Windows the saves are in `%APPDATA%\Godot\app_userdata\zalia-godot`. On Android they are inside the app and go when you remove it.
 
 ## Mods and the editor
 
+To play an adventure, unpack it into the folder `mods` and choose it at ADVENTURE on the page REGISTER YOUR NAME. Once you
+have one, the game can also unpack the next zip for you; on Android it always does. To make one:
+
 ```
 ZALiA.exe --edit mymod      open the editor; makes mods\mymod if it is not there
-ZALiA.exe --mod mymod       play it
+ZALiA.exe --mod mymod       play it at once
 ZALiA.exe --mod example     play the small example from the release zip
 ```
 
@@ -76,10 +85,12 @@ godot --headless --path godot --export-release "Windows Desktop" ../build/ZALiA.
 Make the folder `build` before you export. The first import takes a minute or two. If an import after an update prints script errors
 about unknown classes, run it once more.
 
-To pack a release with the maps, the tables, the example adventure and the licences next to the program (needs Python with Pillow):
+To pack a release with the maps, the tables, the example adventure and the licences next to the program (needs Python with Pillow),
+and to make the Android app with the licences in it:
 
 ```
 python scripts/make_release.py build/ZALiA.exe build/ZALiA.zip
+python scripts/make_android_release.py <path of Godot> build/ZALiA.apk
 ```
 
 Start options for development go after `--`:
@@ -133,7 +144,7 @@ way, because that arithmetic is how the game feels. And nobody guesses what the 
 
 ## What is missing
 
-- The editor cannot change the overworld, texts, pictures and sounds yet. That works by hand, see the modding guide.
+- The editor cannot change pictures and sounds yet. That works by hand, see the modding guide.
 - A few rows of the original's developer tools, and its own test keys.
 - One set of controller buttons counts for every controller; the original keeps one for each model.
 

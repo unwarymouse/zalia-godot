@@ -59,7 +59,7 @@ func run() -> void:
 	await press(KEY_ENTER)
 	eq("Q02", "DONE leads to REGISTER", await page(m._fsel.STATE_REGISTER), true)
 	eq("Q02", "for the slot that is empty now", m._fsel.register_file_num, 1)
-	await move_to("register_cursor", 3)
+	await move_to("register_cursor", FileSelect.ROW_RANDO)
 	await press(KEY_ENTER)
 	eq("Q02", "the RANDO pages cope with it", await page(m._fsel.STATE_RANDO), true)
 	await frames(60)

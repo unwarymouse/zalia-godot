@@ -115,10 +115,13 @@ var ac_cursor2 := 0            # sub-row inside the open sub-menu
 var ac_open := -1              # row whose sub-menu is open (-1 = none)
 var _ac_preview := false       # a preview track owns the music player
 
-## EDIT CONTROLS rows (OptionsMenu_Create.gml:165-214 order).
-const GP_SLOTS := ["right", "left", "down", "up", "magic", "pause", "attack", "jump"]
-const GP_LABELS := ["RIGHT", "LEFT", "DOWN", "UP", "MAGIC", "PAUSE", "ATTACK", "JUMP",
-	"SET DEFAULTS", "BACK"]
+## EDIT CONTROLS rows (OptionsMenu_Create.gml:165-214 order). The first one and AUTODETECT are the port's own (user,
+## 2026-12-25). GP_SLOTS: what a row binds, "" = nothing.
+const GP_SLOTS := ["", "right", "left", "down", "up", "magic", "pause", "attack", "jump", "", "", ""]
+const GP_LABELS := ["CONTROLLER SLOT", "RIGHT", "LEFT", "DOWN", "UP", "MAGIC", "PAUSE", "ATTACK", "JUMP",
+	"AUTODETECT", "SET DEFAULTS", "BACK"]
+const SLOTS := 4                               # as many as the row offers
+var _pads_prev := []                           # the pads with a button held, while AUTODETECT waits
 
 
 func _ready() -> void:
@@ -153,6 +156,7 @@ func tick() -> bool:
 	if not _open:
 		return true
 	_frames += 1
+	GameInput.every_pad = sub == Sub.OPEN and page == Page.CONTROLS
 	if timer2 > 0:
 		timer2 -= 1
 	match sub:
@@ -174,6 +178,7 @@ func tick() -> bool:
 				timer -= 1
 				if _editing:
 					_joy_pressed_edge()          # a press under the timer is lost
+					_pads_pressed_edge()
 			elif open_key_pressed():
 				sub = Sub.CLOSING1
 			else:
@@ -205,6 +210,7 @@ func _shut() -> void:
 	win_rows = 0
 	timer = 0
 	_open = false
+	GameInput.every_pad = false
 	hide()
 
 
@@ -608,6 +614,7 @@ func _adjust(row: Dictionary, dir: int) -> void:
 			soft = true
 		"skin":
 			PCSkins.cycle(dir)
+			PCSkins.remember()
 			RandoData.take_pc_palette()              # get_pc_skin_palette.gml:39-58
 			var pmn := _main_node()
 			if pmn != null and "player" in pmn and pmn.player != null:
@@ -693,6 +700,12 @@ func _tick_controls() -> void:
 			_sfx("_Stab")
 			timer = DURATION1
 			return
+		if GP_LABELS[cursor] == "AUTODETECT":
+			var dev := _pads_pressed_edge()
+			if dev >= 0:
+				_set_slot(dev)
+				_editing = false
+			return
 		var btn := _joy_pressed_edge()
 		if btn >= 0:
 			if GameInput.gp_bind(GP_SLOTS[cursor], btn):
@@ -705,12 +718,16 @@ func _tick_controls() -> void:
 		return
 	var back := _backout()
 	if not back and _confirm(true):
-		if cursor < GP_SLOTS.size():
+		if GP_SLOTS[cursor] != "" or GP_LABELS[cursor] == "AUTODETECT":
 			_sfx("_ChooseChar")
 			timer = DURATION1
 			_editing = true
 			_joy_prev.clear()
 			_snapshot_joy()               # don't bind the confirm press itself
+			_pads_pressed_edge()
+			return
+		if GP_LABELS[cursor] == "CONTROLLER SLOT":
+			_step_slot(1)
 			return
 		if GP_LABELS[cursor] == "SET DEFAULTS":
 			GameInput.gp_set_defaults()   # gamepad_set_default (:16-20)
@@ -723,14 +740,45 @@ func _tick_controls() -> void:
 		_to_main(DURATION1)
 	elif timer2 == 0:
 		var v := GameInput.cursor_v()
+		var h := GameInput.cursor_h()
 		if v != 0:
 			cursor = posmod(cursor + (1 if v & GameInput.D else -1), GP_LABELS.size())
 			_sfx("_CursorSpellMenu")
 			timer2 = DURATION2
+		elif h != 0 and GP_LABELS[cursor] == "CONTROLLER SLOT":
+			_step_slot(1 if h & GameInput.R else -1)
+
+
+## AUTO, 1, 2 ... and round again
+func _step_slot(by: int) -> void:
+	_set_slot(posmod(GameInput.slot_wanted + 1 + by, SLOTS + 1) - 1)
+
+
+func _set_slot(dev: int) -> void:
+	GameInput.slot_wanted = dev
+	save_prefs()
+	_sfx("_ChooseChar")
+	timer = DURATION1
+
+
+## A pad on which a button has just been pressed and none was held before, -1 = none
+func _pads_pressed_edge() -> int:
+	var now := GameInput.pads_pressed(GameInput.pads())
+	var news := now.filter(func(dev: int) -> bool: return not dev in _pads_prev)
+	_pads_prev = now
+	return news[0] if not news.is_empty() else -1
+
+
+## What stands beside the first row: the number and the name of the pad
+static func slot_text(now: Array) -> String:
+	if GameInput.slot_wanted < 0:
+		return "AUTO (%d)" % (GameInput.gamepad_slot + 1) if GameInput.gamepad_slot in now else "AUTO"
+	var n := Input.get_joy_name(GameInput.slot_wanted) if GameInput.slot_wanted in now else "(EMPTY)"
+	return ("%d %s" % [GameInput.slot_wanted + 1, n]).left(17)
 
 
 func _snapshot_joy() -> void:
-	for b in GameInput.GP_NAMES:
+	for b in GameInput.gp_buttons():
 		if GameInput.pad_down(b):
 			_joy_prev[b] = true
 
@@ -739,7 +787,7 @@ func _snapshot_joy() -> void:
 func _joy_pressed_edge() -> int:
 	var hit := -1
 	var now := {}
-	for b in GameInput.GP_NAMES:
+	for b in GameInput.gp_buttons():
 		if GameInput.pad_down(b):
 			now[b] = true
 			if hit < 0 and not _joy_prev.has(b):
@@ -870,7 +918,8 @@ static func save_prefs() -> bool:
 		"_Frenzy_Stab": 1 if Player.mod_stab_frenzy else 0,   # save_game_pref:19
 		"_DoubleJump_State": 1 if Player.double_jump_opt else 0,  # save_game_pref:33
 		"_Input_Preferences": GameInput.gp_to_prefs(),
-		"_PC_Sprite_Set": PCSkins.current,
+		"_Gamepad_Slot": GameInput.slot_wanted + 1,           # the port's own; 0 = AUTO
+		"_PC_Sprite_Set": PCSkins.to_prefs(),
 		"_Retro_Shaders_Enabled": 1 if GeeEffects.enabled else 0,   # save_game_pref:40
 		"_Retro_Shaders_Surface_Scale": GeeEffects.scale,           # save_game_pref:41
 		"_Graphics_Effects_Preferences": GeeEffects.nested_prefs(), # save_game_pref:42-62
@@ -887,6 +936,8 @@ static func save_prefs() -> bool:
 static func load_prefs() -> void:
 	var data := SaveGame.read_json(prefs_path)
 	if data.is_empty():
+		if not ModInfo.names.is_empty():
+			PCSkins.from_prefs(0)              # what an adventure remembers is not in there
 		return
 	snd_vol = clampi(int(data.get("_volume_sound", 5)), 0, 10)
 	mus_vol = clampi(int(data.get("_volume_music", 5)), 0, 10)
@@ -916,15 +967,14 @@ static func load_prefs() -> void:
 	Player.double_jump_opt = int(data.get("_DoubleJump_State", 0)) != 0
 	RandoData.states_from_prefs(data)
 	GameInput.gp_from_prefs(data.get("_Input_Preferences"))
+	GameInput.slot_wanted = clampi(int(data.get("_Gamepad_Slot", 0)), 0, 16) - 1
 	GeeEffects.enabled = int(data.get("_Retro_Shaders_Enabled", 0)) != 0
 	GeeEffects.scale = clampi(int(data.get("_Retro_Shaders_Surface_Scale", 2)), 2, 4)
 	GeeEffects.load_nested(data.get("_Graphics_Effects_Preferences"))
 	# RESTORE DEFAULTS = the values present at boot, NOT factory constants
 	# (GraphicsEffectsEditor_Create.gml:131,154 snapshots col8 = the loaded col5)
 	GeeEffects.snapshot_boot()
-	# _PC_Sprite_Set clamp (PC_init.gml:156-159)
-	PCSkins.current = clampi(int(data.get("_PC_Sprite_Set", 0)), 0,
-		maxi(0, PCSkins.count() - 1))
+	PCSkins.from_prefs(int(data.get("_PC_Sprite_Set", 0)))
 	# _Music_Set (load_game_pref.gml:35-38): keep only a known set key
 	var ms := str(data.get("_Music_Set", "_Default"))
 	AudioSets.current = "_Default"
@@ -1123,15 +1173,20 @@ func _draw_skin_row(yt: int, win_yb: int, col: Color) -> void:
 func _draw_controls(win_yb: int) -> void:
 	var yt := 32
 	for i in GP_LABELS.size():
-		if GP_LABELS[i] == "SET DEFAULTS":
+		if GP_LABELS[i] == "AUTODETECT":
 			yt += 8
 		if yt + 6 >= win_yb:
 			break
 		var pal: Array = PI_MENU1 if i == cursor else (PI_DARK2 if _editing else PI_MENU2)
 		UIFont.draw_small(self, text_xl, yt, GP_LABELS[i], pal[0])
-		if i < GP_SLOTS.size():
-			UIFont.draw_small(self, text_xl + 16 * 6, yt,
-				GameInput.GP_NAMES.get(GameInput.gp[GP_SLOTS[i]], "BUTTON"), pal[0])
+		var val := ""
+		if GP_SLOTS[i] != "":
+			val = GameInput.gp_name(GameInput.gp[GP_SLOTS[i]])
+		elif GP_LABELS[i] == "CONTROLLER SLOT":
+			val = slot_text(GameInput.pads())
+		elif GP_LABELS[i] == "AUTODETECT" and _editing and i == cursor:
+			val = "PRESS A BUTTON"
+		UIFont.draw_small(self, text_xl + 16 * 6, yt, val, pal[0])
 		if i == cursor:
 			_draw_cursor(yt, 6)
 		yt += 12

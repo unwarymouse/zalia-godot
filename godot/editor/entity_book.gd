@@ -9,7 +9,9 @@ const ALWAYS := {
 	"Kakusu009": "It always goes round the same places of a room, wherever you put it.",
 	"Challenge_IntermittentPlatformSequence": "Its platforms are always in the same places of a room, wherever you put it.",
 	"Challenge_PushableMatching1": "Its marks and its door are always in the same columns, only its height counts.",
-	"Backwall01": "It always goes over the whole width of the screen, only its height counts."}
+	"Backwall01": "It always goes over the whole width of the screen, only its height counts.",
+	"NPC_D": "A locked door comes with this person, always in the same columns. It opens when Link has paid. All shops but the two of the original share one payment: when Link has paid in one, he has paid in all.",
+	"NPC_B": "The prizes come with this person, always in the same places of a room. Version 1 takes an item that lies in the columns 5 to 10 as its first prize, version 3 brings one only if the room has no item."}
 ## What a new one has besides the settings that the list of kinds knows. The smasher: the first one of _MazIs_9A
 const NEW := {"PlatformA": {"start": 0},
 	"SmasherTrap01": {"pal": "BGR2", "speed": 1, "extras": ["_PIBGR2", "_Trigger_Position010001C0", "_Speed01", "_Delay0080",
@@ -389,13 +391,3 @@ static func with_extra(row: Dictionary, mark: String, value: Variant) -> Diction
 	else:
 		out.extras = extras
 	return out
-
-
-## An entry of dialogue.json on one line
-static func plain(entry: Variant) -> String:
-	var t: Variant = entry
-	while t is Dictionary and not t.is_empty():
-		t = t.values()[0]
-	while t is Array and not t.is_empty():
-		t = t[0]
-	return " ".join(str(t).replace("<", " ").replace("_", " ").split(" ", false)) if t != null else ""

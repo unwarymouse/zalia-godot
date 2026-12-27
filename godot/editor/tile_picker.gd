@@ -4,10 +4,12 @@ extends VBoxContainer
 
 const SCALE := 2
 const WALLS := [[1, "Wall", "Nothing gets through."], [2, "Platform", "Can be jumped through from below."]]
+const WITH := [[RoomView.Wall.USUAL, "as the original has it"], [RoomView.Wall.WALL, "always a wall"],
+	[RoomView.Wall.PLATFORM, "always a platform"], [RoomView.Wall.NONE, "nothing, only the picture"]]
 ## What the name of a layer can say besides place and colours: [name, mark, for layers behind Link too]
 const MEANINGS := [["Nothing special", ""], ["Water, deep (Link drowns)", "LIQUID_01 DIR_01 SPEED_04"], ["Water, shallow", "LIQUID_02 DIR_01 SPEED_04"],
-	["Liquid without effect", "LIQUID_03 DIR_01 SPEED_02"], ["Spikes", "SPIKE01_01"], ["Breaks under the sword", "BREAK__01"],
-	["Crumbles when Link stands on it", "BREAK__02"], ["Hidden until Link is behind it", "HIDDEN_01"], ["Bushes that burn", "BURNABLE_01"]]
+	["Liquid without effect", "LIQUID_03 DIR_01 SPEED_02"], ["Spikes", "SPIKE01_01"], ["Breaks under the sword (with the glove)", "BREAK__01"],
+	["Crumbles when Link stands on it", "BREAK__02"], ["Not seen in the dark (room without light)", "HIDDEN_01"], ["Bushes that burn", "BURNABLE_01"]]
 
 var ed: Editor
 var view: RoomView
@@ -18,9 +20,11 @@ var _set := OptionButton.new()
 var _sheet := TextureRect.new()
 var _mark := Control.new()
 var _walls := HBoxContainer.new()
+var _with: OptionButton
 var _scroll := ScrollContainer.new()
 var _a := Vector2i(-1, -1)
 var _b := Vector2i(-1, -1)
+var _of_mark := ""                             # the picture in which these two are
 var _names := []
 var _dialog := ConfirmationDialog.new()
 var _new := {}
@@ -34,8 +38,7 @@ func _init(editor: Editor, room_view: RoomView) -> void:
 	add_child(row)
 	for t in [[RoomView.Tool.PAINT, "Draw", "B"], [RoomView.Tool.ERASE, "Erase", "E"], [RoomView.Tool.FILL, "Fill", "G"], [RoomView.Tool.BOX, "Box", "R"],
 			[RoomView.Tool.PICK, "Pick", "I"], [RoomView.Tool.SELECT, "Select", "S"]]:
-		var b := ed.button(t[1], func() -> void: _tool(t[0]), "Key %s" % t[2])
-		b.toggle_mode = true
+		var b := ed.choice(t[1], func() -> void: _tool(t[0]), "Key %s" % t[2])
 		_tools[t[0]] = b
 		row.add_child(b)
 	row.add_child(ed.button("Flip ↔", func() -> void: view.flip(true), "Key X"))
@@ -59,8 +62,15 @@ func _init(editor: Editor, room_view: RoomView) -> void:
 	_set.fit_to_longest_item = false
 	_set.focus_mode = FOCUS_NONE
 	add_child(_set)
+	var with := HBoxContainer.new()
+	with.add_child(ed.label("Into the walls goes"))
+	_with = ed.options(WITH, view.wall_with, func(kind: Variant) -> void: view.wall_with = kind as RoomView.Wall)
+	_with.tooltip_text = "Ground behind Link brings its wall along. Erased or drawn over, it takes it away.\nOther tiles leave the walls alone. All this also while the walls are hidden."
+	_with.size_flags_horizontal = SIZE_EXPAND_FILL
+	with.add_child(_with)
+	add_child(with)
 	for w in WALLS:
-		var b := ed.button(w[1], func() -> void: _wall(w[0]), w[2])
+		var b := ed.choice(w[1], func() -> void: _wall(w[0]), w[2])
 		b.add_theme_color_override("font_color", Color(RoomView.WALL_COLORS[w[0]], 1).lightened(0.3))
 		_walls.add_child(b)
 	add_child(_walls)
@@ -88,6 +98,8 @@ func _tool(t: int) -> void:
 func refresh() -> void:
 	for t in _tools:
 		_tools[t].set_pressed_no_signal(t == view.tool)
+	for i in WALLS.size():
+		_walls.get_child(i).set_pressed_no_signal(_is_wall_brush() and view.brush.parts[-1][0][1] == WALLS[i][0])
 	_layers.clear()
 	_of.clear()
 	var m := view.map()
@@ -111,6 +123,8 @@ func refresh() -> void:
 		if i == view.layer:
 			_layers.select(_layers.item_count - 1)
 	_layers.ensure_current_is_visible()
+	_with.select(WITH.find_custom(func(e: Array) -> bool: return e[0] == view.wall_with))
+	_with.disabled = walls < 0 or view.layer < 0 or view.layer >= m.layers.size() or not str(m.layers[view.layer].name).begins_with("BG")
 	_fill_sets(m)
 
 
@@ -118,8 +132,8 @@ func refresh() -> void:
 static func describe(n: String) -> String:
 	var out := "%s Link, depth %d, colours %d" % ["In front of" if n.begins_with("FG") else "Behind", n.substr(2, 2).to_int(), posmod(n.substr(4, 2).hex_to_int() - 1, 4) + 1]
 	for w in [["LIQUID_01", "deep water"], ["LIQUID_02", "shallow water"], ["LIQUID_03", "liquid"], ["SPIKE", "spikes"], ["BREAK__01", "breaks"],
-			["BREAK__02", "crumbles"], ["BREAK__03", "breaks"], ["BREAK__04", "breaks"], ["HIDDEN", "hidden"], ["BURNABLE", "burns"], ["BGWALL", "back wall"],
-			["FGWALL", "wall"], ["PILLAR", "pillars"], ["STATUE", "statues"], ["WINDOW", "windows"], ["GRASS", "grass"], ["GROUND", "ground"],
+			["BREAK__02", "crumbles"], ["BREAK__03", "breaks and comes back"], ["BREAK__04", "crumbles and comes back"], ["HIDDEN", "not seen in the dark"],
+			["BURNABLE", "burns"], ["BGWALL", "back wall"], ["FGWALL", "wall"], ["PILLAR", "pillars"], ["STATUE", "statues"], ["WINDOW", "windows"], ["GRASS", "grass"], ["GROUND", "ground"],
 			["CURTAIN", "curtains"], ["TREE", "trees"], ["DOOR", "door"], ["CHAIN", "chain"], ["BRIDGE", "bridge"], ["FENCE", "fence"], ["BUSH", "bushes"]]:
 		if w[0] in n:
 			out += ", " + w[1]
@@ -133,7 +147,8 @@ func _choose_layer(i: int) -> void:
 		_wall(1)
 	elif not walls and _is_wall_brush():
 		view.brush = {}
-		_take()
+		if marked().has_area():
+			_take()
 	view.over.queue_redraw()
 	refresh()
 
@@ -244,10 +259,11 @@ func _make_layer() -> void:
 		p.put(view.path(), ["nextlayerid"], int(m.get("nextlayerid", 200)) + 1)
 	var at := RoomBook.layer_place({"layers": list}, n)
 	list.insert(at, l)
-	view.off_layers.clear()
-	view.layer = at
 	p.put(view.path(), ["layers"], list)
 	p.commit()
+	view.layer = at                            # now its number is right
+	view.off_layers.erase(at)
+	view.show_layers()
 	refresh()
 
 
@@ -257,8 +273,6 @@ func _delete() -> void:
 		return
 	var list: Array = view.map().layers.duplicate()
 	list.remove_at(view.layer)
-	view.off_layers.clear()
-	view.layer = -1
 	view.p.put(view.path(), ["layers"], list)
 	refresh()
 
@@ -316,6 +330,7 @@ func _sheet_input(ev: InputEvent) -> void:
 	if ev is InputEventMouseButton and ev.button_index == MOUSE_BUTTON_LEFT:
 		if ev.pressed:
 			_a = _cell(ev.position)
+			_of_mark = set_name_now()
 		_b = _cell(ev.position)
 		if not ev.pressed:
 			_take()
@@ -338,6 +353,7 @@ func _take() -> void:
 		for x in range(r.position.x, r.end.x):
 			codes.append([set_name_now(), y * cols + x, 0])
 	view.brush = {"w": r.size.x, "h": r.size.y, "parts": {-1: codes}}
+	_of_mark = set_name_now()
 
 
 func _picked(code: Array) -> void:
@@ -351,11 +367,16 @@ func _picked(code: Array) -> void:
 		var cols := _sheet.texture.get_width() / 8 if _sheet.texture != null else 16
 		_a = Vector2i(int(code[1]) % cols, int(code[1]) / cols)
 		_b = _a
+		_of_mark = code[0]
 		_mark.queue_redraw()
 
 
+## The tiles that the yellow mark is around, empty = none in the picture that is shown
+func marked() -> Rect2i:
+	return Rect2i(_a.min(_b), (_a - _b).abs() + Vector2i.ONE) if _a.x >= 0 and _of_mark == set_name_now() else Rect2i()
+
+
 func _draw_mark() -> void:
-	var s := 8.0 * SCALE
-	if _a.x >= 0:
-		var r := Rect2(Vector2(_a.min(_b)) * s, Vector2((_a - _b).abs() + Vector2i.ONE) * s)
-		_mark.draw_rect(r, Color.YELLOW, false, 2.0)
+	var r := marked()
+	if r.has_area():
+		_mark.draw_rect(Rect2(r.position * 8 * SCALE, r.size * 8 * SCALE), Color.YELLOW, false, 2.0)

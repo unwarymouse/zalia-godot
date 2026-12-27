@@ -21,13 +21,17 @@ func run() -> void:
 	the_log()
 	maps()
 	maps_by_hand()
+	things_by_hand()
 	terrain()
 	assets()
 	new_things()
 	dungeons()
 	skins()
 	in_the_game()
+	eq("G7-04", "script errors so far", errs.take(), [])
 	wrong_in_the_game()
+	says_in_the_game()
+	eq("G7-04", "script errors after that", errs.take(), [])
 	wipe()
 
 
@@ -143,6 +147,13 @@ func other_kinds() -> void:
 		{"MegmA": 5, "Ache01": {"hp": "x", "xp": 7}, "GeldA": "x", "Bagin01": []},
 		func(t: Dictionary) -> void: t["Ache01"].xp = 7.0,
 		["MegmA has to be a table { }", "Ache01 > hp has to be a number", "GeldA has to be a table { }", "Bagin01 has to be a table { }"])
+	part("G5-08: places of doors with too few numbers, or none", "res://data/ow_exit_table.json",
+		{"north_palace": [1], "rooms": {"_WestA_3": [5], "_WestA_1": [7, 8], "_WestA_ZZ": "x"}, "exits": {"_WestA_120": [5], "_WestA_110": [1, 2, 3], "_WestA_ZZ00": [1, 2], "_WestA_220": null}},
+		func(t: Dictionary) -> void:
+			t.rooms["_WestA_1"] = [7.0, 8.0]
+			t.exits["_WestA_110"] = [1.0, 2.0, 3.0]
+			t.exits.erase("_WestA_220"),
+		["north_palace has to have 2 numbers", "rooms > _WestA_3 has to have 2 numbers", "rooms > _WestA_ZZ has to have 2 numbers", "exits > _WestA_120 has to have 3 numbers", "exits > _WestA_ZZ00 has to have 3 numbers"])
 	part("a new entry among tables has to be a table", "res://data/items.json", {"Mine": 5, "Other": {"bit": 1}},
 		func(t: Dictionary) -> void: t["Other"] = {"bit": 1.0}, ["Mine has to be a table { }"])
 	part("lists: of numbers, of lists", "res://data/combat.json",
@@ -354,6 +365,46 @@ func maps_by_hand() -> void:
 		s.erase("source")
 	mod({"rm_tile_data/TownA/TownA_000.json": inside})
 	eq("V38", "tilesets inside the map: the same tiles are drawn", [ModFiles.refused, before[0].cells > 0, drawn(SceneLoader.build_scene("TownA_000", "_TownA_00")) == before], [{}, true, true])
+
+
+## The things on the overworld: a layer without them, or with something else in it, is no map from Tiled either.
+func things_by_hand() -> void:
+	var path := OWMapFile.DIR + "OvrwA_00.json"
+	var own: Dictionary = JSON.parse_string(ModFiles.read(path))
+	var at: int = own.layers.find_custom(func(l: Dictionary) -> bool: return l.name == "_Exit_WestA")
+	for bad in ["no things", "a list of things that is a word", "a thing that is a number", "a thing without a place", "a place that is a word", "a picture that is a word", "a size that is nothing",
+			"fields that are a table", "a field that is a number", "a field without a name", "a field without a value", "a field that says nothing", "a wall that is a list"]:
+		var d: Dictionary = own.duplicate(true)
+		var l: Dictionary = d.layers[at]
+		match bad:
+			"no things": l.erase("objects")
+			"a list of things that is a word": l.objects = "none"
+			"a thing that is a number": l.objects[2] = 5
+			"a thing without a place": l.objects[2].erase("x")
+			"a place that is a word": l.objects[2].y = "16"
+			"a picture that is a word": l.objects[2].gid = "7"
+			"a size that is nothing": l.objects[2].width = null
+			"fields that are a table": l.objects[2].properties = {"_Solid": 1}
+			"a field that is a number": l.objects[2].properties[0] = 1
+			"a field without a name": l.objects[2].properties[0].erase("name")
+			"a field without a value": l.objects[2].properties[0].erase("value")
+			"a field that says nothing": l.objects[2].properties[0].value = null
+			"a wall that is a list": l.objects[2].properties = [{"name": "_Solid", "type": "int", "value": [1]}]
+		mod({"ow_tile_data/OvrwA_00.json": d})
+		OWMapFile.forget()
+		eq("V38", "the overworld with %s: the built-in one, and the log says where" % bad,
+			[ModFiles.text(path) == ModFiles.read(path), "damaged" in log_text(), "layer '_Exit_WestA'" in log_text(), ModFiles.refused.size()], [true, true, true, 1])
+	# what Tiled itself writes stays
+	var good: Dictionary = own.duplicate(true)
+	good.layers[at].objects[2].merge({"properties": [{"name": "mine", "type": "class", "value": {"a": 1}}, {"name": "_mine", "type": "class", "value": {"a": 1}}, {"name": "of", "type": "object", "value": 7}, {"name": "_Solid", "type": "bool", "value": true}], "rotation": 0.5, "text": {"wrap": true}}, true)
+	good.layers.append({"name": "notes", "type": "objectgroup", "objects": []})
+	good.layers.append({"name": "a picture", "type": "imagelayer", "image": "x.png"})
+	good.layers.append({"type": "objectgroup", "objects": [good.layers[at].objects[2]]})
+	eq("V38", "... and read", [OWMapTables.new(good, own, JSON.parse_string(ModFiles.read("res://data/spawns.json")).rooms).tiles, own.layers.size()], [OWMapTables.new(own, own, JSON.parse_string(ModFiles.read("res://data/spawns.json")).rooms).tiles, 24])
+	mod({"ow_tile_data/OvrwA_00.json": good})
+	OWMapFile.forget()
+	eq("V38", "a map with fields and layers of one's own is taken", [ModFiles.text(path) == ModFiles.read(path), ModFiles.refused], [false, {}])
+	OWMapFile.forget()
 
 
 ## ds_grid_write: a mark, columns, rows, then each cell's kind and value, column after column
@@ -572,5 +623,25 @@ func wrong_in_the_game() -> void:
 				[rows_of(m, "_WestA_11").size(), m.spawn_db.rooms["_WestA_11"].exits.size()], [1, own.rooms["_WestA_11"].exits.size()])
 		m.queue_free()
 	CombatData._d = {}
+	ModFiles.set_roots([])
+	fresh_tiles()
+
+
+## What only shows when the game runs: an encounter without its room, a word where a torch has yes or no
+func says_in_the_game() -> void:
+	var torch := {"obj": "TorchA", "ver": 1, "x": 64, "y": 184, "trigger": "PRIO"}
+	for lit: Variant in ["yes", true, false, 1, null]:
+		mod({"data/ow_encounters.json": {"rooms": {"_Rm_FIELD_WestA_01": "_WestA_ZZ"}},
+			"data/spawns.json": {"rooms": {"_WestA_11": {"spawns": [torch.merged({"lit": lit}), torch.merged({"x": 200})]}}}})
+		fresh_tiles()
+		errs.take()
+		var m := boot_main()
+		enter(m, "_WestA_11")
+		settle(m)
+		var torches := m.get_tree().get_nodes_in_group("enemies").filter(func(n: Node) -> bool: return n is Torch and not n.is_queued_for_deletion())
+		eq("G1-04", "a torch with \"lit\": %s, and the one behind it" % [lit], [errs.take(), torches.map(func(t: Torch) -> bool: return t.pre_lit)], [[], [lit in [true, 1], false]])
+		if lit is String:
+			eq("G5-06", "an encounter without its room is named, once", log_text().count("_Rm_FIELD_WestA_01 leads to the room _WestA_ZZ, which does not exist"), 1)
+		m.free()
 	ModFiles.set_roots([])
 	fresh_tiles()

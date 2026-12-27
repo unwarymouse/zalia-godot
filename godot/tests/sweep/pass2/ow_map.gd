@@ -12,6 +12,7 @@ func run() -> void:
 	built_in()
 	moved()
 	in_the_moved_world()
+	overlap()
 	randomizer()
 	with_tables()
 	mistakes()
@@ -189,6 +190,26 @@ func randomizer() -> void:
 
 
 ## Tables in data/ go over the map, but only with what is changed in them
+## Two areas on the same tile, as only an adventure has them. Overworld_init_data_1.gml:535 writes them one over the other,
+## so the last of the map gives the name; Overworld_enc_inst_update.gml:175-195 goes through the parts of that one in the
+## order of their numbers.
+func overlap() -> void:
+	var m: Node = load("res://scripts/main.gd").new()
+	var zone := func(area: String, number: String, x: int) -> Dictionary:
+		return {"area": area, "zone": number, "col": x, "row": 0, "w": 10, "h": 10}
+	m.ow_world = {"zones": [zone.call("_EastA_", "03", 0), zone.call("_WestA_", "02", 5), zone.call("_WestA_", "01", 8)]}
+	eq("MAP", "one area alone gives its name", m._ow_zone_name(2, 2), "_EastA_03")
+	eq("MAP", "of two areas the last of the map", m._ow_zone_name(6, 2), "_WestA_02")
+	eq("MAP", "of three as well", m._ow_zone_name(9, 2), "_WestA_01")
+	eq("MAP", "outside there is none", m._ow_zone_name(30, 2), "")
+	m.ow_world.zones.reverse()
+	eq("MAP", "in the other order the other one", m._ow_zone_name(9, 2), "_EastA_03")
+	eq("MAP", "the rooms are those of the lowest number", m._ow_zone("_WestA_", Vector2i(9, 2)), "_WestA_01")
+	m.ow_world.zones.reverse()
+	eq("MAP", "in every order of the map", m._ow_zone("_WestA_", Vector2i(9, 2)), "_WestA_01")
+	m.free()
+
+
 func with_tables() -> void:
 	var world: Dictionary = own("res://data/ow_world.json")
 	mod({"ow_tile_data/OvrwA_00.json": moved_map(), "data/spawns.json": NEW_ROOM, "data/ow_world.json": JSON.stringify(world, "  ")})
